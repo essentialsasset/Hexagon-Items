@@ -1,0 +1,1 @@
+Based off of the old head bug that caused faces to be stretched out for users who had the old head model cached

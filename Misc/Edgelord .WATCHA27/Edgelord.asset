@@ -1,0 +1,201 @@
+<roblox xmlns:xmime="http://www.w3.org/2005/05/xmlmime" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.roblox.com/roblox.xsd" version="4">
+	<External>null</External>
+	<External>nil</External>
+	<Item class="Hat" referent="RBXD728DAE784D242629F0B42226D92C188">
+		<Properties>
+			<CoordinateFrame name="AttachmentPoint">
+				<X>0</X>
+				<Y>0</Y>
+				<Z>0</Z>
+				<R00>1</R00>
+				<R01>0</R01>
+				<R02>0</R02>
+				<R10>0</R10>
+				<R11>1</R11>
+				<R12>0</R12>
+				<R20>0</R20>
+				<R21>0</R21>
+				<R22>1</R22>
+			</CoordinateFrame>
+			<string name="Name">edgelord</string>
+		</Properties>
+		<Item class="Part" referent="RBX6999AB98491B442589E78D17A2F1C74A">
+			<Properties>
+				<bool name="Anchored">false</bool>
+				<float name="BackParamA">-0.5</float>
+				<float name="BackParamB">0.5</float>
+				<token name="BackSurface">2</token>
+				<token name="BackSurfaceInput">0</token>
+				<float name="BottomParamA">-0.5</float>
+				<float name="BottomParamB">0.5</float>
+				<token name="BottomSurface">2</token>
+				<token name="BottomSurfaceInput">0</token>
+				<int name="BrickColor">1003</int>
+				<CoordinateFrame name="CFrame">
+					<X>23.8400002</X>
+					<Y>4.84194183</Y>
+					<Z>137.350006</Z>
+					<R00>-3.7252903e-008</R00>
+					<R01>0</R01>
+					<R02>-1</R02>
+					<R10>0</R10>
+					<R11>1</R11>
+					<R12>0</R12>
+					<R20>1</R20>
+					<R21>0</R21>
+					<R22>-3.7252903e-008</R22>
+				</CoordinateFrame>
+				<bool name="CanCollide">true</bool>
+				<float name="Elasticity">0.5</float>
+				<float name="Friction">0.300000012</float>
+				<float name="FrontParamA">-0.5</float>
+				<float name="FrontParamB">0.5</float>
+				<token name="FrontSurface">2</token>
+				<token name="FrontSurfaceInput">0</token>
+				<float name="LeftParamA">-0.5</float>
+				<float name="LeftParamB">0.5</float>
+				<token name="LeftSurface">2</token>
+				<token name="LeftSurfaceInput">0</token>
+				<bool name="Locked">false</bool>
+				<token name="Material">256</token>
+				<string name="Name">Handle</string>
+				<float name="Reflectance">0</float>
+				<float name="RightParamA">-0.5</float>
+				<float name="RightParamB">0.5</float>
+				<token name="RightSurface">2</token>
+				<token name="RightSurfaceInput">0</token>
+				<Vector3 name="RotVelocity">
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</Vector3>
+				<float name="TopParamA">-0.5</float>
+				<float name="TopParamB">0.5</float>
+				<token name="TopSurface">2</token>
+				<token name="TopSurfaceInput">0</token>
+				<float name="Transparency">1</float>
+				<Vector3 name="Velocity">
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</Vector3>
+				<token name="formFactorRaw">1</token>
+				<token name="shape">1</token>
+				<Vector3 name="size">
+					<X>1</X>
+					<Y>1</Y>
+					<Z>1</Z>
+				</Vector3>
+			</Properties>
+			<Item class="StringValue" referent="RBX50EDA31D86F34EC6827244EC7E690D9A">
+				<Properties>
+					<string name="Name">AvatarPartScaleType</string>
+					<string name="Value">Classic</string>
+				</Properties>
+			</Item>
+			<Item class="Script" referent="RBX28B74AF28AF14B88AF6C060022B2307E">
+				<Properties>
+					<bool name="Disabled">false</bool>
+					<Content name="LinkedSource"><null></null></Content>
+					<string name="Name">edeg</string>
+					<ProtectedString name="Source">local d = false
+
+while wait() do
+&#9;if script.Parent.Parent.Parent:FindFirstChild(&quot;Humanoid&quot;) then
+&#9;&#9;if d == false then
+&#9;&#9;&#9;if not script.Parent:FindFirstChild(&quot;lord&quot;).IsPlaying then
+&#9;&#9;&#9;&#9;d = true
+&#9;&#9;&#9;&#9;script.Parent:FindFirstChild(&quot;lord&quot;):Play()
+&#9;&#9;&#9;end
+&#9;&#9;end
+&#9;else
+&#9;&#9;script.Parent:FindFirstChild(&quot;lord&quot;):Stop()
+&#9;&#9;d = false
+&#9;end
+&#9;if script.Parent.Parent.Parent:FindFirstChild(&quot;Torso&quot;) then
+&#9;&#9;if script.Parent.Parent.Parent:FindFirstChild(&quot;Torso&quot;):FindFirstChild(&quot;EGDYPART1&quot;) then
+&#9;&#9;
+&#9;&#9;else
+&#9;&#9;&#9;script.Parent:FindFirstChild(&quot;EGDYPART1&quot;).Parent = script.Parent.Parent.Parent:FindFirstChild(&quot;Torso&quot;)
+&#9;&#9;&#9;script.Parent:FindFirstChild(&quot;EGDYPART2&quot;).Parent = script.Parent.Parent.Parent:FindFirstChild(&quot;Torso&quot;)
+&#9;&#9;&#9;script.Parent:FindFirstChild(&quot;EGDYPART3&quot;).Parent = script.Parent.Parent.Parent:FindFirstChild(&quot;Torso&quot;)
+&#9;&#9;&#9;script.Parent:FindFirstChild(&quot;EGDYPART4&quot;).Parent = script.Parent.Parent.Parent:FindFirstChild(&quot;Torso&quot;)
+&#9;&#9;&#9;script.Parent:FindFirstChild(&quot;EGDYPART5&quot;).Parent = script.Parent.Parent.Parent:FindFirstChild(&quot;Torso&quot;)
+&#9;&#9;&#9;script.Parent:FindFirstChild(&quot;EGDYPART6&quot;).Parent = script.Parent.Parent.Parent:FindFirstChild(&quot;Torso&quot;)
+&#9;&#9;&#9;script.Parent:FindFirstChild(&quot;EGDYPART7&quot;).Parent = script.Parent.Parent.Parent:FindFirstChild(&quot;Torso&quot;)
+&#9;&#9;end
+&#9;end
+end</ProtectedString>
+				</Properties>
+			</Item>
+			<Item class="Sound" referent="RBXEE1266F40FED44ECAD4FE052D18AB396">
+				<Properties>
+					<bool name="Looped">true</bool>
+					<string name="Name">lord</string>
+					<float name="Pitch">1</float>
+					<bool name="PlayOnRemove">false</bool>
+					<Content name="SoundId"><url>http://www.roblox.com/asset/?id=1304</url></Content>
+					<float name="Volume">0.200000003</float>
+				</Properties>
+			</Item>
+			<Item class="Fire" referent="RBXD1250DD51D58498DA80DFBC1469F2962">
+				<Properties>
+					<Color3 name="Color">4278190080</Color3>
+					<bool name="Enabled">true</bool>
+					<string name="Name">EGDYPART3</string>
+					<Color3 name="SecondaryColor">4294901760</Color3>
+					<float name="heat_xml">10</float>
+					<float name="size_xml">5</float>
+				</Properties>
+			</Item>
+			<Item class="Sparkles" referent="RBX36E6DF1908834513962F52D246FCD616">
+				<Properties>
+					<bool name="Enabled">true</bool>
+					<string name="Name">EGDYPART5</string>
+					<Color3 name="SparkleColor">4294967295</Color3>
+				</Properties>
+			</Item>
+			<Item class="Sparkles" referent="RBX3C8565A1E88F41269AFC1A03088B2093">
+				<Properties>
+					<bool name="Enabled">true</bool>
+					<string name="Name">EGDYPART1</string>
+					<Color3 name="SparkleColor">4294901760</Color3>
+				</Properties>
+			</Item>
+			<Item class="Sparkles" referent="RBX9B68107D11E747BFAF42DA121EA152C7">
+				<Properties>
+					<bool name="Enabled">true</bool>
+					<string name="Name">EGDYPART2</string>
+					<Color3 name="SparkleColor">4294967295</Color3>
+				</Properties>
+			</Item>
+			<Item class="Sparkles" referent="RBXFC300B7F1F334734823D57E2F8F94031">
+				<Properties>
+					<bool name="Enabled">true</bool>
+					<string name="Name">EGDYPART4</string>
+					<Color3 name="SparkleColor">4294901760</Color3>
+				</Properties>
+			</Item>
+			<Item class="Fire" referent="RBXB360DE08516147E88BA25576D0B28C00">
+				<Properties>
+					<Color3 name="Color">4278190080</Color3>
+					<bool name="Enabled">true</bool>
+					<string name="Name">EGDYPART6</string>
+					<Color3 name="SecondaryColor">4294901760</Color3>
+					<float name="heat_xml">10</float>
+					<float name="size_xml">5</float>
+				</Properties>
+			</Item>
+			<Item class="Fire" referent="RBX9459BEFAA54C4C7ABE503E95F9B573EA">
+				<Properties>
+					<Color3 name="Color">4278190080</Color3>
+					<bool name="Enabled">true</bool>
+					<string name="Name">EGDYPART7</string>
+					<Color3 name="SecondaryColor">4294901760</Color3>
+					<float name="heat_xml">10</float>
+					<float name="size_xml">5</float>
+				</Properties>
+			</Item>
+		</Item>
+	</Item>
+</roblox>

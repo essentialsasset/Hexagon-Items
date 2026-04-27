@@ -1,0 +1,235 @@
+<roblox xmlns:xmime="http://www.w3.org/2005/05/xmlmime" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.roblox.com/roblox.xsd" version="4">
+	<External>null</External>
+	<External>nil</External>
+	<Item class="Tool" referent="RBX6D152814130E4F4C81FD568F72EC9321">
+		<Properties>
+			<bool name="CanBeDropped">true</bool>
+			<bool name="Enabled">true</bool>
+			<CoordinateFrame name="Grip">
+				<X>0.02622509</X>
+				<Y>-0.506254256</Y>
+				<Z>-0.0053396225</Z>
+				<R00>1.08132031e-006</R00>
+				<R01>-4.20955189e-007</R01>
+				<R02>1</R02>
+				<R10>-9.3830856e-008</R10>
+				<R11>1</R11>
+				<R12>4.20955303e-007</R12>
+				<R20>-1</R20>
+				<R21>-9.38313107e-008</R21>
+				<R22>1.08132031e-006</R22>
+			</CoordinateFrame>
+			<string name="Name">viibri bloxpin</string>
+			<Content name="TextureId"><null></null></Content>
+			<string name="ToolTip">*squeak*</string>
+		</Properties>
+		<Item class="Script" referent="RBX11BD5C3251C94F1481CA49C469CC1746">
+			<Properties>
+				<bool name="Disabled">false</bool>
+				<Content name="LinkedSource"><null></null></Content>
+				<string name="Name">viibriteddyscript</string>
+				<ProtectedString name="Source">local Tool = script.Parent;
+
+enabled = true
+
+
+
+s1 = &quot;rbxassetid://1785&quot;
+s2 = &quot;rbxassetid://1786&quot;
+s3 = &quot;rbxassetid://1787&quot;
+s4 = &quot;rbxassetid://1788&quot;
+s5 = &quot;rbxassetid://1789&quot;
+s6 = &quot;rbxassetid://1790&quot;
+s7 = &quot;rbxassetid://1791&quot;
+s8 = &quot;rbxassetid://1792&quot;
+s9 = &quot;rbxassetid://1793&quot;
+s10 = &quot;rbxassetid://1794&quot;
+
+local sayings = {s1,s2,s3,s4,s5,s6,s7,s8,s9,s10}
+
+
+function onActivated()
+&#9;if not enabled  then
+&#9;&#9;return
+&#9;end
+
+&#9;enabled = false
+&#9;
+&#9;if Tool.Parent:FindFirstChild(&quot;Humanoid&quot;) ~= nil then
+&#9;&#9;Tool.Parent:FindFirstChild(&quot;Humanoid&quot;).Health = Tool.Parent:FindFirstChild(&quot;Humanoid&quot;).Health + 2
+&#9;end
+&#9;
+&#9;Tool.GripForward = Vector3.new(1, -0, 0)
+&#9;Tool.GripPos = Vector3.new(0.812, -1.666, 1.398)
+&#9;Tool.GripRight = Vector3.new(-0, -0.624, 0.781)
+&#9;Tool.GripUp = Vector3.new(0, 0.781, 0.624)
+&#9;
+&#9;local sound = Instance.new(&quot;Sound&quot;)
+&#9;sound.Name = &quot;squeak&quot;
+&#9;sound.SoundId = sayings[math.random(1,#sayings)]
+&#9;sound.Volume = 1
+&#9;sound.Parent = Tool:WaitForChild(&quot;Handle&quot;)
+&#9;sound:Play()
+&#9;
+&#9;wait(.3)
+
+&#9;Tool.GripForward = Vector3.new(-1,0,0)
+&#9;Tool.GripPos = Vector3.new(0.026, -0.506, -0.005)
+&#9;Tool.GripRight = Vector3.new(0, -0, -1)
+&#9;Tool.GripUp = Vector3.new(-0, 1, -0)
+
+&#9;
+&#9;enabled = true
+
+end
+
+function onEquipped()
+&#9;for i=1,#sayings do
+&#9;&#9;sayings[i].Volume = 1
+&#9;end
+end
+
+function onUnequipped()
+&#9;for i=1,#sayings do
+&#9;&#9;sayings[i].Volume = 0
+&#9;end
+end
+
+script.Parent.Activated:connect(onActivated)
+script.Parent.Equipped:connect(onEquipped)
+script.Parent.Unequipped:connect(onUnequipped)
+</ProtectedString>
+			</Properties>
+		</Item>
+		<Item class="Part" referent="RBXC49C27B5F41E48318229A1E296B75EC3">
+			<Properties>
+				<bool name="Anchored">false</bool>
+				<float name="BackParamA">-0.5</float>
+				<float name="BackParamB">0.5</float>
+				<token name="BackSurface">0</token>
+				<token name="BackSurfaceInput">0</token>
+				<float name="BottomParamA">-0.5</float>
+				<float name="BottomParamB">0.5</float>
+				<token name="BottomSurface">0</token>
+				<token name="BottomSurfaceInput">0</token>
+				<int name="BrickColor">194</int>
+				<CoordinateFrame name="CFrame">
+					<X>27.3999996</X>
+					<Y>16.2999992</Y>
+					<Z>8.60000038</Z>
+					<R00>-1</R00>
+					<R01>0</R01>
+					<R02>-0</R02>
+					<R10>-0</R10>
+					<R11>1</R11>
+					<R12>-0</R12>
+					<R20>-0</R20>
+					<R21>0</R21>
+					<R22>-1</R22>
+				</CoordinateFrame>
+				<bool name="CanCollide">true</bool>
+				<float name="Elasticity">0.5</float>
+				<float name="Friction">0.300000012</float>
+				<float name="FrontParamA">-0.5</float>
+				<float name="FrontParamB">0.5</float>
+				<token name="FrontSurface">0</token>
+				<token name="FrontSurfaceInput">0</token>
+				<float name="LeftParamA">-0.5</float>
+				<float name="LeftParamB">0.5</float>
+				<token name="LeftSurface">0</token>
+				<token name="LeftSurfaceInput">0</token>
+				<bool name="Locked">false</bool>
+				<token name="Material">256</token>
+				<string name="Name">Handle</string>
+				<float name="Reflectance">0</float>
+				<float name="RightParamA">-0.5</float>
+				<float name="RightParamB">0.5</float>
+				<token name="RightSurface">0</token>
+				<token name="RightSurfaceInput">0</token>
+				<Vector3 name="RotVelocity">
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</Vector3>
+				<float name="TopParamA">-0.5</float>
+				<float name="TopParamB">0.5</float>
+				<token name="TopSurface">0</token>
+				<token name="TopSurfaceInput">0</token>
+				<float name="Transparency">0</float>
+				<Vector3 name="Velocity">
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</Vector3>
+				<token name="formFactorRaw">1</token>
+				<token name="shape">1</token>
+				<Vector3 name="size">
+					<X>0.833164334</X>
+					<Y>2.66243434</Y>
+					<Z>1.20682454</Z>
+				</Vector3>
+			</Properties>
+			<Item class="SpecialMesh" referent="RBX11A41AD6A35B49E1B5E83151B7E59B90">
+				<Properties>
+					<token name="LODX">2</token>
+					<token name="LODY">2</token>
+					<Content name="MeshId"><url>rbxassetid://125901854050615</url></Content>
+					<token name="MeshType">5</token>
+					<string name="Name">Mesh</string>
+					<Vector3 name="Offset">
+						<X>0</X>
+						<Y>0</Y>
+						<Z>0</Z>
+					</Vector3>
+					<Vector3 name="Scale">
+						<X>0.343629509</X>
+						<Y>0.343629509</Y>
+						<Z>0.343629509</Z>
+					</Vector3>
+					<Content name="TextureId"><url>rbxassetid://1783</url></Content>
+					<Vector3 name="VertexColor">
+						<X>1</X>
+						<Y>1</Y>
+						<Z>1</Z>
+					</Vector3>
+				</Properties>
+			</Item>
+		</Item>
+		<Item class="Camera" referent="RBXCA45AE1AA56545DB9F65DD5A1A7AABCC">
+			<Properties>
+				<Ref name="CameraSubject">null</Ref>
+				<token name="CameraType">0</token>
+				<CoordinateFrame name="CoordinateFrame">
+					<X>29.855238</X>
+					<Y>16.8948765</Y>
+					<Z>7.75943995</Z>
+					<R00>-0.323898256</R00>
+					<R01>-0.211387828</R01>
+					<R02>0.922174096</R02>
+					<R10>7.45058149e-009</R10>
+					<R11>0.974719465</R11>
+					<R12>0.22343263</R12>
+					<R20>-0.94609201</R20>
+					<R21>0.0723694488</R21>
+					<R22>-0.315709889</R22>
+				</CoordinateFrame>
+				<float name="FieldOfView">70</float>
+				<CoordinateFrame name="Focus">
+					<X>27.3999996</X>
+					<Y>16.2999992</Y>
+					<Z>8.60000038</Z>
+					<R00>1</R00>
+					<R01>0</R01>
+					<R02>0</R02>
+					<R10>0</R10>
+					<R11>1</R11>
+					<R12>0</R12>
+					<R20>0</R20>
+					<R21>0</R21>
+					<R22>1</R22>
+				</CoordinateFrame>
+				<string name="Name">ThumbnailCamera</string>
+			</Properties>
+		</Item>
+	</Item>
+</roblox>

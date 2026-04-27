@@ -1,0 +1,84 @@
+<roblox xmlns:xmime="http://www.w3.org/2005/05/xmlmime" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.roblox.com/roblox.xsd" version="4">
+	<External>null</External>
+	<External>nil</External>
+	<Item class="HopperBin" referent="RBX0">
+		<Properties>
+			<bool name="Active">false</bool>
+			<token name="BinType">0</token>
+			<string name="Name">Dash</string>
+			<Content name="TextureId"><null></null></Content>
+		</Properties>
+		<Item class="LocalScript" referent="RBXA90132E50F414E929A31F9DE5ACB1FA1">
+			<Properties>
+				<bool name="Disabled">false</bool>
+				<Content name="LinkedSource"><null></null></Content>
+				<string name="Name">Sprint</string>
+				<ProtectedString name="Source">--if game.Workspace.Player:findFirstChild(&quot;Humanoid&quot;)~=nil then print(&quot;hi&quot;) end
+bin = script.Parent
+power=50
+enabled=true
+
+function onButton1Down(mouse)
+&#9;if not enabled then
+&#9;&#9;return
+&#9;end
+
+&#9;enabled = false
+&#9;mouse.Icon = &quot;rbxasset://textures\\GunWaitCursor.png&quot;
+
+&#9;local hit = mouse.Hit
+&#9;local part=mouse.Target
+&#9;local dude=script.Parent.Parent.Parent.Name
+&#9;local pl=game.Workspace:findFirstChild(dude)
+&#9;if hit==nil or part==nil or dude==nil or pl==nil then 
+&#9;wait(0.3)
+&#9;mouse.Icon = &quot;rbxasset://textures\\GunCursor.png&quot;
+&#9;enabled = true
+&#9;return 
+&#9;end
+
+
+&#9;if pl.Torso.Position~=nil then
+&#9;&#9;local vertdist=hit.p.y-pl.Torso.Position.y
+&#9;&#9;if vertdist&gt;14 or vertdist&lt;-10 then
+&#9;&#9;&#9;wait(0.3)
+&#9;&#9;&#9;mouse.Icon = &quot;rbxasset://textures\\GunCursor.png&quot;
+&#9;&#9;&#9;enabled = true
+&#9;&#9;&#9;return
+&#9;&#9;end
+
+&#9;&#9;local e=hit.p.x-pl.Torso.Position.x
+&#9;&#9;local f=hit.p.z-pl.Torso.Position.z
+&#9;&#9;local mult=1/(math.sqrt((e^2)+(f^2)))
+&#9;&#9;e=2*e*mult
+&#9;&#9;f=f*mult
+&#9;&#9;
+&#9;&#9;if part.Parent:findFirstChild(&quot;Humanoid&quot;)~=nil then
+&#9;&#9;&#9;if (1/mult)&lt;10 then
+&#9;&#9;&#9;&#9;part.Parent.Torso.Velocity=Vector3.new(e*power,0,f*power)
+&#9;&#9;&#9;&#9;part.Parent.Humanoid.Health=part.Parent.Humanoid.Health+15
+&#9;&#9;&#9;&#9;wait(0.8)
+&#9;&#9;&#9;end&#9;
+&#9;&#9;end
+&#9;&#9;
+&#9;&#9;pl.Torso.Velocity=Vector3.new(e*power,0,f*power)
+&#9;end
+
+&#9;pl.Humanoid.Health=pl.Humanoid.Health+7
+&#9;wait(0.2)
+&#9;mouse.Icon = &quot;rbxasset://textures\\GunCursor.png&quot;
+&#9;enabled = true
+
+end
+
+function onSelected(mouse)
+&#9;mouse.Icon = &quot;rbxasset://textures\\GunCursor.png&quot;
+&#9;mouse.Button1Down:connect(function() onButton1Down(mouse) end)
+end
+
+bin.Selected:connect(onSelected)
+</ProtectedString>
+			</Properties>
+		</Item>
+	</Item>
+</roblox>

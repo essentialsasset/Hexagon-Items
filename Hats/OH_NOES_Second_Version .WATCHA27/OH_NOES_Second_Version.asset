@@ -1,0 +1,153 @@
+<roblox xmlns:xmime="http://www.w3.org/2005/05/xmlmime" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.roblox.com/roblox.xsd" version="4">
+	<External>null</External>
+	<External>nil</External>
+	<Item class="Accoutrement" referent="RBXD81E75E68F63426DB46D863CF3955250">
+		<Properties>
+			<CoordinateFrame name="AttachmentPoint">
+				<X>0</X>
+				<Y>-0.75999999</Y>
+				<Z>0</Z>
+				<R00>0.99993825</R00>
+				<R01>0</R01>
+				<R02>-0.011110425</R02>
+				<R10>-0</R10>
+				<R11>1</R11>
+				<R12>-0</R12>
+				<R20>0.011110425</R20>
+				<R21>0</R21>
+				<R22>0.99993825</R22>
+			</CoordinateFrame>
+			<string name="Name">O NOES</string>
+		</Properties>
+		<Item class="Part" referent="RBX296E096E4A25419198834F75A54FF97E">
+			<Properties>
+				<bool name="Anchored">false</bool>
+				<float name="BackParamA">-0.5</float>
+				<float name="BackParamB">0.5</float>
+				<token name="BackSurface">0</token>
+				<token name="BackSurfaceInput">0</token>
+				<float name="BottomParamA">-0.5</float>
+				<float name="BottomParamB">0.5</float>
+				<token name="BottomSurface">0</token>
+				<token name="BottomSurfaceInput">0</token>
+				<int name="BrickColor">194</int>
+				<CoordinateFrame name="CFrame">
+					<X>-12</X>
+					<Y>5.55996895</Y>
+					<Z>123.5</Z>
+					<R00>0.011110425</R00>
+					<R01>0</R01>
+					<R02>-0.99993825</R02>
+					<R10>0</R10>
+					<R11>1</R11>
+					<R12>0</R12>
+					<R20>0.99993825</R20>
+					<R21>0</R21>
+					<R22>0.011110425</R22>
+				</CoordinateFrame>
+				<bool name="CanCollide">false</bool>
+				<float name="Elasticity">0.5</float>
+				<float name="Friction">0.300000012</float>
+				<float name="FrontParamA">-0.5</float>
+				<float name="FrontParamB">0.5</float>
+				<token name="FrontSurface">0</token>
+				<token name="FrontSurfaceInput">0</token>
+				<float name="LeftParamA">-0.5</float>
+				<float name="LeftParamB">0.5</float>
+				<token name="LeftSurface">0</token>
+				<token name="LeftSurfaceInput">0</token>
+				<bool name="Locked">true</bool>
+				<token name="Material">256</token>
+				<string name="Name">Handle</string>
+				<float name="Reflectance">0</float>
+				<float name="RightParamA">-0.5</float>
+				<float name="RightParamB">0.5</float>
+				<token name="RightSurface">0</token>
+				<token name="RightSurfaceInput">0</token>
+				<Vector3 name="RotVelocity">
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</Vector3>
+				<float name="TopParamA">-0.5</float>
+				<float name="TopParamB">0.5</float>
+				<token name="TopSurface">0</token>
+				<token name="TopSurfaceInput">0</token>
+				<float name="Transparency">0</float>
+				<Vector3 name="Velocity">
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</Vector3>
+				<token name="formFactorRaw">1</token>
+				<token name="shape">1</token>
+				<Vector3 name="size">
+					<X>7</X>
+					<Y>2</Y>
+					<Z>1</Z>
+				</Vector3>
+			</Properties>
+			<Item class="SpecialMesh" referent="RBX67093BDBBDCF428D87FC3D8618107AFF">
+				<Properties>
+					<token name="LODX">2</token>
+					<token name="LODY">2</token>
+					<Content name="MeshId"><url>rbxassetid://11155797280</url></Content>
+					<token name="MeshType">5</token>
+					<string name="Name">SpecialMesh</string>
+					<Vector3 name="Offset">
+						<X>0</X>
+						<Y>0</Y>
+						<Z>0</Z>
+					</Vector3>
+					<Vector3 name="Scale">
+						<X>1</X>
+						<Y>1</Y>
+						<Z>1</Z>
+					</Vector3>
+					<Content name="TextureId"><url>rbxassetid://11155911352</url></Content>
+					<Vector3 name="VertexColor">
+						<X>1</X>
+						<Y>1</Y>
+						<Z>1</Z>
+					</Vector3>
+				</Properties>
+			</Item>
+			<Item class="StringValue" referent="RBX652713DD0E0B48768CD77A5AEBDDCCC5">
+				<Properties>
+					<string name="Name">AvatarPartScaleType</string>
+					<string name="Value">Classic</string>
+				</Properties>
+			</Item>
+		</Item>
+		<Item class="Configuration" referent="RBX520E8AA528A84904A323EE2E881C27ED">
+			<Properties>
+				<string name="Name">ThumbnailConfiguration</string>
+			</Properties>
+			<Item class="ObjectValue" referent="RBX1848F3CEAD0F4C57BDC359E4A7465542">
+				<Properties>
+					<string name="Name">ThumbnailCameraTarget</string>
+					<Ref name="Value">RBX296E096E4A25419198834F75A54FF97E</Ref>
+				</Properties>
+			</Item>
+			<Item class="CFrameValue" referent="RBXB7D5BC05BEAD47D6ABCF44CFCE218695">
+				<Properties>
+					<string name="Name">ThumbnailCameraValue</string>
+					<CoordinateFrame name="Value">
+						<X>-3.47170734</X>
+						<Y>1.17765772</Y>
+						<Z>-3.02265263</Z>
+						<R00>-0.809017062</R00>
+						<R01>0.191364124</R01>
+						<R02>-0.555761814</R02>
+						<R10>0</R10>
+						<R11>0.945518553</R11>
+						<R12>0.32556814</R12>
+						<R20>0.587785184</R20>
+						<R21>0.263390183</R21>
+						<R22>-0.764940619</R22>
+					</CoordinateFrame>
+				</Properties>
+			</Item>
+		</Item>
+	</Item>
+</roblox>

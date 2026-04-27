@@ -1,0 +1,1 @@
+Rename the file extensions of files which have .mesh or .asset to their respectable file types (Roblox hat XML to .xml textures to png, you get it)

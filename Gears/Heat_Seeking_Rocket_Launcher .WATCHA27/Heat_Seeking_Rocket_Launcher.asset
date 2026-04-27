@@ -1,0 +1,441 @@
+<roblox xmlns:xmime="http://www.w3.org/2005/05/xmlmime" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.roblox.com/roblox.xsd" version="4">
+	<External>null</External>
+	<External>nil</External>
+	<Item class="Tool" referent="RBX0">
+		<Properties>
+			<bool name="CanBeDropped">true</bool>
+			<bool name="Enabled">true</bool>
+			<CoordinateFrame name="Grip">
+				<X>-1</X>
+				<Y>-0.75</Y>
+				<Z>0.25</Z>
+				<R00>0</R00>
+				<R01>0</R01>
+				<R02>1</R02>
+				<R10>0</R10>
+				<R11>1</R11>
+				<R12>-0</R12>
+				<R20>-1</R20>
+				<R21>0</R21>
+				<R22>-0</R22>
+			</CoordinateFrame>
+			<string name="Name">Heatseeker</string>
+			<Content name="TextureId"><null></null></Content>
+			<string name="ToolTip"></string>
+		</Properties>
+		<Item class="Sound" referent="RBX1">
+			<Properties>
+				<bool name="Looped">false</bool>
+				<string name="Name">Explosion</string>
+				<float name="Pitch">1</float>
+				<bool name="PlayOnRemove">false</bool>
+				<Content name="SoundId"><url>rbxasset://sounds/collide.wav</url></Content>
+				<float name="Volume">1</float>
+			</Properties>
+		</Item>
+		<Item class="Sound" referent="RBX2">
+			<Properties>
+				<bool name="Looped">true</bool>
+				<string name="Name">Swoosh</string>
+				<float name="Pitch">1</float>
+				<bool name="PlayOnRemove">false</bool>
+				<Content name="SoundId"><url>http://www.roblox.com/asset/?id=12222095</url></Content>
+				<float name="Volume">0.699999988</float>
+			</Properties>
+		</Item>
+		<Item class="Part" referent="RBX3">
+			<Properties>
+				<bool name="Anchored">false</bool>
+				<float name="BackParamA">-0.5</float>
+				<float name="BackParamB">0.5</float>
+				<token name="BackSurface">0</token>
+				<token name="BackSurfaceInput">0</token>
+				<float name="BottomParamA">-0.5</float>
+				<float name="BottomParamB">0.5</float>
+				<token name="BottomSurface">0</token>
+				<token name="BottomSurfaceInput">0</token>
+				<int name="BrickColor">199</int>
+				<CoordinateFrame name="CFrame">
+					<X>24.3000011</X>
+					<Y>13</Y>
+					<Z>-5.79999924</Z>
+					<R00>0</R00>
+					<R01>0</R01>
+					<R02>1</R02>
+					<R10>0</R10>
+					<R11>1</R11>
+					<R12>0</R12>
+					<R20>-1</R20>
+					<R21>0</R21>
+					<R22>0</R22>
+				</CoordinateFrame>
+				<bool name="CanCollide">true</bool>
+				<float name="Elasticity">0.5</float>
+				<float name="Friction">0.300000012</float>
+				<float name="FrontParamA">-0.5</float>
+				<float name="FrontParamB">0.5</float>
+				<token name="FrontSurface">0</token>
+				<token name="FrontSurfaceInput">0</token>
+				<float name="LeftParamA">-0.5</float>
+				<float name="LeftParamB">0.5</float>
+				<token name="LeftSurface">0</token>
+				<token name="LeftSurfaceInput">0</token>
+				<bool name="Locked">false</bool>
+				<token name="Material">256</token>
+				<string name="Name">Handle</string>
+				<float name="Reflectance">0.400000006</float>
+				<float name="RightParamA">-0.5</float>
+				<float name="RightParamB">0.5</float>
+				<token name="RightSurface">0</token>
+				<token name="RightSurfaceInput">0</token>
+				<Vector3 name="RotVelocity">
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</Vector3>
+				<float name="TopParamA">-0.5</float>
+				<float name="TopParamB">0.5</float>
+				<token name="TopSurface">0</token>
+				<token name="TopSurfaceInput">0</token>
+				<float name="Transparency">0</float>
+				<Vector3 name="Velocity">
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</Vector3>
+				<token name="formFactorRaw">2</token>
+				<token name="shape">1</token>
+				<Vector3 name="size">
+					<X>4</X>
+					<Y>0.800000012</Y>
+					<Z>1</Z>
+				</Vector3>
+			</Properties>
+			<Item class="SpecialMesh" referent="RBX4">
+				<Properties>
+					<token name="LODX">2</token>
+					<token name="LODY">2</token>
+					<Content name="MeshId"><url>http://www.roblox.com/asset/?id=12221651</url></Content>
+					<token name="MeshType">5</token>
+					<string name="Name">Mesh</string>
+					<Vector3 name="Offset">
+						<X>0</X>
+						<Y>0</Y>
+						<Z>0</Z>
+					</Vector3>
+					<Vector3 name="Scale">
+						<X>0.75</X>
+						<Y>0.75</Y>
+						<Z>0.75</Z>
+					</Vector3>
+					<Content name="TextureId"><url>http://www.roblox.com/asset/?id=2022908</url></Content>
+					<Vector3 name="VertexColor">
+						<X>1</X>
+						<Y>1</Y>
+						<Z>1</Z>
+					</Vector3>
+				</Properties>
+			</Item>
+		</Item>
+		<Item class="Script" referent="RBX5">
+			<Properties>
+				<bool name="Disabled">false</bool>
+				<Content name="LinkedSource"><null></null></Content>
+				<string name="Name">RocketScript</string>
+				<ProtectedString name="Source">shaft = script.Parent 
+position = shaft.Position 
+
+script.Parent.Explosion.PlayOnRemove = true 
+
+function fly() 
+direction = shaft.CFrame.lookVector 
+position = position + direction * 2
+
+error = position - shaft.Position 
+shaft.Velocity = 4*error 
+end 
+
+function blow() 
+swoosh:stop() 
+explosion = Instance.new(&quot;Explosion&quot;) 
+explosion.Position = shaft.Position 
+
+local creator = script.Parent:findFirstChild(&quot;creator&quot;) 
+if creator ~= nil then 
+explosion.Hit:connect(function(part, distance) onPlayerBlownUp(part, distance, creator) end) 
+end 
+
+explosion.Parent = game.Workspace 
+wait(.1) 
+shaft:remove() 
+end 
+
+function onPlayerBlownUp(part, distance, creator) 
+
+if part.Name == &quot;Head&quot; then 
+local humanoid = part.Parent.Humanoid 
+tagHumanoid(humanoid, creator) 
+end 
+end 
+
+function tagHumanoid(humanoid, creator) 
+if creator ~= nil then 
+local new_tag = creator:clone() 
+new_tag.Parent = humanoid 
+
+end 
+end 
+
+function untagHumanoid(humanoid) 
+if humanoid ~= nil then 
+local tag = humanoid:findFirstChild(&quot;creator&quot;) 
+if tag ~= nil then 
+tag.Parent = nil 
+end 
+end 
+end 
+
+swoosh = script.Parent.Swoosh 
+swoosh:play() 
+
+connection = shaft.Touched:connect(blow) 
+
+local bin = script.Parent 
+local torso = nil 
+local objects = game.Workspace:GetChildren() 
+
+function FindTarget() 
+for a = 1, #objects do 
+if (objects[a].className == &quot;Model&quot;) then 
+local human = objects[a]:findFirstChild(&quot;Humanoid&quot;) 
+if (human ~= nil) then 
+print(&quot;human found&quot;) 
+if (game.Players:playerFromCharacter(objects[a]:findFirstChild(&quot;Torso&quot;).Parent).Name ~= bin.creator.Value) then 
+print(game.Players:playerFromCharacter(objects[a]:findFirstChild(&quot;Torso&quot;).Parent).Name) 
+print(bin.creator.Value) 
+print(&quot;valid target&quot;) 
+torso = objects[a]:findFirstChild(&quot;Torso&quot;) 
+end 
+end 
+end 
+end 
+return torso 
+end 
+
+local htorso = FindTarget() 
+
+if (htorso ~= nil) then 
+bin.RocketPropulsion.Target = htorso 
+print(&quot;torso locked&quot;) 
+bin.RocketPropulsion:fire() 
+else 
+print(&quot;no torso locked&quot;) 
+while true do 
+fly() 
+wait() 
+end 
+end 
+</ProtectedString>
+			</Properties>
+		</Item>
+		<Item class="RocketPropulsion" referent="RBX6">
+			<Properties>
+				<float name="CartoonFactor">1</float>
+				<float name="MaxSpeed">30</float>
+				<float name="MaxThrust">4000</float>
+				<Vector3 name="MaxTorque">
+					<X>400000</X>
+					<Y>400000</Y>
+					<Z>0</Z>
+				</Vector3>
+				<string name="Name">RocketPropulsion</string>
+				<Ref name="Target">null</Ref>
+				<Vector3 name="TargetOffset">
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</Vector3>
+				<float name="TargetRadius">4</float>
+				<float name="ThrustD">0.00100000005</float>
+				<float name="ThrustP">5</float>
+				<float name="TurnD">500</float>
+				<float name="TurnP">3000</float>
+			</Properties>
+		</Item>
+		<Item class="Script" referent="RBX7">
+			<Properties>
+				<bool name="Disabled">false</bool>
+				<Content name="LinkedSource"><null></null></Content>
+				<string name="Name">Server Launcher</string>
+				<ProtectedString name="Source">local Rocket = Instance.new(&quot;Part&quot;)
+local Tool = script.Parent
+
+Rocket.Locked = true
+Rocket.BackSurface = 3
+Rocket.BottomSurface = 3
+Rocket.FrontSurface = 3
+Rocket.LeftSurface = 3
+Rocket.RightSurface = 3
+Rocket.TopSurface = 3
+Rocket.Size = Vector3.new(1,1,4)
+Rocket.BrickColor = BrickColor.new(23)
+
+Tool.RocketScript:clone().Parent = Rocket
+Tool.Explosion:clone().Parent = Rocket
+Tool.RocketPropulsion:clone().Parent = Rocket
+Tool.Swoosh:clone().Parent = Rocket
+
+
+function fire(vTarget)
+
+&#9;local vCharacter = Tool.Parent;
+&#9;
+&#9;local vHandle = Tool:findFirstChild(&quot;Handle&quot;)
+&#9;if vHandle == nil then
+&#9;&#9;print(&quot;Handle not found&quot;)
+&#9;&#9;return 
+&#9;end
+
+&#9;local dir = vTarget - vHandle.Position
+
+&#9;dir = computeDirection(dir)
+
+&#9;local missile = Rocket:clone()
+
+&#9;local pos = vHandle.Position + (dir * 6)
+&#9;
+&#9;--missile.Position = pos
+&#9;missile.CFrame = CFrame.new(pos,  pos + dir)
+
+&#9;local creator_tag = Instance.new(&quot;StringValue&quot;)
+
+&#9;local vPlayer = game.Players:playerFromCharacter(vCharacter)
+
+&#9;if vPlayer == nil then
+&#9;&#9;print(&quot;Player not found&quot;)
+&#9;else
+&#9;&#9;if (vPlayer.Neutral == false) then -- nice touch
+&#9;&#9;&#9;missile.BrickColor = vPlayer.TeamColor
+&#9;&#9;end
+&#9;end
+
+&#9;creator_tag.Value = vPlayer.Name
+&#9;creator_tag.Name = &quot;creator&quot;
+&#9;creator_tag.Parent = missile
+&#9;
+&#9;missile.RocketScript.Disabled = false
+
+&#9;missile.Parent = game.Workspace
+end
+
+function computeDirection(vec)
+&#9;local lenSquared = vec.magnitude * vec.magnitude
+&#9;local invSqrt = 1 / math.sqrt(lenSquared)
+&#9;return Vector3.new(vec.x * invSqrt, vec.y * invSqrt, vec.z * invSqrt)
+end
+
+Tool.Enabled = true
+function onActivated()
+&#9;if not Tool.Enabled then
+&#9;&#9;return
+&#9;end
+
+&#9;Tool.Enabled = false
+
+&#9;local character = Tool.Parent;
+&#9;local humanoid = character.Humanoid
+&#9;if humanoid == nil then
+&#9;&#9;print(&quot;Humanoid not found&quot;)
+&#9;&#9;return 
+&#9;end
+
+&#9;local targetPos = humanoid.TargetPoint
+
+&#9;fire(targetPos)
+
+&#9;wait(3)
+
+&#9;Tool.Enabled = true
+end
+
+
+script.Parent.Activated:connect(onActivated)
+</ProtectedString>
+			</Properties>
+		</Item>
+		<Item class="LocalScript" referent="RBX8">
+			<Properties>
+				<bool name="Disabled">false</bool>
+				<Content name="LinkedSource"><null></null></Content>
+				<string name="Name">Local Gui</string>
+				<ProtectedString name="Source">local Tool = script.Parent;
+
+enabled = true
+function onButton1Down(mouse)
+&#9;if not enabled then
+&#9;&#9;return
+&#9;end
+
+&#9;enabled = false
+&#9;mouse.Icon = &quot;rbxasset://textures\\GunWaitCursor.png&quot;
+
+&#9;wait(3)
+&#9;mouse.Icon = &quot;rbxasset://textures\\GunCursor.png&quot;
+&#9;enabled = true
+
+end
+
+function onEquippedLocal(mouse)
+
+&#9;if mouse == nil then
+&#9;&#9;print(&quot;Mouse not found&quot;)
+&#9;&#9;return 
+&#9;end
+
+&#9;mouse.Icon = &quot;rbxasset://textures\\GunCursor.png&quot;
+&#9;mouse.Button1Down:connect(function() onButton1Down(mouse) end)
+end
+
+
+Tool.Equipped:connect(onEquippedLocal)
+</ProtectedString>
+			</Properties>
+		</Item>
+		<Item class="Camera" referent="RBX41193C84DDC44635A3E82920FCCB556C">
+			<Properties>
+				<Ref name="CameraSubject">null</Ref>
+				<token name="CameraType">0</token>
+				<CoordinateFrame name="CoordinateFrame">
+					<X>26.2142372</X>
+					<Y>13.5618591</Y>
+					<Z>-3.04129529</Z>
+					<R00>0.78101182</R00>
+					<R01>-0.121375501</R01>
+					<R02>0.612608016</R02>
+					<R10>-7.45058149e-009</R10>
+					<R11>0.980932117</R11>
+					<R12>0.194351226</R12>
+					<R20>-0.624516308</R20>
+					<R21>-0.151790604</R21>
+					<R22>0.76611948</R22>
+				</CoordinateFrame>
+				<float name="FieldOfView">70</float>
+				<CoordinateFrame name="Focus">
+					<X>24.9890213</X>
+					<Y>13.1731567</Y>
+					<Z>-4.57353401</Z>
+					<R00>1</R00>
+					<R01>0</R01>
+					<R02>0</R02>
+					<R10>0</R10>
+					<R11>1</R11>
+					<R12>0</R12>
+					<R20>0</R20>
+					<R21>0</R21>
+					<R22>1</R22>
+				</CoordinateFrame>
+				<string name="Name">ThumbnailCamera</string>
+			</Properties>
+		</Item>
+	</Item>
+</roblox>

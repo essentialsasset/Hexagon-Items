@@ -1,0 +1,429 @@
+<roblox xmlns:xmime="http://www.w3.org/2005/05/xmlmime" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.roblox.com/roblox.xsd" version="4">
+	<External>null</External>
+	<External>nil</External>
+	<Item class="Hat" referent="RBX3E58FE63D00A417B9B92AF019D8F99EF">
+		<Properties>
+			<CoordinateFrame name="AttachmentPoint">
+				<X>0</X>
+				<Y>0.449999988</Y>
+				<Z>0</Z>
+				<R00>1</R00>
+				<R01>0</R01>
+				<R02>0</R02>
+				<R10>0</R10>
+				<R11>1</R11>
+				<R12>0</R12>
+				<R20>0</R20>
+				<R21>0</R21>
+				<R22>1</R22>
+			</CoordinateFrame>
+			<string name="Name">unusual</string>
+		</Properties>
+		<Item class="Part" referent="RBX08BDFF62939E40CDB672DE51C97FD5E4">
+			<Properties>
+				<bool name="Anchored">false</bool>
+				<float name="BackParamA">-0.5</float>
+				<float name="BackParamB">0.5</float>
+				<token name="BackSurface">2</token>
+				<token name="BackSurfaceInput">0</token>
+				<float name="BottomParamA">-0.5</float>
+				<float name="BottomParamB">0.5</float>
+				<token name="BottomSurface">2</token>
+				<token name="BottomSurfaceInput">0</token>
+				<int name="BrickColor">1003</int>
+				<CoordinateFrame name="CFrame">
+					<X>20.8950195</X>
+					<Y>0.300065696</Y>
+					<Z>131.5</Z>
+					<R00>-3.7252903e-008</R00>
+					<R01>0</R01>
+					<R02>-1</R02>
+					<R10>0</R10>
+					<R11>1</R11>
+					<R12>0</R12>
+					<R20>1</R20>
+					<R21>0</R21>
+					<R22>-3.7252903e-008</R22>
+				</CoordinateFrame>
+				<bool name="CanCollide">true</bool>
+				<float name="Elasticity">0.5</float>
+				<float name="Friction">0.300000012</float>
+				<float name="FrontParamA">-0.5</float>
+				<float name="FrontParamB">0.5</float>
+				<token name="FrontSurface">2</token>
+				<token name="FrontSurfaceInput">0</token>
+				<float name="LeftParamA">-0.5</float>
+				<float name="LeftParamB">0.5</float>
+				<token name="LeftSurface">2</token>
+				<token name="LeftSurfaceInput">0</token>
+				<bool name="Locked">false</bool>
+				<token name="Material">256</token>
+				<string name="Name">Handle</string>
+				<float name="Reflectance">0</float>
+				<float name="RightParamA">-0.5</float>
+				<float name="RightParamB">0.5</float>
+				<token name="RightSurface">2</token>
+				<token name="RightSurfaceInput">0</token>
+				<Vector3 name="RotVelocity">
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</Vector3>
+				<float name="TopParamA">-0.5</float>
+				<float name="TopParamB">0.5</float>
+				<token name="TopSurface">2</token>
+				<token name="TopSurfaceInput">0</token>
+				<float name="Transparency">1</float>
+				<Vector3 name="Velocity">
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</Vector3>
+				<token name="formFactorRaw">1</token>
+				<token name="shape">1</token>
+				<Vector3 name="size">
+					<X>1</X>
+					<Y>1</Y>
+					<Z>1</Z>
+				</Vector3>
+			</Properties>
+			<Item class="StringValue" referent="RBX627217AE56784F10BAFB6F1B5C504516">
+				<Properties>
+					<string name="Name">AvatarPartScaleType</string>
+					<string name="Value">Classic</string>
+				</Properties>
+			</Item>
+			<Item class="Script" referent="RBX9F2926ECB3C04DD2976639BB3D8925BB">
+				<Properties>
+					<bool name="Disabled">false</bool>
+					<Content name="LinkedSource"><null></null></Content>
+					<string name="Name">deathfx</string>
+					<ProtectedString name="Source">local function DematerializeCharacter(subject, player)
+&#9;local debrisService = game:GetService(&quot;Debris&quot;)
+&#9;-- Find Character Ancestor and Humanoid
+&#9;local pointLight = Instance.new(&quot;PointLight&quot;)
+&#9;pointLight.Color = Color3.new(0, 170, 255)
+&#9;local function FindCharacterAncestor(subject)
+&#9;&#9;if subject and subject ~= Workspace then
+&#9;&#9;&#9;local humanoid = subject:FindFirstChild(&apos;Humanoid&apos;)
+&#9;&#9;&#9;if humanoid then
+&#9;&#9;&#9;&#9;return subject, humanoid
+&#9;&#9;&#9;else
+&#9;&#9;&#9;&#9;return FindCharacterAncestor(subject.Parent)
+&#9;&#9;&#9;end
+&#9;&#9;end
+&#9;&#9;return nil
+&#9;end
+
+&#9;-- Apply Creator Tags
+&#9;local function ApplyTags(target)
+&#9;&#9;while target:FindFirstChild(&apos;creator&apos;) do
+&#9;&#9;&#9;target.creator:Destroy()
+&#9;&#9;end
+
+&#9;&#9;local creatorTag = Instance.new(&apos;ObjectValue&apos;)
+&#9;&#9;creatorTag.Value = player
+&#9;&#9;creatorTag.Name = &apos;creator&apos; -- Must be called &apos;creator&apos; for website stats
+
+&#9;&#9;--local iconTag = Instance.new(&apos;StringValue&apos;)
+&#9;&#9;--iconTag.Value = tool.TextureId
+&#9;&#9;--iconTag.Name = &apos;icon&apos;
+
+&#9;&#9;--iconTag.Parent = creatorTag
+&#9;&#9;creatorTag.Parent = target
+&#9;&#9;debrisService:AddItem(creatorTag, 4)
+&#9;end
+
+&#9;-- Get Transparent Objects Recursively
+&#9;local function GetTransparentsRecursive(instance, partsTable)
+&#9;&#9;local partsTable = partsTable or {}
+&#9;&#9;for _, child in pairs(instance:GetChildren()) do
+&#9;&#9;&#9;if child:IsA(&apos;BasePart&apos;) or child:IsA(&apos;Decal&apos;) then
+&#9;&#9;&#9;&#9;table.insert(partsTable, child)
+&#9;&#9;&#9;end
+&#9;&#9;&#9;GetTransparentsRecursive(child, partsTable)
+&#9;&#9;end
+&#9;&#9;return partsTable
+&#9;end
+
+&#9;-- Create Selection Box
+&#9;local function SelectionBoxify(instance)
+&#9;&#9;local selectionBox = Instance.new(&apos;SelectionBox&apos;)
+&#9;&#9;selectionBox.Adornee = instance
+&#9;&#9;selectionBox.Color = BrickColor.new(&apos;Toothpaste&apos;)
+&#9;&#9;selectionBox.Parent = instance
+&#9;&#9;return selectionBox
+&#9;end
+
+&#9;-- Add Light to Instance
+&#9;local function Light(instance)
+&#9;&#9;local light = pointLight:Clone()
+&#9;&#9;light.Range = light.Range + 2
+&#9;&#9;light.Parent = instance
+&#9;end
+
+&#9;-- Fade Out Objects with Transparency
+&#9;local function FadeOutObjects(objectsWithTransparency, fadeIncrement)
+&#9;&#9;repeat
+&#9;&#9;&#9;local lastObject = nil
+&#9;&#9;&#9;for _, object in pairs(objectsWithTransparency) do
+&#9;&#9;&#9;&#9;object.Transparency = object.Transparency + fadeIncrement
+&#9;&#9;&#9;&#9;lastObject = object
+&#9;&#9;&#9;end
+&#9;&#9;&#9;wait()
+&#9;&#9;until lastObject.Transparency &gt;= 1 or not lastObject
+&#9;end
+
+&#9;-- Main Dematerialize Function
+&#9;local character, humanoid = FindCharacterAncestor(subject)
+&#9;if character and humanoid then
+&#9;&#9;humanoid.WalkSpeed = 0
+
+&#9;&#9;local parts = {}
+&#9;&#9;for _, child in pairs(character:GetChildren()) do
+&#9;&#9;&#9;if child:IsA(&apos;BasePart&apos;) then
+&#9;&#9;&#9;&#9;child.Anchored = true
+&#9;&#9;&#9;&#9;--child.Transparency = 1
+&#9;&#9;&#9;&#9;table.insert(parts, child)
+&#9;&#9;&#9;elseif child:IsA(&apos;LocalScript&apos;) or child:IsA(&apos;Script&apos;) then
+&#9;&#9;&#9;&#9;
+&#9;&#9;&#9;end
+&#9;&#9;end
+
+&#9;&#9;local firstPart = parts[1] -- First part of the character
+&#9;&#9;local selectionBoxes = {}
+&#9;&#9;local firstSelectionBox = SelectionBoxify(firstPart)
+&#9;&#9;Light(firstPart)
+&#9;&#9;wait(0.05)
+
+&#9;&#9;for _, part in pairs(parts) do
+&#9;&#9;&#9;if part ~= firstPart then
+&#9;&#9;&#9;&#9;table.insert(selectionBoxes, SelectionBoxify(part))
+&#9;&#9;&#9;&#9;Light(part)
+&#9;&#9;&#9;end
+&#9;&#9;end
+
+&#9;&#9;local objectsWithTransparency = GetTransparentsRecursive(character)
+&#9;&#9;FadeOutObjects(objectsWithTransparency, 0.1)
+&#9;&#9;wait(0.5)
+
+&#9;&#9;humanoid.Health = 0
+&#9;&#9;debrisService:AddItem(character, 2)
+
+&#9;&#9;local fadeIncrement = 0.05
+&#9;&#9;Delay(0.2, function()
+&#9;&#9;&#9;FadeOutObjects({firstSelectionBox}, fadeIncrement)
+&#9;&#9;&#9;if character then
+&#9;&#9;&#9;&#9;--character:Destroy()
+&#9;&#9;&#9;end
+&#9;&#9;end)
+&#9;&#9;FadeOutObjects(selectionBoxes, fadeIncrement)
+&#9;end
+end
+
+-- Ensures player is loaded before proceeding
+local trueplayer = game.Players:GetPlayerFromCharacter(script.Parent.Parent.Parent)
+while trueplayer == nil do
+&#9;wait(.5)
+&#9;trueplayer = game.Players:GetPlayerFromCharacter(script.Parent.Parent.Parent)
+end
+print(&quot;found plr&quot;)
+
+function spin(vCharacter, torso, humanoid)
+&#9;if vCharacter and torso and humanoid then &#9;&#9;
+&#9;&#9;humanoid.WalkSpeed = 0.0
+&#9;&#9;--torso.CFrame = beam_2.CFrame + Vector3.new(0, -2, 0)
+&#9;&#9;torso.CFrame = torso.CFrame + Vector3.new(0, -2, 0)
+&#9;&#9;
+&#9;&#9;local bg = Instance.new(&quot;BodyGyro&quot;)
+&#9;&#9;bg.Name = &quot;Spin&quot;
+&#9;&#9;bg.maxTorque = Vector3.new(100000, 100000, 100000)
+&#9;&#9;bg.P = 100000
+&#9;&#9;bg.Parent = torso
+&#9;&#9;bg.cframe = torso.CFrame
+
+&#9;&#9;local fire = Instance.new(&quot;Fire&quot;)
+&#9;&#9;--fire.Parent = beam_3
+&#9;&#9;fire.Parent = torso
+&#9;&#9;fire.Color = Color3.new(0, 0, 0.6)
+&#9;&#9;fire.SecondaryColor = Color3.new(0, 0, 0)
+&#9;&#9;fire.Heat = 20
+&#9;&#9;fire.Size = 5
+&#9;&#9;
+&#9;&#9;local bv = Instance.new(&quot;BodyVelocity&quot;)
+&#9;&#9;bv.Name = &quot;Rise&quot;
+&#9;&#9;bv.Parent = torso
+&#9;&#9;bv.P = 100000
+&#9;&#9;bv.maxForce = Vector3.new(0, bv.P, 0)
+&#9;&#9;local v = Vector3.new(0, 0.1, 0)
+&#9;&#9;
+&#9;&#9;for i = 1, 180 do 
+&#9;&#9;&#9;bg.cframe = torso.CFrame * CFrame.Angles(0, i * math.pi / 10, 0)
+&#9;&#9;&#9;bv.velocity = v * i / 10
+&#9;&#9;&#9;wait()
+&#9;&#9;end
+&#9;&#9;
+&#9;&#9;if bg then bg:Remove() end
+&#9;&#9;if bv then bv:Remove() end
+&#9;&#9;if fire then fire:Remove() end
+&#9;&#9;humanoid.WalkSpeed = 16.0&#9;&#9;
+&#9;end
+end
+
+-- Gets the killer of the player
+function getKillerOfHumanoidIfStillInGame(humanoid)
+&#9;local tag = humanoid:FindFirstChild(&quot;creator&quot;)
+&#9;if tag and tag.Value.Parent then
+&#9;&#9;return tag.Value
+&#9;end
+&#9;return nil
+end
+
+-- Handles player death
+function onHumanoidDied(humanoid, player)
+&#9;local killer = getKillerOfHumanoidIfStillInGame(humanoid)
+&#9;if killer == trueplayer then
+&#9;&#9;local ran = math.random(1,2)
+&#9;&#9;if ran == 2 then
+&#9;&#9;&#9;spin(player.Character, player.Character:FindFirstChild(&quot;Torso&quot;), humanoid)
+&#9;&#9;&#9;local sound = script.Parent:WaitForChild(&quot;Sound&quot;):Clone()
+&#9;&#9;&#9;sound.Parent = player.Character:WaitForChild(&quot;Torso&quot;)
+&#9;&#9;&#9;sound.Pitch = math.random(0.9, 1.1)
+&#9;&#9;&#9;sound:Play()
+&#9;&#9;else
+&#9;&#9;&#9;local sound = script.Parent:WaitForChild(&quot;Sound1&quot;):Clone()
+&#9;&#9;&#9;sound.Parent = player.Character:WaitForChild(&quot;Torso&quot;)
+&#9;&#9;&#9;sound.Pitch = math.random(0.9, 1.1)
+&#9;&#9;&#9;sound:Play()
+&#9;&#9;&#9;DematerializeCharacter(player, trueplayer, game:GetService(&quot;Debris&quot;))
+&#9;&#9;end
+&#9;end
+end
+function onDummyHumDied(humanoid, player)
+&#9;local killer = getKillerOfHumanoidIfStillInGame(humanoid)
+&#9;if killer == trueplayer then
+&#9;&#9;local ran = math.random(1,2)
+&#9;&#9;if ran == 2 then
+&#9;&#9;&#9;local sound = script.Parent:WaitForChild(&quot;Sound&quot;):Clone()
+&#9;&#9;&#9;sound.Parent = player:WaitForChild(&quot;Torso&quot;)
+&#9;&#9;&#9;sound.Pitch = math.random(0.9, 1.1)
+&#9;&#9;&#9;sound:Play()
+&#9;&#9;&#9;spin(player, player:FindFirstChild(&quot;Torso&quot;), humanoid)
+&#9;&#9;else
+&#9;&#9;&#9;local sound = script.Parent:WaitForChild(&quot;Sound2&quot;):Clone()
+&#9;&#9;&#9;sound.Parent = player:WaitForChild(&quot;Torso&quot;)
+&#9;&#9;&#9;sound.Pitch = math.random(0.9, 1.1)
+&#9;&#9;&#9;sound:Play()
+&#9;&#9;&#9;DematerializeCharacter(player, trueplayer)
+&#9;&#9;end
+&#9;end
+end
+
+-- Handles player respawn
+--function onPlayerRespawn(property, player)
+--&#9;if property == &quot;Character&quot; and player.Character ~= nil then
+--&#9;&#9;local humanoid = player.Character:FindFirstChild(&quot;Humanoid&quot;)
+--&#9;&#9;if humanoid then
+--&#9;&#9;&#9;humanoid.Died:connect(function() onHumanoidDied(humanoid, player) end)
+--&#9;&#9;end
+--&#9;end
+--end
+
+-- Runs on player entering
+--function onPlayerEntered(newPlayer)
+--&#9;newPlayer.Changed:connect(function(property) onPlayerRespawn(property, newPlayer) end)
+--&#9;
+--&#9;if newPlayer.Character then
+--&#9;&#9;local humanoid = newPlayer.Character:FindFirstChild(&quot;Humanoid&quot;)
+--&#9;&#9;if humanoid then
+--&#9;&#9;&#9;humanoid.Died:connect(function() onHumanoidDied(humanoid, newPlayer) end)
+--&#9;&#9;end
+--&#9;end
+--end
+
+-- Loops through players already in the game
+--for _, player in pairs(game.Players:GetPlayers()) do
+--&#9;onPlayerEntered(player)
+--end
+
+-- Handles new players joining the game
+--game.Players.PlayerAdded:connect(onPlayerEntered)
+
+local debby = false
+game.Workspace.DescendantAdded:connect(function(obj)
+&#9;if obj.Name == &quot;creator&quot; then
+&#9;&#9;if obj.Value == trueplayer and debby == false and obj.Parent.Name == &quot;Humanoid&quot; then
+&#9;&#9;&#9;local hum = obj.Parent
+&#9;&#9;&#9;debby = true
+&#9;&#9;&#9;--spawn(function()
+&#9;&#9;&#9;&#9;--wait(.1)
+&#9;&#9;&#9;&#9;--debby = false
+&#9;&#9;&#9;--end)
+&#9;&#9;&#9;local connection
+&#9;&#9;&#9;if hum ~= nil then
+&#9;&#9;&#9;connection = hum.Died:connect(function() onDummyHumDied(obj.Parent, obj.Parent.Parent) end)
+&#9;&#9;&#9;end
+&#9;&#9;&#9;--humanoid.Died:connect(function() onDummyHumDied(obj.Parent, obj.Parent.Parent) end)
+&#9;&#9;&#9;wait(1.5)
+&#9;&#9;&#9;if obj == nil then
+&#9;&#9;&#9;&#9;connection:disconnect()
+&#9;&#9;&#9;&#9;if debby == true then debby = false end
+&#9;&#9;&#9;else
+&#9;&#9;&#9;&#9;connection:disconnect()
+&#9;&#9;&#9;&#9;if debby == true then debby = false end
+&#9;&#9;&#9;end
+&#9;&#9;end
+&#9;end
+end)
+
+spawn(function()
+&#9;while wait(1) do
+&#9;&#9;if script.Parent.Parent.Parent.Name == &quot;Workspace&quot; then
+&#9;&#9;&#9;script.Parent.Parent:Destroy()
+&#9;&#9;end
+&#9;end
+end)</ProtectedString>
+				</Properties>
+			</Item>
+			<Item class="SelectionBox" referent="RBX85DE1BF15EB24EE585299C94C1B4812E">
+				<Properties>
+					<Ref name="Adornee">RBX08BDFF62939E40CDB672DE51C97FD5E4</Ref>
+					<int name="Color">1019</int>
+					<string name="Name">SelectionBox</string>
+					<float name="Transparency">0.899999976</float>
+					<bool name="Visible">true</bool>
+				</Properties>
+			</Item>
+			<Item class="Fire" referent="RBXB63889C33B1B4EADA71F554F515F762E">
+				<Properties>
+					<Color3 name="Color">4278190207</Color3>
+					<bool name="Enabled">true</bool>
+					<string name="Name">Fire</string>
+					<Color3 name="SecondaryColor">4278255615</Color3>
+					<float name="heat_xml">25</float>
+					<float name="size_xml">2.5</float>
+				</Properties>
+			</Item>
+			<Item class="Sound" referent="RBX4AA9EFFE8C154275ABE62D44D1421805">
+				<Properties>
+					<bool name="Looped">false</bool>
+					<string name="Name">Sound</string>
+					<float name="Pitch">1</float>
+					<bool name="PlayOnRemove">false</bool>
+					<Content name="SoundId"><url>rbxassetid://1620</url></Content>
+					<float name="Volume">1</float>
+				</Properties>
+			</Item>
+			<Item class="Sound" referent="RBX1883B794030F4ED889717FAAE90D6541">
+				<Properties>
+					<bool name="Looped">false</bool>
+					<string name="Name">Sound2</string>
+					<float name="Pitch">1</float>
+					<bool name="PlayOnRemove">false</bool>
+					<Content name="SoundId"><url>rbxassetid://1621</url></Content>
+					<float name="Volume">1</float>
+				</Properties>
+			</Item>
+		</Item>
+	</Item>
+</roblox>

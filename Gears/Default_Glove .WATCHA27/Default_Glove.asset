@@ -1,0 +1,983 @@
+<roblox xmlns:xmime="http://www.w3.org/2005/05/xmlmime" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.roblox.com/roblox.xsd" version="4">
+	<External>null</External>
+	<External>nil</External>
+	<Item class="Tool" referent="RBXC42AEF97B75A4088B7AB48901501EA2D">
+		<Properties>
+			<bool name="CanBeDropped">true</bool>
+			<bool name="Enabled">true</bool>
+			<CoordinateFrame name="Grip">
+				<X>-0.0320000015</X>
+				<Y>0.667999983</Y>
+				<Z>0</Z>
+				<R00>0</R00>
+				<R01>0.999893069</R01>
+				<R02>-0.0146261454</R02>
+				<R10>0</R10>
+				<R11>0.0146261454</R11>
+				<R12>0.999893069</R12>
+				<R20>1</R20>
+				<R21>-0</R21>
+				<R22>0</R22>
+			</CoordinateFrame>
+			<bool name="ManualActivationOnly">false</bool>
+			<string name="Name">Default</string>
+			<Content name="TextureId"><null></null></Content>
+			<string name="ToolTip"></string>
+		</Properties>
+		<Item class="Part" referent="RBX8643535FFEF94FF481598B9DBF82A8A3">
+			<Properties>
+				<bool name="Anchored">false</bool>
+				<float name="BackParamA">-0.5</float>
+				<float name="BackParamB">0.5</float>
+				<token name="BackSurface">0</token>
+				<token name="BackSurfaceInput">0</token>
+				<float name="BottomParamA">-0.5</float>
+				<float name="BottomParamB">0.5</float>
+				<token name="BottomSurface">2</token>
+				<token name="BottomSurfaceInput">0</token>
+				<int name="BrickColor">1003</int>
+				<CoordinateFrame name="CFrame">
+					<X>-0.0100000054</X>
+					<Y>3.299963</Y>
+					<Z>0.419972003</Z>
+					<R00>1</R00>
+					<R01>0</R01>
+					<R02>0</R02>
+					<R10>0</R10>
+					<R11>1</R11>
+					<R12>0</R12>
+					<R20>0</R20>
+					<R21>0</R21>
+					<R22>1</R22>
+				</CoordinateFrame>
+				<bool name="CanCollide">true</bool>
+				<float name="Elasticity">0.5</float>
+				<float name="Friction">0.300000012</float>
+				<float name="FrontParamA">-0.5</float>
+				<float name="FrontParamB">0.5</float>
+				<token name="FrontSurface">0</token>
+				<token name="FrontSurfaceInput">0</token>
+				<float name="LeftParamA">-0.5</float>
+				<float name="LeftParamB">0.5</float>
+				<token name="LeftSurface">0</token>
+				<token name="LeftSurfaceInput">0</token>
+				<bool name="Locked">false</bool>
+				<token name="Material">256</token>
+				<string name="Name">Handle</string>
+				<float name="Reflectance">0</float>
+				<float name="RightParamA">-0.5</float>
+				<float name="RightParamB">0.5</float>
+				<token name="RightSurface">0</token>
+				<token name="RightSurfaceInput">0</token>
+				<Vector3 name="RotVelocity">
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</Vector3>
+				<float name="TopParamA">-0.5</float>
+				<float name="TopParamB">0.5</float>
+				<token name="TopSurface">2</token>
+				<token name="TopSurfaceInput">0</token>
+				<float name="Transparency">0</float>
+				<Vector3 name="Velocity">
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</Vector3>
+				<token name="formFactorRaw">3</token>
+				<token name="shape">1</token>
+				<Vector3 name="size">
+					<X>0.200000003</X>
+					<Y>1.48899996</Y>
+					<Z>0.200000003</Z>
+				</Vector3>
+			</Properties>
+			<Item class="Weld" referent="RBX79EDDE2331384293ABBAFBE38EE2F7CC">
+				<Properties>
+					<CoordinateFrame name="C0">
+						<X>0.25</X>
+						<Y>-2</Y>
+						<Z>0</Z>
+						<R00>1</R00>
+						<R01>0</R01>
+						<R02>0</R02>
+						<R10>0</R10>
+						<R11>1</R11>
+						<R12>0</R12>
+						<R20>0</R20>
+						<R21>0</R21>
+						<R22>1</R22>
+					</CoordinateFrame>
+					<CoordinateFrame name="C1">
+						<X>0</X>
+						<Y>0</Y>
+						<Z>0</Z>
+						<R00>1</R00>
+						<R01>0</R01>
+						<R02>0</R02>
+						<R10>0</R10>
+						<R11>1</R11>
+						<R12>0</R12>
+						<R20>0</R20>
+						<R21>0</R21>
+						<R22>1</R22>
+					</CoordinateFrame>
+					<string name="Name">Weld</string>
+					<Ref name="Part0">RBX8643535FFEF94FF481598B9DBF82A8A3</Ref>
+					<Ref name="Part1">RBX56EEBA2DC5664873A8426BEC3195B5F5</Ref>
+				</Properties>
+			</Item>
+		</Item>
+		<Item class="Part" referent="RBX56EEBA2DC5664873A8426BEC3195B5F5">
+			<Properties>
+				<bool name="Anchored">false</bool>
+				<float name="BackParamA">-0.5</float>
+				<float name="BackParamB">0.5</float>
+				<token name="BackSurface">0</token>
+				<token name="BackSurfaceInput">0</token>
+				<float name="BottomParamA">-0.5</float>
+				<float name="BottomParamB">0.5</float>
+				<token name="BottomSurface">2</token>
+				<token name="BottomSurfaceInput">0</token>
+				<int name="BrickColor">1001</int>
+				<CoordinateFrame name="CFrame">
+					<X>0.239999995</X>
+					<Y>1.299963</Y>
+					<Z>0.419972003</Z>
+					<R00>1</R00>
+					<R01>0</R01>
+					<R02>0</R02>
+					<R10>0</R10>
+					<R11>1</R11>
+					<R12>0</R12>
+					<R20>0</R20>
+					<R21>0</R21>
+					<R22>1</R22>
+				</CoordinateFrame>
+				<bool name="CanCollide">false</bool>
+				<float name="Elasticity">0.5</float>
+				<float name="Friction">0.300000012</float>
+				<float name="FrontParamA">-0.5</float>
+				<float name="FrontParamB">0.5</float>
+				<token name="FrontSurface">0</token>
+				<token name="FrontSurfaceInput">0</token>
+				<float name="LeftParamA">-0.5</float>
+				<float name="LeftParamB">0.5</float>
+				<token name="LeftSurface">0</token>
+				<token name="LeftSurfaceInput">0</token>
+				<bool name="Locked">false</bool>
+				<token name="Material">800</token>
+				<string name="Name">Glove</string>
+				<float name="Reflectance">0</float>
+				<float name="RightParamA">-0.5</float>
+				<float name="RightParamB">0.5</float>
+				<token name="RightSurface">0</token>
+				<token name="RightSurfaceInput">0</token>
+				<Vector3 name="RotVelocity">
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</Vector3>
+				<float name="TopParamA">-0.5</float>
+				<float name="TopParamB">0.5</float>
+				<token name="TopSurface">2</token>
+				<token name="TopSurfaceInput">0</token>
+				<float name="Transparency">0</float>
+				<Vector3 name="Velocity">
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</Vector3>
+				<token name="formFactorRaw">3</token>
+				<token name="shape">1</token>
+				<Vector3 name="size">
+					<X>2.5</X>
+					<Y>2.5</Y>
+					<Z>1.70000005</Z>
+				</Vector3>
+			</Properties>
+			<Item class="SpecialMesh" referent="RBX4186E726C8E444F5B6FC379E6AAAD232">
+				<Properties>
+					<token name="LODX">2</token>
+					<token name="LODY">2</token>
+					<Content name="MeshId"><url>rbxassetid://32054761</url></Content>
+					<token name="MeshType">5</token>
+					<string name="Name">Mesh</string>
+					<Vector3 name="Offset">
+						<X>0</X>
+						<Y>0</Y>
+						<Z>0</Z>
+					</Vector3>
+					<Vector3 name="Scale">
+						<X>0.625</X>
+						<Y>0.625</Y>
+						<Z>0.850000024</Z>
+					</Vector3>
+					<Content name="TextureId"><null></null></Content>
+					<Vector3 name="VertexColor">
+						<X>1</X>
+						<Y>1</Y>
+						<Z>1</Z>
+					</Vector3>
+				</Properties>
+			</Item>
+			<Item class="Decal" referent="RBXB63529BA965C470EA8A4438D0BAA9705">
+				<Properties>
+					<token name="Face">5</token>
+					<string name="Name">Decal</string>
+					<float name="Shiny">20</float>
+					<float name="Specular">0</float>
+					<Content name="Texture"><null></null></Content>
+					<float name="Transparency">0</float>
+				</Properties>
+			</Item>
+		</Item>
+		<Item class="Script" referent="RBXE7E00DECB11C42FD9325E0134FE062E4">
+			<Properties>
+				<bool name="Disabled">false</bool>
+				<Content name="LinkedSource"><null></null></Content>
+				<string name="Name">Script</string>
+				<ProtectedString name="Source"><![CDATA[function Knockback(hit, playerlookvector, power, timetoremove, isInverse, removeRotation)
+	local bodyVelocity = Instance.new("BodyVelocity")
+	bodyVelocity.Parent = hit.Parent.HumanoidRootPart
+	bodyVelocity.maxForce = Vector3.new(4000,4000,4000)
+	if isInverse ~= nil and isInverse == true then
+		bodyVelocity.velocity = Vector3.new(power, power, power) * (-playerlookvector + Vector3.new(0, 0.5, 0))
+	else
+		bodyVelocity.velocity = Vector3.new(power, power, power) * (playerlookvector + Vector3.new(0, 0.5, 0))
+	end
+	
+	if removeRotation == nil then
+		local rot = Instance.new("BodyAngularVelocity",hit.Parent.HumanoidRootPart)
+		rot.angularvelocity = Vector3.new(1,2,1) * math.pi * 5
+		rot.maxTorque = Vector3.new(2,5,2) *math.huge
+		rot.P = 5000
+		game:GetService("Debris"):AddItem(rot,0.5)
+	end
+	game:GetService("Debris"):AddItem(bodyVelocity, timetoremove)
+end
+
+script.Parent.b.OnServerEvent:connect(function(player, hit)
+	if player.Name == hit.Parent.Name then 
+		return 
+	end
+	local character = hit.Parent
+	local sound = Instance.new("Sound")
+	local humanoid = character:WaitForChild("Humanoid")
+	local part = character.PrimaryPart
+	
+	sound.Parent = character.HumanoidRootPart
+	sound.SoundId = "rbxassetid://5213679380"
+	sound:Play()
+	character.Humanoid.PlatformStand = false
+	sound.Volume = 2.5
+	Knockback(hit, player.Character.HumanoidRootPart.CFrame.lookVector, 50, 0.5)
+	wait(1.55)
+	character.Humanoid.PlatformStand = false
+end)
+script.Parent.Fart.OnServerEvent:connect(function(player, hit)
+	local sounds = script.Parent.Farts:GetChildren()
+	local randomizing = math.random(1, #sounds)
+	local Song = sounds[randomizing]:Clone()
+	Song.Parent = player.Character:FindFirstChild("HumanoidRootPart")
+	Song:Play()
+	wait(2)
+	Song:Destroy()
+end)]]></ProtectedString>
+			</Properties>
+		</Item>
+		<Item class="LocalScript" referent="RBX5F94770CDAB14313B9AB50B73BB6E1F5">
+			<Properties>
+				<bool name="Disabled">false</bool>
+				<Content name="LinkedSource"><null></null></Content>
+				<string name="Name">LocalScript</string>
+				<ProtectedString name="Source"><![CDATA[-- written by meditext
+-- real
+local glovedebounce = false
+local ContextActionService = game:GetService("ContextActionService")
+local used = false
+local habilityDebounce = false
+local CooldownModule_upvr = require(script:WaitForChild("Cooldown"))
+local TweenService = require(script.Parent:WaitForChild("TweenService"))
+
+script.Parent.Equipped:connect(function() -- Line 38
+	--[[ Upvalues[2]:
+		[1]: ReplicatedStorage_upvr (readonly)
+		[2]: var4_upvw (read and write)
+	]]
+
+slaptrack = script.Parent.Parent.Humanoid:LoadAnimation(script:WaitForChild("Animation")) -- Setting global
+	used = true
+end)
+script.Parent.Unequipped:connect(function() -- Line 42
+	--[[ Upvalues[1]:
+		[1]: var4_upvw (read and write)
+	]]
+	used = false
+end)
+script.Parent.Activated:connect(function() -- Line 46
+	--[[ Upvalues[1]:
+		[1]: var1_upvw (read and write)
+	]]
+	if not glovedebounce then
+		glovedebounce = true
+		slaptrack:Play()
+		wait(1)
+		glovedebounce = false
+	end
+end)
+local var16_upvw = false
+script.Parent:WaitForChild("Glove").Touched:connect(function(arg1) -- Line 55
+	--[[ Upvalues[3]:
+		[1]: var16_upvw (read and write)
+		[2]: var1_upvw (read and write)
+		[3]: ReplicatedStorage_upvr (readonly)
+	]]
+	if arg1.Parent ~= script.Parent.Parent and arg1.Parent:FindFirstChild("Humanoid") and arg1:IsA("BasePart") and not var16_upvw and glovedebounce then
+		var16_upvw = true
+		script.Parent.b:FireServer(arg1)
+		wait(1)
+		var16_upvw = false
+	end
+end)
+local function mobilebuttonfunction_upvr()
+		if used and not habilityDebounce then
+		habilityDebounce = true
+		if game.Players.LocalPlayer.Character:FindFirstChild("Humanoid") then
+			game.Players.LocalPlayer.Character.Humanoid.WalkSpeed = 40
+			TweenService:Create(game.Players.LocalPlayer.Character.Humanoid, {
+				Time = 1,
+				EasingStyle = "Cubic",
+				EasingDirection = "In",
+				RepeatCount = 0,
+				Reverses = false
+			}, {
+				WalkSpeed = 20
+			}):Play()
+		end
+		local fart = Instance.new("Sound")
+		fart.SoundId = "rbxassetid://5274463739"
+		fart.Volume = 3
+		fart.TimePosition = 0.25
+		fart.Parent = game.Players.LocalPlayer.Character.HumanoidRootPart
+		fart:Play()
+		-- ReplicatedStorage_upvr.b:FireServer("ReplicateSound") -- replicates the sound for server.
+		TweenService:Create(workspace.Camera, {
+				Time = 0.1,
+				EasingStyle = "Linear",
+				EasingDirection = "In",
+				RepeatCount = 0,
+				Reverses = false
+			}, {
+				FieldOfView = 80
+			}):Play()
+		delay(0.1, function() -- Line 21
+			TweenService:Create(workspace.Camera, {
+				Time = 0.9,
+				EasingStyle = "Cubic",
+				EasingDirection = "In",
+				RepeatCount = 0,
+				Reverses = false
+			}, {
+				FieldOfView = 70
+			}):Play()
+		end)
+		CooldownModule_upvr(3.5)
+		fart:Destroy()
+		habilityDebounce = false
+	else
+		shared.Cooldown()	
+	end
+end
+-- Function to set up the mobile button
+local function mobike(_, state)
+	if state == Enum.UserInputState.Begin then
+		mobilebuttonfunction_upvr()
+	end
+end
+game:GetService("UserInputService").InputBegan:connect(function(arg1, arg2) -- Line 28
+	--[[ Upvalues[1]:
+		[1]: mobilebuttonfunction_upvr (readonly)
+	]]
+	if arg2 then return end
+	if arg1.KeyCode == Enum.KeyCode.ButtonL2 or arg1.KeyCode == Enum.KeyCode.E then
+		mobilebuttonfunction_upvr()
+	end
+end)
+function setupMobileButton()
+	ContextActionService:BindActionToInputTypes("Ebutton", mobike, true, Enum.KeyCode.E)
+	local button = ContextActionService:GetButton("Ebutton")
+	if button then
+		ContextActionService:SetPosition("Ebutton", UDim2.new(0.5, -25, -0.25, 0))
+		button.Size = UDim2.new(0.4, 0, 0.4, 0)
+		button.Visible = true
+	else
+		print("Ebutton not found after setup")
+	end
+
+	ContextActionService:SetImage("Ebutton", "rbxassetid://6430911114")
+	-- Ensure button visibility
+
+end
+setupMobileButton()]]></ProtectedString>
+			</Properties>
+			<Item class="Animation" referent="RBXCF557A7C5B7340CCA896380C60F1943F">
+				<Properties>
+					<Content name="AnimationId"><url>rbxassetid://36830</url></Content>
+					<string name="Name">Animation</string>
+				</Properties>
+			</Item>
+			<Item class="ScreenGui" referent="RBX0086B181C81247348794AD4DA78260BC">
+				<Properties>
+					<string name="Name">CD</string>
+				</Properties>
+				<Item class="Frame" referent="RBXFC1DAA3583A84E448B5DFD1BF88F342D">
+					<Properties>
+						<bool name="Active">false</bool>
+						<Color3 name="BackgroundColor3">4278190080</Color3>
+						<float name="BackgroundTransparency">0</float>
+						<Color3 name="BorderColor3">4279970357</Color3>
+						<int name="BorderSizePixel">1</int>
+						<bool name="ClipsDescendants">false</bool>
+						<bool name="Draggable">false</bool>
+						<string name="Name">Main</string>
+						<Ref name="NextSelectionDown">null</Ref>
+						<Ref name="NextSelectionLeft">null</Ref>
+						<Ref name="NextSelectionRight">null</Ref>
+						<Ref name="NextSelectionUp">null</Ref>
+						<UDim2 name="Position">
+							<XS>8</XS>
+							<XO>0</XO>
+							<YS>0.699999988</YS>
+							<YO>0</YO>
+						</UDim2>
+						<float name="Rotation">0</float>
+						<bool name="Selectable">false</bool>
+						<Ref name="SelectionImageObject">null</Ref>
+						<UDim2 name="Size">
+							<XS>0</XS>
+							<XO>100</XO>
+							<YS>0</YS>
+							<YO>100</YO>
+						</UDim2>
+						<token name="SizeConstraint">0</token>
+						<token name="Style">0</token>
+						<bool name="Visible">true</bool>
+						<int name="ZIndex">1</int>
+					</Properties>
+					<Item class="Frame" referent="RBXDD6D9E45BA84479F84F23D5414E3D29A">
+						<Properties>
+							<bool name="Active">false</bool>
+							<Color3 name="BackgroundColor3">4283519313</Color3>
+							<float name="BackgroundTransparency">0</float>
+							<Color3 name="BorderColor3">4279970357</Color3>
+							<int name="BorderSizePixel">1</int>
+							<bool name="ClipsDescendants">false</bool>
+							<bool name="Draggable">false</bool>
+							<string name="Name">Background</string>
+							<Ref name="NextSelectionDown">null</Ref>
+							<Ref name="NextSelectionLeft">null</Ref>
+							<Ref name="NextSelectionRight">null</Ref>
+							<Ref name="NextSelectionUp">null</Ref>
+							<UDim2 name="Position">
+								<XS>0.0199999996</XS>
+								<XO>0</XO>
+								<YS>0.0199999996</YS>
+								<YO>0</YO>
+							</UDim2>
+							<float name="Rotation">0</float>
+							<bool name="Selectable">false</bool>
+							<Ref name="SelectionImageObject">null</Ref>
+							<UDim2 name="Size">
+								<XS>0</XS>
+								<XO>95</XO>
+								<YS>0</YS>
+								<YO>95</YO>
+							</UDim2>
+							<token name="SizeConstraint">0</token>
+							<token name="Style">0</token>
+							<bool name="Visible">true</bool>
+							<int name="ZIndex">1</int>
+						</Properties>
+						<Item class="Frame" referent="RBXC259269298B54F4FA4B6AE5B5398467F">
+							<Properties>
+								<bool name="Active">false</bool>
+								<Color3 name="BackgroundColor3">4290690750</Color3>
+								<float name="BackgroundTransparency">0</float>
+								<Color3 name="BorderColor3">4279970357</Color3>
+								<int name="BorderSizePixel">1</int>
+								<bool name="ClipsDescendants">false</bool>
+								<bool name="Draggable">false</bool>
+								<string name="Name">Timer</string>
+								<Ref name="NextSelectionDown">null</Ref>
+								<Ref name="NextSelectionLeft">null</Ref>
+								<Ref name="NextSelectionRight">null</Ref>
+								<Ref name="NextSelectionUp">null</Ref>
+								<UDim2 name="Position">
+									<XS>0</XS>
+									<XO>0</XO>
+									<YS>0</YS>
+									<YO>0</YO>
+								</UDim2>
+								<float name="Rotation">0</float>
+								<bool name="Selectable">false</bool>
+								<Ref name="SelectionImageObject">null</Ref>
+								<UDim2 name="Size">
+									<XS>1</XS>
+									<XO>0</XO>
+									<YS>1</YS>
+									<YO>0</YO>
+								</UDim2>
+								<token name="SizeConstraint">0</token>
+								<token name="Style">0</token>
+								<bool name="Visible">true</bool>
+								<int name="ZIndex">1</int>
+							</Properties>
+						</Item>
+						<Item class="TextLabel" referent="RBX65BB7ACE1A3844B494BB38EF6899E4F5">
+							<Properties>
+								<bool name="Active">false</bool>
+								<Color3 name="BackgroundColor3">4294967295</Color3>
+								<float name="BackgroundTransparency">1</float>
+								<Color3 name="BorderColor3">4279970357</Color3>
+								<int name="BorderSizePixel">1</int>
+								<bool name="ClipsDescendants">false</bool>
+								<bool name="Draggable">false</bool>
+								<token name="Font">0</token>
+								<token name="FontSize">0</token>
+								<string name="Name">TextLabel</string>
+								<Ref name="NextSelectionDown">null</Ref>
+								<Ref name="NextSelectionLeft">null</Ref>
+								<Ref name="NextSelectionRight">null</Ref>
+								<Ref name="NextSelectionUp">null</Ref>
+								<UDim2 name="Position">
+									<XS>0.0315789469</XS>
+									<XO>0</XO>
+									<YS>0.24210526</YS>
+									<YO>0</YO>
+								</UDim2>
+								<float name="Rotation">0</float>
+								<bool name="Selectable">false</bool>
+								<Ref name="SelectionImageObject">null</Ref>
+								<UDim2 name="Size">
+									<XS>0</XS>
+									<XO>89</XO>
+									<YS>0</YS>
+									<YO>50</YO>
+								</UDim2>
+								<token name="SizeConstraint">0</token>
+								<string name="Text">ABILITY</string>
+								<Color3 name="TextColor3">4294953627</Color3>
+								<bool name="TextScaled">true</bool>
+								<Color3 name="TextStrokeColor3">4278190080</Color3>
+								<float name="TextStrokeTransparency">0</float>
+								<float name="TextTransparency">0</float>
+								<bool name="TextWrapped">true</bool>
+								<token name="TextXAlignment">2</token>
+								<token name="TextYAlignment">1</token>
+								<bool name="Visible">true</bool>
+								<int name="ZIndex">1</int>
+							</Properties>
+						</Item>
+					</Item>
+				</Item>
+			</Item>
+			<Item class="ModuleScript" referent="RBX0C30608AB05C40FA84395C5FA5549E14">
+				<Properties>
+					<Content name="LinkedSource"><null></null></Content>
+					<string name="Name">Cooldown</string>
+					<ProtectedString name="Source"><![CDATA[-- mah firzt tyme writin a modul.
+local ts = game:GetService("TweenService")
+local stuff = script.Parent.CD
+local player = game.Players.LocalPlayer
+
+local activate = function(secs)
+	local clone = stuff:Clone()
+	clone.Parent = player.PlayerGui
+	local hi = clone.Main
+	local slide = hi.Background.Timer
+	hi:TweenPosition(UDim2.new(0.8, 0, 0.7, 0),Enum.EasingDirection.Out,Enum.EasingStyle.Sine, 0.5,false)
+	slide:TweenSize(UDim2.new(0, 0, 1, 0),Enum.EasingDirection.Out,Enum.EasingStyle.Linear, secs,false)
+	wait(tonumber(secs))
+	clone:Destroy()
+end
+
+return activate]]></ProtectedString>
+				</Properties>
+			</Item>
+		</Item>
+		<Item class="RemoteEvent" referent="RBXF1001A1C23DC4C6998837F7BBA2F1980">
+			<Properties>
+				<string name="Name">b</string>
+			</Properties>
+		</Item>
+		<Item class="RemoteEvent" referent="RBX1A8EE2B154C0407BB7AF9CB25CE22A39">
+			<Properties>
+				<string name="Name">Fart</string>
+			</Properties>
+		</Item>
+		<Item class="Folder" referent="RBXA4436F73977C4DCEB098D28BE66B4556">
+			<Properties>
+				<string name="Name">Farts</string>
+			</Properties>
+			<Item class="Sound" referent="RBX2A3432BB4903496D8826BD9DDE1B1273">
+				<Properties>
+					<bool name="Looped">false</bool>
+					<string name="Name">Fart1</string>
+					<float name="Pitch">1</float>
+					<bool name="PlayOnRemove">false</bool>
+					<Content name="SoundId"><url>rbxassetid://357613509</url></Content>
+					<float name="Volume">0.5</float>
+				</Properties>
+			</Item>
+			<Item class="Sound" referent="RBXA220218B246048B4AA426141A5E240DF">
+				<Properties>
+					<bool name="Looped">false</bool>
+					<string name="Name">Fart2</string>
+					<float name="Pitch">1</float>
+					<bool name="PlayOnRemove">false</bool>
+					<Content name="SoundId"><url>rbxassetid://154967038</url></Content>
+					<float name="Volume">0.5</float>
+				</Properties>
+			</Item>
+			<Item class="Sound" referent="RBXB4EBE1134A2C4CFA896941A06DCA64A3">
+				<Properties>
+					<bool name="Looped">false</bool>
+					<string name="Name">Fart3</string>
+					<float name="Pitch">1</float>
+					<bool name="PlayOnRemove">false</bool>
+					<Content name="SoundId"><url>rbxassetid://3475233802</url></Content>
+					<float name="Volume">0.5</float>
+				</Properties>
+			</Item>
+			<Item class="Sound" referent="RBX285E58BEC34144B185F50EC831F24816">
+				<Properties>
+					<bool name="Looped">false</bool>
+					<string name="Name">Fart4</string>
+					<float name="Pitch">1</float>
+					<bool name="PlayOnRemove">false</bool>
+					<Content name="SoundId"><url>rbxassetid://4761049714</url></Content>
+					<float name="Volume">0.5</float>
+				</Properties>
+			</Item>
+			<Item class="Sound" referent="RBXDD1FDEBD2DF24BFB80E428E6202A363B">
+				<Properties>
+					<bool name="Looped">false</bool>
+					<string name="Name">Fart5</string>
+					<float name="Pitch">1</float>
+					<bool name="PlayOnRemove">false</bool>
+					<Content name="SoundId"><url>rbxassetid://174658105</url></Content>
+					<float name="Volume">0.5</float>
+				</Properties>
+			</Item>
+			<Item class="Sound" referent="RBXD5416C27A74C4DC693F775DEE20AE062">
+				<Properties>
+					<bool name="Looped">false</bool>
+					<string name="Name">Fart6</string>
+					<float name="Pitch">1</float>
+					<bool name="PlayOnRemove">false</bool>
+					<Content name="SoundId"><url>rbxassetid://4792670386</url></Content>
+					<float name="Volume">0.5</float>
+				</Properties>
+			</Item>
+		</Item>
+		<Item class="ModuleScript" referent="RBXECC20348ED7242B386C1082624EA31E0">
+			<Properties>
+				<Content name="LinkedSource"><null></null></Content>
+				<string name="Name">TweenService</string>
+				<ProtectedString name="Source"><![CDATA[-- NOT made by meditext
+-- this is a port done by ChatGPT, using the official sources from ROBLOX, like EasingStyles.
+--[[
+	The usage of this Module Script is pretty simillar to what you use with TweenService.
+	You can pretty much use Tables to define a property to be modified, essentially the TweenInfo is an actual table.
+	Example:
+	local tween = TweenService:Create(part, {
+		Time = 1,
+		EasingStyle = "Bounce",
+		EasingDirection = "Out",
+		RepeatCount = 2,        -- will play 3 total (original + 2 repeats)
+		Reverses = true
+	}, {
+		Position = Vector3.new(0, 50, 0)
+	})
+	Keep in mind that you must use strings instead of Enums, otherwise it won't work.
+	
+	Supported value types: Vector2, Vector3, Color3, CFrame (limited), UDim2, UDim
+	Supported Styles: Bounce, Elastic, Cubic, Linear, Constant
+	
+	There are still plans to implement more styles, so just wait until the next version release.
+	
+	VERSION: 1.0
+]]--
+local RunService = game:GetService("RunService")
+local EasingModule = require(script.EasingStyles)
+
+-- Minimal BindableEvent replacement (2015-compatible)
+local function CreateSignal()
+	local bindable = Instance.new("BindableEvent")
+	return {
+		Connect = function(self, fn)
+			return bindable.Event:connect(fn)
+		end,
+		Fire = function(_, ...)
+			bindable:Fire(...)
+		end,
+		Event = bindable.Event
+	}
+end
+
+-- Safe interpolation
+local function LerpValues(a, b, alpha)
+	local aType = type(a)
+
+	if aType == "number" then
+		return a + (b - a) * alpha
+	elseif aType == "userdata" then
+		if pcall(function() return a.X and a.Y and a.Z end) then
+			return Vector3.new(
+				a.X + (b.X - a.X) * alpha,
+				a.Y + (b.Y - a.Y) * alpha,
+				a.Z + (b.Z - a.Z) * alpha
+			)
+		elseif pcall(function() return a.X and a.Y end) then
+			return Vector2.new(
+				a.X + (b.X - a.X) * alpha,
+				a.Y + (b.Y - a.Y) * alpha
+			)
+		elseif pcall(function() return a.r and a.g and a.b end) then
+			return Color3.new(
+				a.r + (b.r - a.r) * alpha,
+				a.g + (b.g - a.g) * alpha,
+				a.b + (b.b - a.b) * alpha
+			)
+		elseif pcall(function() return a.p end) then
+			local pos = a.p + (b.p - a.p) * alpha
+			return CFrame.new(pos)
+		elseif pcall(function() return a.X.Scale end) then
+			return UDim2.new(
+				a.X.Scale + (b.X.Scale - a.X.Scale) * alpha,
+				a.X.Offset + (b.X.Offset - a.X.Offset) * alpha,
+				a.Y.Scale + (b.Y.Scale - a.Y.Scale) * alpha,
+				a.Y.Offset + (b.Y.Offset - a.Y.Offset) * alpha
+			)
+		elseif pcall(function() return a.Scale and a.Offset end) then
+			return UDim.new(
+				a.Scale + (b.Scale - a.Scale) * alpha,
+				a.Offset + (b.Offset - a.Offset) * alpha
+			)
+		end
+	end
+
+	warn("Unsupported tween type:", aType)
+	return b
+end
+
+-- Since math.clamp is not present, this function is added here
+function clamp(value, min, max)
+    if value < min then
+        return min
+    elseif value > max then
+        return max
+    else
+        return value
+    end
+end
+
+local CustomTween = {}
+
+function CustomTween:Create(instance, tweenInfo, goal)
+	local self = {}
+	
+	self.Instance = instance
+	self.Goal = goal
+	self.TweenInfo = tweenInfo
+	self.Duration = tweenInfo.Time or 1
+	self.Style = tweenInfo.EasingStyle or "Linear"
+	self.Direction = tweenInfo.EasingDirection or "In"
+	self.RepeatCount = tweenInfo.RepeatCount or 0
+	self.Reverses = tweenInfo.Reverses or false
+
+	self.StartValues = {}
+	self.StartTime = 0
+	self.IsPlaying = false
+	self.IsPaused = false
+	self.PauseTime = 0
+	self.Completed = CreateSignal()
+	
+	-- New state for repeat/reverse
+	local currentCycle = 0
+	local isReversed = false
+
+	for prop, target in pairs(goal) do
+		local ok, val = pcall(function() return instance[prop] end)
+		if ok then
+			self.StartValues[prop] = val
+		end
+	end
+
+	local connection = nil
+
+	function self:Play()
+		if self.IsPlaying then return end
+		self.IsPlaying = true
+		self.StartTime = tick() - (self.PauseTime or 0)
+		self.IsPaused = false
+
+		connection = RunService.RenderStepped:connect(function()
+			local elapsed = tick() - self.StartTime
+			local percent = clamp(elapsed / self.Duration, 0, 1)
+			
+			local effectivePercent = isReversed and (1 - percent) or percent
+			local eased = 1 - EasingModule.GetEasing(self.Style, self.Direction, effectivePercent)
+
+			for prop, goal in pairs(self.Goal) do
+				local start = self.StartValues[prop]
+				if start ~= nil then
+					local interpolated = LerpValues(start, goal, eased)
+					pcall(function()
+						self.Instance[prop] = interpolated
+					end)
+				end
+			end
+
+			if percent >= 1 then
+				currentCycle = currentCycle + 1
+				if currentCycle <= self.RepeatCount then
+					if self.Reverses then isReversed = not isReversed end
+					self.StartTime = tick()
+				else
+					connection:disconnect()
+					self.IsPlaying = false
+					self.Completed:Fire()
+				end
+			end
+		end)
+	end
+
+	function self:Pause()
+		if not self.IsPlaying or self.IsPaused then return end
+		self.IsPaused = true
+		self.PauseTime = tick() - self.StartTime
+		self.IsPlaying = false
+		if connection then connection:disconnect() end
+	end
+
+	function self:Cancel()
+		self.IsPlaying = false
+		self.IsPaused = false
+		if connection then connection:disconnect() end
+	end
+
+	return self
+end
+
+
+return CustomTween
+]]></ProtectedString>
+			</Properties>
+			<Item class="ModuleScript" referent="RBXFDB4B30E06974AC2BCDCED684BF003B3">
+				<Properties>
+					<Content name="LinkedSource"><null></null></Content>
+					<string name="Name">EasingStyles</string>
+					<ProtectedString name="Source"><![CDATA[local module = {}
+
+--Ignore semicolons. Converted from C++
+
+module.GetEasing = function(style, direction, percent)
+	if style == "Bounce" then
+		if direction == "Out" then
+			return 1 - easeOut(percent, bounce)
+		elseif direction == "In" then
+			return 1 - bounce(percent)
+		else
+			return 1 - easeInOut(percent, bounce)
+		end
+	elseif style == "Elastic" then
+		if direction == "Out" then
+			local totalTime = 1
+			local p = totalTime*.3;
+			local t = 1 - percent;
+			local s = p/4;
+			return (1 +2^(-10*t) * math.sin( (t*totalTime-s)*(math.pi*2)/p ));
+		elseif direction == "In" then
+			local totalTime = 1
+			local p = totalTime*.3;
+			local t = percent;
+			local s = p/4;
+			return 1 - (1 + 2^(-10*t) * math.sin( (t*totalTime-s)*(math.pi*2)/p ));
+		elseif direction == "InOut" then
+			local t = percent *2;
+			local p = (.3*1.5);
+			local s = p/4;
+			if (t < 1) then
+				t = t - 1;
+				return 1 - (-.5 * 2^(10*t) * math.sin((t-s)*(math.pi*2)/p ));
+			else
+				t  = t - 1;
+				return 1 - (1 + 0.5 * 2^(-10*t) * math.sin((t-s)*(math.pi*2)/p ));
+			end
+		end
+	elseif style == "Cubic" then
+		if direction == "Out" then
+			return 1 - easeOut(percent, cubic)
+		elseif direction == "In" then
+			return 1 - cubic(percent)
+		elseif direction == "InOut" then
+			return 1 - easeInOut(percent, cubic)
+		end
+	elseif style == "Linear" then
+		return 1 - percent
+	elseif style == "Constant" then
+		if style == "Out" then
+			return 1
+		elseif style == "In" then
+			return 0
+		elseif style == "InOut" then
+			return 0.5
+		end
+	end
+end
+
+function easeIn(t,func)
+	return func(t)
+end
+
+function easeOut(t,func)
+	return 1-func(1-t)
+end
+
+function easeInOut(t,func)
+	t=t*2
+	if t < 1 then
+		return easeIn(t,func)*.5
+	else
+		return .5+easeOut(t-1,func)*.5
+	end
+end
+
+function bounce(t)
+	if t<.36363636 then
+		return 7.5625*t*t
+	elseif t<.72727272 then
+		t=t-.54545454
+		return 7.5625*t*t+.75
+	elseif t<.90909090 then
+		t=t-.81818181
+		return 7.5625*t*t+.9375
+	else
+		t=t-.95454545
+		return 7.5625*t*t+.984375
+	end
+end
+
+function cubic(t)
+	return t^3
+end
+
+return module
+]]></ProtectedString>
+				</Properties>
+			</Item>
+		</Item>
+	</Item>
+</roblox>

@@ -1,0 +1,284 @@
+<roblox xmlns:xmime="http://www.w3.org/2005/05/xmlmime" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.roblox.com/roblox.xsd" version="4">
+	<External>null</External>
+	<External>nil</External>
+	<Item class="Hat" referent="RBXBD0E887E7D5F499AAD9EE3D1FAD79F50">
+		<Properties>
+			<CoordinateFrame name="AttachmentPoint">
+				<X>0</X>
+				<Y>2.22300005</Y>
+				<Z>0</Z>
+				<R00>1</R00>
+				<R01>0</R01>
+				<R02>0</R02>
+				<R10>0</R10>
+				<R11>1</R11>
+				<R12>0</R12>
+				<R20>0</R20>
+				<R21>0</R21>
+				<R22>1</R22>
+			</CoordinateFrame>
+			<string name="Name">ChatSoundOverride</string>
+		</Properties>
+		<Item class="Part" referent="RBX102C2917EE4047EDA88EE5A0E5A42EEA">
+			<Properties>
+				<bool name="Anchored">false</bool>
+				<float name="BackParamA">-0.5</float>
+				<float name="BackParamB">0.5</float>
+				<token name="BackSurface">0</token>
+				<token name="BackSurfaceInput">0</token>
+				<float name="BottomParamA">-0.5</float>
+				<float name="BottomParamB">0.5</float>
+				<token name="BottomSurface">4</token>
+				<token name="BottomSurfaceInput">0</token>
+				<int name="BrickColor">1003</int>
+				<CoordinateFrame name="CFrame">
+					<X>0</X>
+					<Y>17.0599995</Y>
+					<Z>21.8999996</Z>
+					<R00>1</R00>
+					<R01>0</R01>
+					<R02>0</R02>
+					<R10>0</R10>
+					<R11>1</R11>
+					<R12>0</R12>
+					<R20>0</R20>
+					<R21>0</R21>
+					<R22>1</R22>
+				</CoordinateFrame>
+				<bool name="CanCollide">true</bool>
+				<float name="Elasticity">0</float>
+				<float name="Friction">0</float>
+				<float name="FrontParamA">-0.5</float>
+				<float name="FrontParamB">0.5</float>
+				<token name="FrontSurface">0</token>
+				<token name="FrontSurfaceInput">0</token>
+				<float name="LeftParamA">-0.5</float>
+				<float name="LeftParamB">0.5</float>
+				<token name="LeftSurface">0</token>
+				<token name="LeftSurfaceInput">0</token>
+				<bool name="Locked">true</bool>
+				<token name="Material">272</token>
+				<string name="Name">Handle</string>
+				<float name="Reflectance">0</float>
+				<float name="RightParamA">-0.5</float>
+				<float name="RightParamB">0.5</float>
+				<token name="RightSurface">0</token>
+				<token name="RightSurfaceInput">0</token>
+				<Vector3 name="RotVelocity">
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</Vector3>
+				<float name="TopParamA">-0.5</float>
+				<float name="TopParamB">0.5</float>
+				<token name="TopSurface">3</token>
+				<token name="TopSurfaceInput">0</token>
+				<float name="Transparency">0</float>
+				<Vector3 name="Velocity">
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</Vector3>
+				<token name="formFactorRaw">3</token>
+				<token name="shape">1</token>
+				<Vector3 name="size">
+					<X>2</X>
+					<Y>2</Y>
+					<Z>0.200000003</Z>
+				</Vector3>
+			</Properties>
+			<Item class="Script" referent="RBX5E32D5EB624440B8BD7A35038F42CA85">
+				<Properties>
+					<bool name="Disabled">false</bool>
+					<Content name="LinkedSource"><null></null></Content>
+					<string name="Name">ChatSoundDropper</string>
+					<ProtectedString name="Source"><![CDATA[--[[ configuration ]]--
+hx13SoundId = 29983 -- Change this ID to a sound of your choice. Must be short and non-disruptive!
+-- This script does not necessarily have to be by itself!!
+-- As long as the script is inside of the Handle, it will work as intended, assigning a Chat Sound ID to the player.
+-- Please don't break anything!!! Unless you want to make it better or something idk
+-- - Brandan
+
+--[[ important function(s) ]]--
+function StringSplit(input, separator, limit)
+	if #input == 0 then
+		if string.find(input, separator) then
+			return {}
+		else
+			return {""}
+		end
+	end
+	if not limit then
+		limit = -1
+	end
+	if limit == 1 then
+		return {input}
+	end
+	if not separator then
+		separator = "%s+"
+	end
+	local start, stop = string.find(input, separator)
+	if not start then
+		return {input}
+	end
+	-- special case, delimiter resolved to ""
+	if stop < 1 then
+		start, stop = string.find(string.sub(input, 2), separator)
+		start = start + 1
+		stop = stop + 1
+	end
+	local first = string.sub(input, 1, start - 1)
+	local rest = string.sub(input, stop + 1)
+	-- special case, non empty pattern found at the end
+	if #rest == 0 and stop >= start then
+		return {first, rest}
+	end
+	local items = StringSplit(rest, separator, limit - 1)
+	table.insert(items, 1, first)
+	return items
+end
+
+--[[ actual dropper stuff ]]--
+attachedPlayer = nil
+
+function hookUp(plr)
+	attachedPlayer = plr
+	print('Adding chat sound for '..(attachedPlayer.Name))
+	local possibleExistingChatSound = plr:FindFirstChild("Hx13ChatSound")
+	if possibleExistingChatSound == nil then
+		local newChatSound = Instance.new("NumberValue", plr)
+		newChatSound.Name = "Hx13ChatSound"
+		newChatSound.Value = hx13SoundId
+		return newChatSound
+	else
+		possibleExistingChatSound.Value = hx13SoundId
+		return true
+	end
+end
+	
+hat = script.Parent.Parent
+players = game:GetService("Players");
+
+if players:GetPlayerFromCharacter(hat.Parent) then
+	hookUp(players:GetPlayerFromCharacter(hat.Parent))
+end
+
+hat.AncestryChanged:connect(function(_, parent)
+	local possiblePlayer = players:GetPlayerFromCharacter(hat.Parent)
+	if possiblePlayer then
+		hookUp(possiblePlayer)
+	end
+end)]]></ProtectedString>
+				</Properties>
+			</Item>
+			<Item class="Decal" referent="RBXDDDDF17C3CD54D4397D512385C2FEF3F">
+				<Properties>
+					<token name="Face">2</token>
+					<string name="Name">ICON</string>
+					<float name="Shiny">20</float>
+					<float name="Specular">0</float>
+					<Content name="Texture"><url>http://www.hexagon.pw/asset/?id=37916</url></Content>
+					<float name="Transparency">0</float>
+				</Properties>
+			</Item>
+			<Item class="Script" referent="RBXEDDF2E84AD9247749FB802FBEB5202A2">
+				<Properties>
+					<bool name="Disabled">false</bool>
+					<Content name="LinkedSource"><null></null></Content>
+					<string name="Name">RemoveScript</string>
+					<ProtectedString name="Source"><![CDATA[script.Parent.Transparency = 1
+script.Parent.ICON:remove()]]></ProtectedString>
+				</Properties>
+			</Item>
+		</Item>
+		<Item class="Script" referent="RBX7C048C9B46DC409ABCF6DD7F25E932C5">
+			<Properties>
+				<bool name="Disabled">false</bool>
+				<Content name="LinkedSource"><null></null></Content>
+				<string name="Name">ChatScript</string>
+				<ProtectedString name="Source"><![CDATA[local hat = script.Parent
+
+print("Chat Sound script running")
+
+local chatconnection = nil
+
+-- CONFIG: put your sound ID here
+local SOUND_ID = "rbxassetid://29983"
+local VOLUME = 1
+
+local function hookCharacter()
+    local character = hat.Parent
+    if not character or not character:FindFirstChild("Humanoid") then return end
+
+    local player = game.Players:GetPlayerFromCharacter(character)
+    if not player then return end
+
+    print("Hat equipped by", player.Name)
+
+    if chatconnection then
+        chatconnection:Disconnect()
+    end
+
+    chatconnection = player.Chatted:connect(function(msg)
+        if msg == "" then return end
+        
+        if string.sub(msg, 1, 1) == "/" then
+            return
+        end
+
+        local sound = Instance.new("Sound")
+        sound.SoundId = SOUND_ID
+        sound.Volume = VOLUME
+        sound.Looped = false
+
+        sound.Parent = workspace
+        sound:Play()
+
+        delay(10, function()
+            if sound then sound:Destroy() end
+        end)
+    end)
+end
+
+hat.AncestryChanged:connect(hookCharacter)
+hookCharacter()]]></ProtectedString>
+			</Properties>
+		</Item>
+		<Item class="Camera" referent="RBX394D5407F0834A0AB38989CA9FA381A3">
+			<Properties>
+				<Ref name="CameraSubject">null</Ref>
+				<token name="CameraType">0</token>
+				<CoordinateFrame name="CoordinateFrame">
+					<X>0.0125931827</X>
+					<Y>17.0564747</Y>
+					<Z>24.7548599</Z>
+					<R00>1</R00>
+					<R01>-9.32328e-012</R01>
+					<R02>1.6293551e-006</R02>
+					<R10>-0</R10>
+					<R11>1</R11>
+					<R12>5.72206773e-006</R12>
+					<R20>-1.6293551e-006</R20>
+					<R21>-5.72206773e-006</R21>
+					<R22>1</R22>
+				</CoordinateFrame>
+				<float name="FieldOfView">59.9999962</float>
+				<CoordinateFrame name="Focus">
+					<X>0.012589924</X>
+					<Y>17.0564632</Y>
+					<Z>22.7548676</Z>
+					<R00>1</R00>
+					<R01>0</R01>
+					<R02>0</R02>
+					<R10>0</R10>
+					<R11>1</R11>
+					<R12>0</R12>
+					<R20>0</R20>
+					<R21>0</R21>
+					<R22>1</R22>
+				</CoordinateFrame>
+				<string name="Name">ThumbnailCamera</string>
+			</Properties>
+		</Item>
+	</Item>
+</roblox>

@@ -1,0 +1,300 @@
+<roblox xmlns:xmime="http://www.w3.org/2005/05/xmlmime" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.roblox.com/roblox.xsd" version="4">
+	<External>null</External>
+	<External>nil</External>
+	<Item class="Hat" referent="RBX090371CDF6B548769E3485B3C747F0F8">
+		<Properties>
+			<CoordinateFrame name="AttachmentPoint">
+				<X>0</X>
+				<Y>0</Y>
+				<Z>0</Z>
+				<R00>1</R00>
+				<R01>0</R01>
+				<R02>0</R02>
+				<R10>0</R10>
+				<R11>1</R11>
+				<R12>0</R12>
+				<R20>0</R20>
+				<R21>0</R21>
+				<R22>1</R22>
+			</CoordinateFrame>
+			<string name="Name">wakeyspeakhat</string>
+		</Properties>
+		<Item class="Script" referent="RBXA2F5AC44B64448699DBC23A8E82BED3D">
+			<Properties>
+				<bool name="Disabled">false</bool>
+				<Content name="LinkedSource"><null></null></Content>
+				<string name="Name">Script</string>
+				<ProtectedString name="Source">local dialog = Instance.new(&quot;Dialog&quot;)
+local chars = {
+&#9;&quot;A&quot;,
+&#9;&quot;B&quot;,
+&#9;&quot;C&quot;,
+&#9;&quot;D&quot;,
+&#9;&quot;E&quot;,
+&#9;&quot;F&quot;,
+&#9;&quot;G&quot;,
+&#9;&quot;H&quot;,
+&#9;&quot;I&quot;,
+&#9;&quot;J&quot;,
+&#9;&quot;K&quot;,
+&#9;&quot;L&quot;,
+&#9;&quot;M&quot;,
+&#9;&quot;N&quot;,
+&#9;&quot;O&quot;,
+&#9;&quot;P&quot;,
+&#9;&quot;Q&quot;,
+&#9;&quot;R&quot;,
+&#9;&quot;S&quot;,
+&#9;&quot;T&quot;,
+&#9;&quot;U&quot;,
+&#9;&quot;V&quot;,
+&#9;&quot;W&quot;,
+&#9;&quot;X&quot;,
+&#9;&quot;Y&quot;,
+&#9;&quot;Z&quot;,
+&#9;
+&#9;&quot;a&quot;,
+&#9;&quot;b&quot;,
+&#9;&quot;c&quot;,
+&#9;&quot;d&quot;,
+&#9;&quot;e&quot;,
+&#9;&quot;f&quot;,
+&#9;&quot;g&quot;,
+&#9;&quot;h&quot;,
+&#9;&quot;i&quot;,
+&#9;&quot;j&quot;,
+&#9;&quot;k&quot;,
+&#9;&quot;l&quot;,
+&#9;&quot;m&quot;,
+&#9;&quot;n&quot;,
+&#9;&quot;o&quot;,
+&#9;&quot;p&quot;,
+&#9;&quot;q&quot;,
+&#9;&quot;r&quot;,
+&#9;&quot;s&quot;,
+&#9;&quot;t&quot;,
+&#9;&quot;u&quot;,
+&#9;&quot;v&quot;,
+&#9;&quot;w&quot;,
+&#9;&quot;x&quot;,
+&#9;&quot;y&quot;,
+&#9;&quot;z&quot;,
+&#9;
+&#9;&quot;`&quot;,
+&#9;&quot;&#172;&quot;,
+&#9;&quot;&#166;&quot;,
+&#9;&quot;!&quot;,
+&#9;&apos;&quot;&apos;,
+&#9;&quot;&#163;&quot;,
+&#9;&quot;$&quot;,
+&#9;&quot;%&quot;,
+&#9;&quot;^&quot;,
+&#9;&quot;&amp;&quot;,
+&#9;&quot;*&quot;,
+&#9;&quot;(&quot;,
+&#9;&quot;)&quot;,
+&#9;&quot;-&quot;,
+&#9;&quot;_&quot;,
+&#9;&quot;=&quot;,
+&#9;&quot;+&quot;,
+&#9;&quot;|&quot;,
+&#9;-- backslash was here but roblox studio doesnt like it :(
+&#9;&quot;{&quot;,
+&#9;&quot;}&quot;,
+&#9;&quot;[&quot;,
+&#9;&quot;]&quot;,
+&#9;&quot;:&quot;,
+&#9;&quot;;&quot;,
+&#9;&quot;@&quot;,
+&#9;&quot;&apos;&quot;,
+&#9;&quot;~&quot;,
+&#9;&quot;#&quot;,
+&#9;&quot;,&quot;,
+&#9;&quot;.&quot;,
+&#9;&quot;&lt;&quot;,
+&#9;&quot;&gt;&quot;,
+&#9;&quot;/&quot;,
+&#9;&quot;?&quot;
+}
+
+function rand()
+&#9;math.randomseed(tick())
+&#9;local str = &quot;&quot;
+&#9;for i = 1, 32, 1 do
+&#9;&#9;str = str .. chars[math.random(1, #chars)]
+&#9;end
+&#9;return str
+end
+
+dialog.Changed:connect(function()
+&#9;if dialog.InUse == true then
+&#9;&#9;dialog.InitialPrompt = rand()
+&#9;end
+end)
+
+local char = script.Parent.Parent
+while char.Head == nil and count &lt; 10 do
+&#9;wait(1)
+end
+wait()
+local hat = script.Parent
+dialog.Parent = char.Head
+script.Parent = dialog
+dialog.Name = &quot;wakeyspeakhat&quot;
+script.Name = &quot;wakeyspeakhat&quot;
+char.ChildRemoved:connect(function(child)
+&#9;print(child)
+&#9;if child == hat then
+&#9;&#9;dialog:remove()
+&#9;end
+end)</ProtectedString>
+			</Properties>
+		</Item>
+		<Item class="Part" referent="RBXB4DEBD204D574543991F7D2A9E830F27">
+			<Properties>
+				<bool name="Anchored">false</bool>
+				<float name="BackParamA">-0.5</float>
+				<float name="BackParamB">0.5</float>
+				<token name="BackSurface">0</token>
+				<token name="BackSurfaceInput">0</token>
+				<float name="BottomParamA">-0.5</float>
+				<float name="BottomParamB">0.5</float>
+				<token name="BottomSurface">4</token>
+				<token name="BottomSurfaceInput">0</token>
+				<int name="BrickColor">194</int>
+				<CoordinateFrame name="CFrame">
+					<X>0</X>
+					<Y>1</Y>
+					<Z>0</Z>
+					<R00>1</R00>
+					<R01>0</R01>
+					<R02>0</R02>
+					<R10>0</R10>
+					<R11>1</R11>
+					<R12>0</R12>
+					<R20>0</R20>
+					<R21>0</R21>
+					<R22>1</R22>
+				</CoordinateFrame>
+				<bool name="CanCollide">true</bool>
+				<float name="Elasticity">0.5</float>
+				<float name="Friction">0.300000012</float>
+				<float name="FrontParamA">-0.5</float>
+				<float name="FrontParamB">0.5</float>
+				<token name="FrontSurface">0</token>
+				<token name="FrontSurfaceInput">0</token>
+				<float name="LeftParamA">-0.5</float>
+				<float name="LeftParamB">0.5</float>
+				<token name="LeftSurface">0</token>
+				<token name="LeftSurfaceInput">0</token>
+				<bool name="Locked">false</bool>
+				<token name="Material">256</token>
+				<string name="Name">thumb</string>
+				<float name="Reflectance">0</float>
+				<float name="RightParamA">-0.5</float>
+				<float name="RightParamB">0.5</float>
+				<token name="RightSurface">0</token>
+				<token name="RightSurfaceInput">0</token>
+				<Vector3 name="RotVelocity">
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</Vector3>
+				<float name="TopParamA">-0.5</float>
+				<float name="TopParamB">0.5</float>
+				<token name="TopSurface">3</token>
+				<token name="TopSurfaceInput">0</token>
+				<float name="Transparency">1</float>
+				<Vector3 name="Velocity">
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</Vector3>
+				<token name="formFactorRaw">3</token>
+				<token name="shape">1</token>
+				<Vector3 name="size">
+					<X>0.600000024</X>
+					<Y>0.600000024</Y>
+					<Z>0.600000024</Z>
+				</Vector3>
+			</Properties>
+			<Item class="BillboardGui" referent="RBX722CE6D9753F4D2491621BB26A6E32FC">
+				<Properties>
+					<bool name="Active">false</bool>
+					<Ref name="Adornee">null</Ref>
+					<bool name="AlwaysOnTop">true</bool>
+					<bool name="Enabled">true</bool>
+					<Vector3 name="ExtentsOffset">
+						<X>0</X>
+						<Y>0</Y>
+						<Z>0</Z>
+					</Vector3>
+					<string name="Name">BillboardGui</string>
+					<Ref name="PlayerToHideFrom">null</Ref>
+					<UDim2 name="Size">
+						<XS>1</XS>
+						<XO>0</XO>
+						<YS>1</YS>
+						<YO>0</YO>
+					</UDim2>
+					<Vector2 name="SizeOffset">
+						<X>0</X>
+						<Y>0</Y>
+					</Vector2>
+					<Vector3 name="StudsOffset">
+						<X>0</X>
+						<Y>0</Y>
+						<Z>0</Z>
+					</Vector3>
+				</Properties>
+				<Item class="ImageLabel" referent="RBXADC66EE94509446AAB3A85CBBA61BC08">
+					<Properties>
+						<bool name="Active">false</bool>
+						<Color3 name="BackgroundColor3">4294967295</Color3>
+						<float name="BackgroundTransparency">1</float>
+						<Color3 name="BorderColor3">4279970357</Color3>
+						<int name="BorderSizePixel">1</int>
+						<bool name="ClipsDescendants">false</bool>
+						<bool name="Draggable">false</bool>
+						<Content name="Image"><url>http://hexagon.pw/asset?id=38533</url></Content>
+						<Color3 name="ImageColor3">4294967295</Color3>
+						<Vector2 name="ImageRectOffset">
+							<X>0</X>
+							<Y>0</Y>
+						</Vector2>
+						<Vector2 name="ImageRectSize">
+							<X>0</X>
+							<Y>0</Y>
+						</Vector2>
+						<float name="ImageTransparency">0</float>
+						<string name="Name">ImageLabel</string>
+						<UDim2 name="Position">
+							<XS>0</XS>
+							<XO>0</XO>
+							<YS>0</YS>
+							<YO>0</YO>
+						</UDim2>
+						<float name="Rotation">0</float>
+						<UDim2 name="Size">
+							<XS>1</XS>
+							<XO>0</XO>
+							<YS>1</YS>
+							<YO>0</YO>
+						</UDim2>
+						<token name="SizeConstraint">0</token>
+						<bool name="Visible">true</bool>
+						<int name="ZIndex">1</int>
+					</Properties>
+				</Item>
+			</Item>
+			<Item class="Script" referent="RBX94D2669A711D44DF9A1DC472430D0825">
+				<Properties>
+					<bool name="Disabled">false</bool>
+					<Content name="LinkedSource"><null></null></Content>
+					<string name="Name">Script</string>
+					<ProtectedString name="Source">script.Parent:remove()</ProtectedString>
+				</Properties>
+			</Item>
+		</Item>
+	</Item>
+</roblox>

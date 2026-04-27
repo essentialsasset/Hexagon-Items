@@ -1,0 +1,2 @@
+"Why are you using my sun for music..."
+(gimmick hat: sun on kill/passively, hurt/death sfxs - music after enough sun is collected, has different music depending on how much sun you have)

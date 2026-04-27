@@ -1,0 +1,5113 @@
+<roblox xmlns:xmime="http://www.w3.org/2005/05/xmlmime" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.roblox.com/roblox.xsd" version="4">
+	<External>null</External>
+	<External>nil</External>
+	<Item class="Tool" referent="RBX0">
+		<Properties>
+			<bool name="CanBeDropped">true</bool>
+			<bool name="Enabled">true</bool>
+			<CoordinateFrame name="Grip">
+				<X>0</X>
+				<Y>-0.400000006</Y>
+				<Z>0</Z>
+				<R00>-1</R00>
+				<R01>0</R01>
+				<R02>0</R02>
+				<R10>0</R10>
+				<R11>1</R11>
+				<R12>0</R12>
+				<R20>0</R20>
+				<R21>0</R21>
+				<R22>-1</R22>
+			</CoordinateFrame>
+			<string name="Name">M1Garand</string>
+			<Content name="TextureId"><null></null></Content>
+			<string name="ToolTip"></string>
+		</Properties>
+		<Item class="Script" referent="RBX1">
+			<Properties>
+				<bool name="Disabled">false</bool>
+				<Content name="LinkedSource"><null></null></Content>
+				<string name="Name">Welding</string>
+				<ProtectedString name="Source">function Weld(x,y)
+&#9;local W = Instance.new(&quot;Weld&quot;)
+&#9;W.Part0 = x
+&#9;W.Part1 = y
+&#9;local CJ = CFrame.new(x.Position)
+&#9;local C0 = x.CFrame:inverse()*CJ
+&#9;local C1 = y.CFrame:inverse()*CJ
+&#9;W.C0 = C0
+&#9;W.C1 = C1
+&#9;W.Parent = x
+end
+
+function Get(A)
+&#9;if A.className == &quot;Part&quot; then
+&#9;&#9;Weld(script.Parent.Handle, A)
+&#9;&#9;A.Anchored = false
+&#9;else
+&#9;&#9;local C = A:GetChildren()
+&#9;&#9;for i=1, #C do
+&#9;&#9;Get(C[i])
+&#9;&#9;end
+&#9;end
+end
+
+function Finale()
+&#9;Get(script.Parent)
+end
+
+script.Parent.Equipped:connect(Finale)
+script.Parent.Unequipped:connect(Finale)
+Finale()</ProtectedString>
+			</Properties>
+		</Item>
+		<Item class="LocalScript" referent="RBX2">
+			<Properties>
+				<bool name="Disabled">false</bool>
+				<Content name="LinkedSource"><null></null></Content>
+				<string name="Name">BackupWeld</string>
+				<ProtectedString name="Source">function Weld(x,y)
+&#9;local W = Instance.new(&quot;Weld&quot;)
+&#9;W.Part0 = x
+&#9;W.Part1 = y
+&#9;local CJ = CFrame.new(x.Position)
+&#9;local C0 = x.CFrame:inverse()*CJ
+&#9;local C1 = y.CFrame:inverse()*CJ
+&#9;W.C0 = C0
+&#9;W.C1 = C1
+&#9;W.Parent = x
+end
+
+function Get(A)
+&#9;if A.className == &quot;Part&quot; then
+&#9;&#9;Weld(script.Parent.Handle, A)
+&#9;&#9;A.Anchored = false
+&#9;else
+&#9;&#9;local C = A:GetChildren()
+&#9;&#9;for i=1, #C do
+&#9;&#9;Get(C[i])
+&#9;&#9;end
+&#9;end
+end
+
+function Finale()
+&#9;Get(script.Parent)
+end
+
+script.Parent.Equipped:connect(Finale)
+script.Parent.Unequipped:connect(Finale)
+Finale()</ProtectedString>
+			</Properties>
+		</Item>
+		<Item class="LocalScript" referent="RBX3">
+			<Properties>
+				<bool name="Disabled">false</bool>
+				<Content name="LinkedSource"><null></null></Content>
+				<string name="Name">BackupWeld</string>
+				<ProtectedString name="Source">function Weld(x,y)
+&#9;local W = Instance.new(&quot;Weld&quot;)
+&#9;W.Part0 = x
+&#9;W.Part1 = y
+&#9;local CJ = CFrame.new(x.Position)
+&#9;local C0 = x.CFrame:inverse()*CJ
+&#9;local C1 = y.CFrame:inverse()*CJ
+&#9;W.C0 = C0
+&#9;W.C1 = C1
+&#9;W.Parent = x
+end
+
+function Get(A)
+&#9;if A.className == &quot;Part&quot; then
+&#9;&#9;Weld(script.Parent.Handle, A)
+&#9;&#9;A.Anchored = false
+&#9;else
+&#9;&#9;local C = A:GetChildren()
+&#9;&#9;for i=1, #C do
+&#9;&#9;Get(C[i])
+&#9;&#9;end
+&#9;end
+end
+
+function Finale()
+&#9;Get(script.Parent)
+end
+
+script.Parent.Equipped:connect(Finale)
+script.Parent.Unequipped:connect(Finale)
+Finale()</ProtectedString>
+			</Properties>
+		</Item>
+		<Item class="Part" referent="RBX4">
+			<Properties>
+				<bool name="Anchored">true</bool>
+				<float name="BackParamA">-0.5</float>
+				<float name="BackParamB">0.5</float>
+				<token name="BackSurface">0</token>
+				<token name="BackSurfaceInput">0</token>
+				<float name="BottomParamA">-0.5</float>
+				<float name="BottomParamB">0.5</float>
+				<token name="BottomSurface">0</token>
+				<token name="BottomSurfaceInput">0</token>
+				<int name="BrickColor">199</int>
+				<CoordinateFrame name="CFrame">
+					<X>32.5</X>
+					<Y>22.4999981</Y>
+					<Z>0.900000334</Z>
+					<R00>-0.999999046</R00>
+					<R01>-2.23383338e-007</R01>
+					<R02>-3.4392724e-007</R02>
+					<R10>2.23383338e-007</R10>
+					<R11>1</R11>
+					<R12>7.31633918e-008</R12>
+					<R20>-3.4392724e-007</R20>
+					<R21>-7.31633918e-008</R21>
+					<R22>-1</R22>
+				</CoordinateFrame>
+				<bool name="CanCollide">false</bool>
+				<float name="Elasticity">0.5</float>
+				<float name="Friction">0.300000012</float>
+				<float name="FrontParamA">-0.5</float>
+				<float name="FrontParamB">0.5</float>
+				<token name="FrontSurface">0</token>
+				<token name="FrontSurfaceInput">0</token>
+				<float name="LeftParamA">-0.5</float>
+				<float name="LeftParamB">0.5</float>
+				<token name="LeftSurface">0</token>
+				<token name="LeftSurfaceInput">0</token>
+				<bool name="Locked">false</bool>
+				<token name="Material">256</token>
+				<string name="Name">Part</string>
+				<float name="Reflectance">0</float>
+				<float name="RightParamA">-0.5</float>
+				<float name="RightParamB">0.5</float>
+				<token name="RightSurface">0</token>
+				<token name="RightSurfaceInput">0</token>
+				<Vector3 name="RotVelocity">
+					<X>5.55136708e-018</X>
+					<Y>4.99943775e-019</Y>
+					<Z>4.97246545e-019</Z>
+				</Vector3>
+				<float name="TopParamA">-0.5</float>
+				<float name="TopParamB">0.5</float>
+				<token name="TopSurface">0</token>
+				<token name="TopSurfaceInput">0</token>
+				<float name="Transparency">0</float>
+				<Vector3 name="Velocity">
+					<X>5.1517778e-017</X>
+					<Y>-222.37233</Y>
+					<Z>5.19468664e-017</Z>
+				</Vector3>
+				<token name="formFactorRaw">2</token>
+				<token name="shape">1</token>
+				<Vector3 name="size">
+					<X>1</X>
+					<Y>0.400000006</Y>
+					<Z>1</Z>
+				</Vector3>
+			</Properties>
+			<Item class="SpecialMesh" referent="RBX5">
+				<Properties>
+					<token name="LODX">2</token>
+					<token name="LODY">2</token>
+					<Content name="MeshId"><null></null></Content>
+					<token name="MeshType">6</token>
+					<string name="Name">Mesh</string>
+					<Vector3 name="Offset">
+						<X>0</X>
+						<Y>0</Y>
+						<Z>0</Z>
+					</Vector3>
+					<Vector3 name="Scale">
+						<X>0.0946969688</X>
+						<Y>0.378787875</Y>
+						<Z>0.0946969688</Z>
+					</Vector3>
+					<Content name="TextureId"><null></null></Content>
+					<Vector3 name="VertexColor">
+						<X>1</X>
+						<Y>1</Y>
+						<Z>1</Z>
+					</Vector3>
+				</Properties>
+			</Item>
+		</Item>
+		<Item class="Part" referent="RBX6">
+			<Properties>
+				<bool name="Anchored">true</bool>
+				<float name="BackParamA">-0.5</float>
+				<float name="BackParamB">0.5</float>
+				<token name="BackSurface">0</token>
+				<token name="BackSurfaceInput">0</token>
+				<float name="BottomParamA">-0.5</float>
+				<float name="BottomParamB">0.5</float>
+				<token name="BottomSurface">0</token>
+				<token name="BottomSurfaceInput">0</token>
+				<int name="BrickColor">192</int>
+				<CoordinateFrame name="CFrame">
+					<X>32.4998283</X>
+					<Y>21.9697437</Y>
+					<Z>4.64053202</Z>
+					<R00>-0.999999046</R00>
+					<R01>9.83452537e-006</R01>
+					<R02>9.2782002e-006</R02>
+					<R10>1.02813074e-005</R10>
+					<R11>1</R11>
+					<R12>6.43150997e-007</R12>
+					<R20>-9.96606104e-006</R20>
+					<R21>4.96926077e-007</R21>
+					<R22>-1</R22>
+				</CoordinateFrame>
+				<bool name="CanCollide">false</bool>
+				<float name="Elasticity">0.5</float>
+				<float name="Friction">0.300000012</float>
+				<float name="FrontParamA">-0.5</float>
+				<float name="FrontParamB">0.5</float>
+				<token name="FrontSurface">0</token>
+				<token name="FrontSurfaceInput">0</token>
+				<float name="LeftParamA">-0.5</float>
+				<float name="LeftParamB">0.5</float>
+				<token name="LeftSurface">0</token>
+				<token name="LeftSurfaceInput">0</token>
+				<bool name="Locked">false</bool>
+				<token name="Material">256</token>
+				<string name="Name">Part</string>
+				<float name="Reflectance">0</float>
+				<float name="RightParamA">-0.5</float>
+				<float name="RightParamB">0.5</float>
+				<token name="RightSurface">0</token>
+				<token name="RightSurfaceInput">0</token>
+				<Vector3 name="RotVelocity">
+					<X>5.55136708e-018</X>
+					<Y>4.99943775e-019</Y>
+					<Z>4.97246545e-019</Z>
+				</Vector3>
+				<float name="TopParamA">-0.5</float>
+				<float name="TopParamB">0.5</float>
+				<token name="TopSurface">0</token>
+				<token name="TopSurfaceInput">0</token>
+				<float name="Transparency">0</float>
+				<Vector3 name="Velocity">
+					<X>5.17814468e-017</X>
+					<Y>-222.37233</Y>
+					<Z>5.08730139e-017</Z>
+				</Vector3>
+				<token name="formFactorRaw">2</token>
+				<token name="shape">1</token>
+				<Vector3 name="size">
+					<X>1</X>
+					<Y>0.400000006</Y>
+					<Z>1</Z>
+				</Vector3>
+			</Properties>
+			<Item class="SpecialMesh" referent="RBX7">
+				<Properties>
+					<token name="LODX">2</token>
+					<token name="LODY">2</token>
+					<Content name="MeshId"><null></null></Content>
+					<token name="MeshType">6</token>
+					<string name="Name">Mesh</string>
+					<Vector3 name="Offset">
+						<X>0</X>
+						<Y>0</Y>
+						<Z>0</Z>
+					</Vector3>
+					<Vector3 name="Scale">
+						<X>0.473484844</X>
+						<Y>0.378787875</Y>
+						<Z>0.946969688</Z>
+					</Vector3>
+					<Content name="TextureId"><null></null></Content>
+					<Vector3 name="VertexColor">
+						<X>1</X>
+						<Y>1</Y>
+						<Z>1</Z>
+					</Vector3>
+				</Properties>
+			</Item>
+		</Item>
+		<Item class="Part" referent="RBX8">
+			<Properties>
+				<bool name="Anchored">true</bool>
+				<float name="BackParamA">-0.5</float>
+				<float name="BackParamB">0.5</float>
+				<token name="BackSurface">0</token>
+				<token name="BackSurfaceInput">0</token>
+				<float name="BottomParamA">-0.5</float>
+				<float name="BottomParamB">0.5</float>
+				<token name="BottomSurface">0</token>
+				<token name="BottomSurfaceInput">0</token>
+				<int name="BrickColor">199</int>
+				<CoordinateFrame name="CFrame">
+					<X>32.4998283</X>
+					<Y>22.4808674</Y>
+					<Z>4.78256845</Z>
+					<R00>-0.999999046</R00>
+					<R01>9.83457085e-006</R01>
+					<R02>9.27839119e-006</R02>
+					<R10>1.0281261e-005</R10>
+					<R11>1</R11>
+					<R12>6.43150997e-007</R12>
+					<R20>-9.96586914e-006</R20>
+					<R21>4.96925168e-007</R21>
+					<R22>-1</R22>
+				</CoordinateFrame>
+				<bool name="CanCollide">false</bool>
+				<float name="Elasticity">0.5</float>
+				<float name="Friction">0.300000012</float>
+				<float name="FrontParamA">-0.5</float>
+				<float name="FrontParamB">0.5</float>
+				<token name="FrontSurface">0</token>
+				<token name="FrontSurfaceInput">0</token>
+				<float name="LeftParamA">-0.5</float>
+				<float name="LeftParamB">0.5</float>
+				<token name="LeftSurface">0</token>
+				<token name="LeftSurfaceInput">0</token>
+				<bool name="Locked">false</bool>
+				<token name="Material">256</token>
+				<string name="Name">Part</string>
+				<float name="Reflectance">0</float>
+				<float name="RightParamA">-0.5</float>
+				<float name="RightParamB">0.5</float>
+				<token name="RightSurface">0</token>
+				<token name="RightSurfaceInput">0</token>
+				<Vector3 name="RotVelocity">
+					<X>5.55136708e-018</X>
+					<Y>4.99943775e-019</Y>
+					<Z>4.97246545e-019</Z>
+				</Vector3>
+				<float name="TopParamA">-0.5</float>
+				<float name="TopParamB">0.5</float>
+				<token name="TopSurface">0</token>
+				<token name="TopSurfaceInput">0</token>
+				<float name="Transparency">0</float>
+				<Vector3 name="Velocity">
+					<X>5.15271615e-017</X>
+					<Y>-222.37233</Y>
+					<Z>5.37828566e-017</Z>
+				</Vector3>
+				<token name="formFactorRaw">2</token>
+				<token name="shape">1</token>
+				<Vector3 name="size">
+					<X>1</X>
+					<Y>0.400000006</Y>
+					<Z>1</Z>
+				</Vector3>
+			</Properties>
+			<Item class="SpecialMesh" referent="RBX9">
+				<Properties>
+					<token name="LODX">2</token>
+					<token name="LODY">2</token>
+					<Content name="MeshId"><null></null></Content>
+					<token name="MeshType">6</token>
+					<string name="Name">Mesh</string>
+					<Vector3 name="Offset">
+						<X>0</X>
+						<Y>0</Y>
+						<Z>0</Z>
+					</Vector3>
+					<Vector3 name="Scale">
+						<X>0.284090906</X>
+						<Y>0.284090906</Y>
+						<Z>0.0946969688</Z>
+					</Vector3>
+					<Content name="TextureId"><null></null></Content>
+					<Vector3 name="VertexColor">
+						<X>1</X>
+						<Y>1</Y>
+						<Z>1</Z>
+					</Vector3>
+				</Properties>
+			</Item>
+		</Item>
+		<Item class="Part" referent="RBX10">
+			<Properties>
+				<bool name="Anchored">true</bool>
+				<float name="BackParamA">-0.5</float>
+				<float name="BackParamB">0.5</float>
+				<token name="BackSurface">0</token>
+				<token name="BackSurfaceInput">0</token>
+				<float name="BottomParamA">-0.5</float>
+				<float name="BottomParamB">0.5</float>
+				<token name="BottomSurface">0</token>
+				<token name="BottomSurfaceInput">0</token>
+				<int name="BrickColor">192</int>
+				<CoordinateFrame name="CFrame">
+					<X>32.310379</X>
+					<Y>22.1780586</Y>
+					<Z>4.64053249</Z>
+					<R00>-0.999999046</R00>
+					<R01>9.83453629e-006</R01>
+					<R02>9.27824931e-006</R02>
+					<R10>1.02812955e-005</R10>
+					<R11>1</R11>
+					<R12>6.43150997e-007</R12>
+					<R20>-9.96601193e-006</R20>
+					<R21>4.96926077e-007</R21>
+					<R22>-1</R22>
+				</CoordinateFrame>
+				<bool name="CanCollide">false</bool>
+				<float name="Elasticity">0.5</float>
+				<float name="Friction">0.300000012</float>
+				<float name="FrontParamA">-0.5</float>
+				<float name="FrontParamB">0.5</float>
+				<token name="FrontSurface">0</token>
+				<token name="FrontSurfaceInput">0</token>
+				<float name="LeftParamA">-0.5</float>
+				<float name="LeftParamB">0.5</float>
+				<token name="LeftSurface">0</token>
+				<token name="LeftSurfaceInput">0</token>
+				<bool name="Locked">false</bool>
+				<token name="Material">256</token>
+				<string name="Name">Part</string>
+				<float name="Reflectance">0</float>
+				<float name="RightParamA">-0.5</float>
+				<float name="RightParamB">0.5</float>
+				<token name="RightSurface">0</token>
+				<token name="RightSurfaceInput">0</token>
+				<Vector3 name="RotVelocity">
+					<X>5.55136708e-018</X>
+					<Y>4.99943775e-019</Y>
+					<Z>4.97246545e-019</Z>
+				</Vector3>
+				<float name="TopParamA">-0.5</float>
+				<float name="TopParamB">0.5</float>
+				<token name="TopSurface">0</token>
+				<token name="TopSurfaceInput">0</token>
+				<float name="Transparency">0</float>
+				<Vector3 name="Velocity">
+					<X>5.15831484e-017</X>
+					<Y>-222.37233</Y>
+					<Z>5.20296076e-017</Z>
+				</Vector3>
+				<token name="formFactorRaw">2</token>
+				<token name="shape">1</token>
+				<Vector3 name="size">
+					<X>1</X>
+					<Y>0.400000006</Y>
+					<Z>1</Z>
+				</Vector3>
+			</Properties>
+			<Item class="SpecialMesh" referent="RBX11">
+				<Properties>
+					<token name="LODX">2</token>
+					<token name="LODY">2</token>
+					<Content name="MeshId"><null></null></Content>
+					<token name="MeshType">6</token>
+					<string name="Name">Mesh</string>
+					<Vector3 name="Offset">
+						<X>0</X>
+						<Y>0</Y>
+						<Z>0</Z>
+					</Vector3>
+					<Vector3 name="Scale">
+						<X>0.0946969688</X>
+						<Y>0.662878752</Y>
+						<Z>0.946969688</Z>
+					</Vector3>
+					<Content name="TextureId"><null></null></Content>
+					<Vector3 name="VertexColor">
+						<X>1</X>
+						<Y>1</Y>
+						<Z>1</Z>
+					</Vector3>
+				</Properties>
+			</Item>
+		</Item>
+		<Item class="Part" referent="RBX12">
+			<Properties>
+				<bool name="Anchored">true</bool>
+				<float name="BackParamA">-0.5</float>
+				<float name="BackParamB">0.5</float>
+				<token name="BackSurface">0</token>
+				<token name="BackSurfaceInput">0</token>
+				<float name="BottomParamA">-0.5</float>
+				<float name="BottomParamB">0.5</float>
+				<token name="BottomSurface">0</token>
+				<token name="BottomSurfaceInput">0</token>
+				<int name="BrickColor">192</int>
+				<CoordinateFrame name="CFrame">
+					<X>32.4998245</X>
+					<Y>22.1023045</Y>
+					<Z>5.16134691</Z>
+					<R00>-0.999999046</R00>
+					<R01>9.83452537e-006</R01>
+					<R02>9.2782102e-006</R02>
+					<R10>1.02813074e-005</R10>
+					<R11>1</R11>
+					<R12>6.43150088e-007</R12>
+					<R20>-9.96607105e-006</R20>
+					<R21>4.96925168e-007</R21>
+					<R22>-1</R22>
+				</CoordinateFrame>
+				<bool name="CanCollide">false</bool>
+				<float name="Elasticity">0.5</float>
+				<float name="Friction">0.300000012</float>
+				<float name="FrontParamA">-0.5</float>
+				<float name="FrontParamB">0.5</float>
+				<token name="FrontSurface">0</token>
+				<token name="FrontSurfaceInput">0</token>
+				<float name="LeftParamA">-0.5</float>
+				<float name="LeftParamB">0.5</float>
+				<token name="LeftSurface">0</token>
+				<token name="LeftSurfaceInput">0</token>
+				<bool name="Locked">false</bool>
+				<token name="Material">256</token>
+				<string name="Name">Part</string>
+				<float name="Reflectance">0</float>
+				<float name="RightParamA">-0.5</float>
+				<float name="RightParamB">0.5</float>
+				<token name="RightSurface">0</token>
+				<token name="RightSurfaceInput">0</token>
+				<Vector3 name="RotVelocity">
+					<X>5.55136708e-018</X>
+					<Y>4.99943775e-019</Y>
+					<Z>4.97246545e-019</Z>
+				</Vector3>
+				<float name="TopParamA">-0.5</float>
+				<float name="TopParamB">0.5</float>
+				<token name="TopSurface">0</token>
+				<token name="TopSurfaceInput">0</token>
+				<float name="Transparency">0</float>
+				<Vector3 name="Velocity">
+					<X>5.1715504e-017</X>
+					<Y>-222.37233</Y>
+					<Z>5.18694191e-017</Z>
+				</Vector3>
+				<token name="formFactorRaw">2</token>
+				<token name="shape">1</token>
+				<Vector3 name="size">
+					<X>1</X>
+					<Y>0.400000006</Y>
+					<Z>1</Z>
+				</Vector3>
+			</Properties>
+			<Item class="SpecialMesh" referent="RBX13">
+				<Properties>
+					<token name="LODX">2</token>
+					<token name="LODY">2</token>
+					<Content name="MeshId"><null></null></Content>
+					<token name="MeshType">6</token>
+					<string name="Name">Mesh</string>
+					<Vector3 name="Offset">
+						<X>0</X>
+						<Y>0</Y>
+						<Z>0</Z>
+					</Vector3>
+					<Vector3 name="Scale">
+						<X>0.473484844</X>
+						<Y>1.04166675</Y>
+						<Z>0.0946969688</Z>
+					</Vector3>
+					<Content name="TextureId"><null></null></Content>
+					<Vector3 name="VertexColor">
+						<X>1</X>
+						<Y>1</Y>
+						<Z>1</Z>
+					</Vector3>
+				</Properties>
+			</Item>
+		</Item>
+		<Item class="Part" referent="RBX14">
+			<Properties>
+				<bool name="Anchored">true</bool>
+				<float name="BackParamA">-0.5</float>
+				<float name="BackParamB">0.5</float>
+				<token name="BackSurface">0</token>
+				<token name="BackSurfaceInput">0</token>
+				<float name="BottomParamA">-0.5</float>
+				<float name="BottomParamB">0.5</float>
+				<token name="BottomSurface">0</token>
+				<token name="BottomSurfaceInput">0</token>
+				<int name="BrickColor">199</int>
+				<CoordinateFrame name="CFrame">
+					<X>32.5</X>
+					<Y>22.4999981</Y>
+					<Z>0.994726896</Z>
+					<R00>-0.999999046</R00>
+					<R01>-2.23383353e-007</R01>
+					<R02>-3.4392724e-007</R02>
+					<R10>2.23383338e-007</R10>
+					<R11>1</R11>
+					<R12>7.40656105e-008</R12>
+					<R20>-3.4392724e-007</R20>
+					<R21>-7.2261173e-008</R21>
+					<R22>-1</R22>
+				</CoordinateFrame>
+				<bool name="CanCollide">false</bool>
+				<float name="Elasticity">0.5</float>
+				<float name="Friction">0.300000012</float>
+				<float name="FrontParamA">-0.5</float>
+				<float name="FrontParamB">0.5</float>
+				<token name="FrontSurface">0</token>
+				<token name="FrontSurfaceInput">0</token>
+				<float name="LeftParamA">-0.5</float>
+				<float name="LeftParamB">0.5</float>
+				<token name="LeftSurface">0</token>
+				<token name="LeftSurfaceInput">0</token>
+				<bool name="Locked">false</bool>
+				<token name="Material">256</token>
+				<string name="Name">Part</string>
+				<float name="Reflectance">0</float>
+				<float name="RightParamA">-0.5</float>
+				<float name="RightParamB">0.5</float>
+				<token name="RightSurface">0</token>
+				<token name="RightSurfaceInput">0</token>
+				<Vector3 name="RotVelocity">
+					<X>5.55136708e-018</X>
+					<Y>4.99943775e-019</Y>
+					<Z>4.97246545e-019</Z>
+				</Vector3>
+				<float name="TopParamA">-0.5</float>
+				<float name="TopParamB">0.5</float>
+				<token name="TopSurface">0</token>
+				<token name="TopSurfaceInput">0</token>
+				<float name="Transparency">0</float>
+				<Vector3 name="Velocity">
+					<X>5.1517778e-017</X>
+					<Y>-222.37233</Y>
+					<Z>5.19942076e-017</Z>
+				</Vector3>
+				<token name="formFactorRaw">2</token>
+				<token name="shape">1</token>
+				<Vector3 name="size">
+					<X>1</X>
+					<Y>0.400000006</Y>
+					<Z>1</Z>
+				</Vector3>
+			</Properties>
+			<Item class="SpecialMesh" referent="RBX15">
+				<Properties>
+					<token name="LODX">2</token>
+					<token name="LODY">2</token>
+					<Content name="MeshId"><null></null></Content>
+					<token name="MeshType">2</token>
+					<string name="Name">Mesh</string>
+					<Vector3 name="Offset">
+						<X>0</X>
+						<Y>0</Y>
+						<Z>0</Z>
+					</Vector3>
+					<Vector3 name="Scale">
+						<X>0.0946969688</X>
+						<Y>0.378787875</Y>
+						<Z>0.0946969688</Z>
+					</Vector3>
+					<Content name="TextureId"><null></null></Content>
+					<Vector3 name="VertexColor">
+						<X>1</X>
+						<Y>1</Y>
+						<Z>1</Z>
+					</Vector3>
+				</Properties>
+			</Item>
+		</Item>
+		<Item class="Part" referent="RBX16">
+			<Properties>
+				<bool name="Anchored">true</bool>
+				<float name="BackParamA">-0.5</float>
+				<float name="BackParamB">0.5</float>
+				<token name="BackSurface">0</token>
+				<token name="BackSurfaceInput">0</token>
+				<float name="BottomParamA">-0.5</float>
+				<float name="BottomParamB">0.5</float>
+				<token name="BottomSurface">0</token>
+				<token name="BottomSurfaceInput">0</token>
+				<int name="BrickColor">192</int>
+				<CoordinateFrame name="CFrame">
+					<X>32.4999847</X>
+					<Y>22.2822514</Y>
+					<Z>2.15945768</Z>
+					<R00>-0.999999046</R00>
+					<R01>7.38287875e-009</R01>
+					<R02>9.62684226e-006</R02>
+					<R10>4.54145152e-007</R10>
+					<R11>1</R11>
+					<R12>-8.49113349e-008</R12>
+					<R20>-1.03146922e-005</R20>
+					<R21>-2.31231752e-007</R21>
+					<R22>-1</R22>
+				</CoordinateFrame>
+				<bool name="CanCollide">false</bool>
+				<float name="Elasticity">0.5</float>
+				<float name="Friction">0.300000012</float>
+				<float name="FrontParamA">-0.5</float>
+				<float name="FrontParamB">0.5</float>
+				<token name="FrontSurface">0</token>
+				<token name="FrontSurfaceInput">0</token>
+				<float name="LeftParamA">-0.5</float>
+				<float name="LeftParamB">0.5</float>
+				<token name="LeftSurface">0</token>
+				<token name="LeftSurfaceInput">0</token>
+				<bool name="Locked">false</bool>
+				<token name="Material">256</token>
+				<string name="Name">Part</string>
+				<float name="Reflectance">0</float>
+				<float name="RightParamA">-0.5</float>
+				<float name="RightParamB">0.5</float>
+				<token name="RightSurface">0</token>
+				<token name="RightSurfaceInput">0</token>
+				<Vector3 name="RotVelocity">
+					<X>5.55136708e-018</X>
+					<Y>4.99943775e-019</Y>
+					<Z>4.97246545e-019</Z>
+				</Vector3>
+				<float name="TopParamA">-0.5</float>
+				<float name="TopParamB">0.5</float>
+				<token name="TopSurface">0</token>
+				<token name="TopSurfaceInput">0</token>
+				<float name="Transparency">0</float>
+				<Vector3 name="Velocity">
+					<X>5.16260791e-017</X>
+					<Y>-222.37233</Y>
+					<Z>5.13674098e-017</Z>
+				</Vector3>
+				<token name="formFactorRaw">0</token>
+				<token name="shape">1</token>
+				<Vector3 name="size">
+					<X>1</X>
+					<Y>1</Y>
+					<Z>1</Z>
+				</Vector3>
+			</Properties>
+			<Item class="SpecialMesh" referent="RBX17">
+				<Properties>
+					<token name="LODX">2</token>
+					<token name="LODY">2</token>
+					<Content name="MeshId"><url>http://www.roblox.com/asset/?id=3270017</url></Content>
+					<token name="MeshType">5</token>
+					<string name="Name">Mesh</string>
+					<Vector3 name="Offset">
+						<X>0</X>
+						<Y>0</Y>
+						<Z>0</Z>
+					</Vector3>
+					<Vector3 name="Scale">
+						<X>0.378787875</X>
+						<Y>0.378787875</Y>
+						<Z>9.469697</Z>
+					</Vector3>
+					<Content name="TextureId"><null></null></Content>
+					<Vector3 name="VertexColor">
+						<X>0</X>
+						<Y>0</Y>
+						<Z>0</Z>
+					</Vector3>
+				</Properties>
+			</Item>
+		</Item>
+		<Item class="Part" referent="RBX18">
+			<Properties>
+				<bool name="Anchored">true</bool>
+				<float name="BackParamA">-0.5</float>
+				<float name="BackParamB">0.5</float>
+				<token name="BackSurface">0</token>
+				<token name="BackSurfaceInput">0</token>
+				<float name="BottomParamA">-0.5</float>
+				<float name="BottomParamB">0.5</float>
+				<token name="BottomSurface">0</token>
+				<token name="BottomSurfaceInput">0</token>
+				<int name="BrickColor">199</int>
+				<CoordinateFrame name="CFrame">
+					<X>32.4998322</X>
+					<Y>22.2348804</Y>
+					<Z>4.64053583</Z>
+					<R00>-4.53101165e-005</R00>
+					<R01>-5.44175491e-005</R01>
+					<R02>-0.999999046</R02>
+					<R10>4.71062685e-006</R10>
+					<R11>1</R11>
+					<R12>-5.39710381e-005</R12>
+					<R20>1</R20>
+					<R21>-4.85943565e-006</R21>
+					<R22>-4.59977491e-005</R22>
+				</CoordinateFrame>
+				<bool name="CanCollide">false</bool>
+				<float name="Elasticity">0.5</float>
+				<float name="Friction">0.300000012</float>
+				<float name="FrontParamA">-0.5</float>
+				<float name="FrontParamB">0.5</float>
+				<token name="FrontSurface">0</token>
+				<token name="FrontSurfaceInput">0</token>
+				<float name="LeftParamA">-0.5</float>
+				<float name="LeftParamB">0.5</float>
+				<token name="LeftSurface">0</token>
+				<token name="LeftSurfaceInput">0</token>
+				<bool name="Locked">false</bool>
+				<token name="Material">256</token>
+				<string name="Name">Part</string>
+				<float name="Reflectance">0</float>
+				<float name="RightParamA">-0.5</float>
+				<float name="RightParamB">0.5</float>
+				<token name="RightSurface">0</token>
+				<token name="RightSurfaceInput">0</token>
+				<Vector3 name="RotVelocity">
+					<X>5.55136708e-018</X>
+					<Y>4.99943775e-019</Y>
+					<Z>4.97246545e-019</Z>
+				</Vector3>
+				<float name="TopParamA">-0.5</float>
+				<float name="TopParamB">0.5</float>
+				<token name="TopSurface">0</token>
+				<token name="TopSurfaceInput">0</token>
+				<float name="Transparency">0</float>
+				<Vector3 name="Velocity">
+					<X>5.16495909e-017</X>
+					<Y>-222.37233</Y>
+					<Z>5.23450116e-017</Z>
+				</Vector3>
+				<token name="formFactorRaw">2</token>
+				<token name="shape">1</token>
+				<Vector3 name="size">
+					<X>1</X>
+					<Y>0.400000006</Y>
+					<Z>1</Z>
+				</Vector3>
+			</Properties>
+			<Item class="SpecialMesh" referent="RBX19">
+				<Properties>
+					<token name="LODX">2</token>
+					<token name="LODY">2</token>
+					<Content name="MeshId"><null></null></Content>
+					<token name="MeshType">6</token>
+					<string name="Name">Mesh</string>
+					<Vector3 name="Offset">
+						<X>0</X>
+						<Y>0</Y>
+						<Z>0</Z>
+					</Vector3>
+					<Vector3 name="Scale">
+						<X>0.946969688</X>
+						<Y>0.946969688</Y>
+						<Z>0.284090906</Z>
+					</Vector3>
+					<Content name="TextureId"><null></null></Content>
+					<Vector3 name="VertexColor">
+						<X>1</X>
+						<Y>1</Y>
+						<Z>1</Z>
+					</Vector3>
+				</Properties>
+			</Item>
+		</Item>
+		<Item class="Part" referent="RBX20">
+			<Properties>
+				<bool name="Anchored">true</bool>
+				<float name="BackParamA">-0.5</float>
+				<float name="BackParamB">0.5</float>
+				<token name="BackSurface">0</token>
+				<token name="BackSurfaceInput">0</token>
+				<float name="BottomParamA">-0.5</float>
+				<float name="BottomParamB">0.5</float>
+				<token name="BottomSurface">0</token>
+				<token name="BottomSurfaceInput">0</token>
+				<int name="BrickColor">192</int>
+				<CoordinateFrame name="CFrame">
+					<X>32.4999657</X>
+					<Y>21.9886837</Y>
+					<Z>3.46627688</Z>
+					<R00>0.999999046</R00>
+					<R01>9.27814835e-006</R01>
+					<R02>9.83457448e-006</R02>
+					<R10>-1.02813074e-005</R10>
+					<R11>-4.71025578e-006</R11>
+					<R12>1</R12>
+					<R20>9.96606104e-006</R20>
+					<R21>-1</R21>
+					<R22>-4.8564807e-006</R22>
+				</CoordinateFrame>
+				<bool name="CanCollide">false</bool>
+				<float name="Elasticity">0.5</float>
+				<float name="Friction">0.300000012</float>
+				<float name="FrontParamA">-0.5</float>
+				<float name="FrontParamB">0.5</float>
+				<token name="FrontSurface">0</token>
+				<token name="FrontSurfaceInput">0</token>
+				<float name="LeftParamA">-0.5</float>
+				<float name="LeftParamB">0.5</float>
+				<token name="LeftSurface">0</token>
+				<token name="LeftSurfaceInput">0</token>
+				<bool name="Locked">false</bool>
+				<token name="Material">256</token>
+				<string name="Name">Part</string>
+				<float name="Reflectance">0</float>
+				<float name="RightParamA">-0.5</float>
+				<float name="RightParamB">0.5</float>
+				<token name="RightSurface">0</token>
+				<token name="RightSurfaceInput">0</token>
+				<Vector3 name="RotVelocity">
+					<X>5.55136708e-018</X>
+					<Y>4.99943775e-019</Y>
+					<Z>4.97246545e-019</Z>
+				</Vector3>
+				<float name="TopParamA">-0.5</float>
+				<float name="TopParamB">0.5</float>
+				<token name="TopSurface">0</token>
+				<token name="TopSurfaceInput">0</token>
+				<float name="Transparency">0</float>
+				<Vector3 name="Velocity">
+					<X>5.177205e-017</X>
+					<Y>-222.37233</Y>
+					<Z>5.03911216e-017</Z>
+				</Vector3>
+				<token name="formFactorRaw">2</token>
+				<token name="shape">1</token>
+				<Vector3 name="size">
+					<X>1</X>
+					<Y>1.60000002</Y>
+					<Z>1</Z>
+				</Vector3>
+			</Properties>
+			<Item class="SpecialMesh" referent="RBX21">
+				<Properties>
+					<token name="LODX">2</token>
+					<token name="LODY">2</token>
+					<Content name="MeshId"><null></null></Content>
+					<token name="MeshType">2</token>
+					<string name="Name">Mesh</string>
+					<Vector3 name="Offset">
+						<X>0</X>
+						<Y>0</Y>
+						<Z>0</Z>
+					</Vector3>
+					<Vector3 name="Scale">
+						<X>0.473484844</X>
+						<Y>0.875946999</Y>
+						<Z>0.189393938</Z>
+					</Vector3>
+					<Content name="TextureId"><null></null></Content>
+					<Vector3 name="VertexColor">
+						<X>1</X>
+						<Y>1</Y>
+						<Z>1</Z>
+					</Vector3>
+				</Properties>
+			</Item>
+		</Item>
+		<Item class="Part" referent="RBX22">
+			<Properties>
+				<bool name="Anchored">true</bool>
+				<float name="BackParamA">-0.5</float>
+				<float name="BackParamB">0.5</float>
+				<token name="BackSurface">0</token>
+				<token name="BackSurfaceInput">0</token>
+				<float name="BottomParamA">-0.5</float>
+				<float name="BottomParamB">0.5</float>
+				<token name="BottomSurface">0</token>
+				<token name="BottomSurfaceInput">0</token>
+				<int name="BrickColor">192</int>
+				<CoordinateFrame name="CFrame">
+					<X>32.6892853</X>
+					<Y>22.1780567</Y>
+					<Z>4.64053726</Z>
+					<R00>-0.999999046</R00>
+					<R01>9.83452173e-006</R01>
+					<R02>9.27821839e-006</R02>
+					<R10>1.02813037e-005</R10>
+					<R11>1</R11>
+					<R12>6.43150088e-007</R12>
+					<R20>-9.96607923e-006</R20>
+					<R21>4.96925168e-007</R21>
+					<R22>-1</R22>
+				</CoordinateFrame>
+				<bool name="CanCollide">false</bool>
+				<float name="Elasticity">0.5</float>
+				<float name="Friction">0.300000012</float>
+				<float name="FrontParamA">-0.5</float>
+				<float name="FrontParamB">0.5</float>
+				<token name="FrontSurface">0</token>
+				<token name="FrontSurfaceInput">0</token>
+				<float name="LeftParamA">-0.5</float>
+				<float name="LeftParamB">0.5</float>
+				<token name="LeftSurface">0</token>
+				<token name="LeftSurfaceInput">0</token>
+				<bool name="Locked">false</bool>
+				<token name="Material">256</token>
+				<string name="Name">Handle</string>
+				<float name="Reflectance">0</float>
+				<float name="RightParamA">-0.5</float>
+				<float name="RightParamB">0.5</float>
+				<token name="RightSurface">0</token>
+				<token name="RightSurfaceInput">0</token>
+				<Vector3 name="RotVelocity">
+					<X>5.55136708e-018</X>
+					<Y>4.99943775e-019</Y>
+					<Z>4.97246545e-019</Z>
+				</Vector3>
+				<float name="TopParamA">-0.5</float>
+				<float name="TopParamB">0.5</float>
+				<token name="TopSurface">0</token>
+				<token name="TopSurfaceInput">0</token>
+				<float name="Transparency">0</float>
+				<Vector3 name="Velocity">
+					<X>5.17725232e-017</X>
+					<Y>-222.37233</Y>
+					<Z>5.20295613e-017</Z>
+				</Vector3>
+				<token name="formFactorRaw">2</token>
+				<token name="shape">1</token>
+				<Vector3 name="size">
+					<X>1</X>
+					<Y>0.400000006</Y>
+					<Z>1</Z>
+				</Vector3>
+			</Properties>
+			<Item class="SpecialMesh" referent="RBX23">
+				<Properties>
+					<token name="LODX">2</token>
+					<token name="LODY">2</token>
+					<Content name="MeshId"><null></null></Content>
+					<token name="MeshType">6</token>
+					<string name="Name">Mesh</string>
+					<Vector3 name="Offset">
+						<X>0</X>
+						<Y>0</Y>
+						<Z>0</Z>
+					</Vector3>
+					<Vector3 name="Scale">
+						<X>0.0946969688</X>
+						<Y>0.662878752</Y>
+						<Z>0.946969688</Z>
+					</Vector3>
+					<Content name="TextureId"><null></null></Content>
+					<Vector3 name="VertexColor">
+						<X>1</X>
+						<Y>1</Y>
+						<Z>1</Z>
+					</Vector3>
+				</Properties>
+			</Item>
+			<Item class="Sound" referent="RBX24">
+				<Properties>
+					<bool name="Looped">false</bool>
+					<string name="Name">Fire</string>
+					<float name="Pitch">1</float>
+					<bool name="PlayOnRemove">false</bool>
+					<Content name="SoundId"><null></null></Content>
+					<float name="Volume">1</float>
+				</Properties>
+			</Item>
+			<Item class="Weld" referent="RBX25">
+				<Properties>
+					<CoordinateFrame name="C0">
+						<X>-7.44105e-006</X>
+						<Y>3.80169674e-008</Y>
+						<Z>1.2078782e-006</Z>
+						<R00>-3.60316722e-006</R00>
+						<R01>6.42520536e-006</R01>
+						<R02>-1</R02>
+						<R10>-5.35372578e-007</R10>
+						<R11>1</R11>
+						<R12>6.42520308e-006</R12>
+						<R20>1</R20>
+						<R21>5.35395429e-007</R21>
+						<R22>-3.60316403e-006</R22>
+					</CoordinateFrame>
+					<CoordinateFrame name="C1">
+						<X>-0.18927972</X>
+						<Y>-0.321969122</Y>
+						<Z>-3.74054217</Z>
+						<R00>-1.3225319e-005</R00>
+						<R01>-3.63274944e-006</R01>
+						<R02>-1</R02>
+						<R10>3.42088491e-008</R10>
+						<R11>1</R11>
+						<R12>-3.63275308e-006</R12>
+						<R20>1</R20>
+						<R21>-3.42572761e-008</R21>
+						<R22>-1.3225319e-005</R22>
+					</CoordinateFrame>
+					<string name="Name">Weld</string>
+					<Ref name="Part0">null</Ref>
+					<Ref name="Part1">null</Ref>
+				</Properties>
+			</Item>
+			<Item class="Weld" referent="RBX26">
+				<Properties>
+					<CoordinateFrame name="C0">
+						<X>-7.44105e-006</X>
+						<Y>3.80169674e-008</Y>
+						<Z>1.2078782e-006</Z>
+						<R00>-3.60316722e-006</R00>
+						<R01>6.42520536e-006</R01>
+						<R02>-1</R02>
+						<R10>-5.35372578e-007</R10>
+						<R11>1</R11>
+						<R12>6.42520308e-006</R12>
+						<R20>1</R20>
+						<R21>5.35395429e-007</R21>
+						<R22>-3.60316403e-006</R22>
+					</CoordinateFrame>
+					<CoordinateFrame name="C1">
+						<X>-0.189369008</X>
+						<Y>0.20833616</Y>
+						<Z>1.21028961e-006</Z>
+						<R00>-3.60318586e-006</R00>
+						<R01>6.42520536e-006</R01>
+						<R02>-1</R02>
+						<R10>-5.35372919e-007</R10>
+						<R11>1</R11>
+						<R12>6.42520308e-006</R12>
+						<R20>1</R20>
+						<R21>5.3539577e-007</R21>
+						<R22>-3.60318268e-006</R22>
+					</CoordinateFrame>
+					<string name="Name">Weld</string>
+					<Ref name="Part0">null</Ref>
+					<Ref name="Part1">null</Ref>
+				</Properties>
+			</Item>
+			<Item class="Weld" referent="RBX27">
+				<Properties>
+					<CoordinateFrame name="C0">
+						<X>-7.44105e-006</X>
+						<Y>3.80169674e-008</Y>
+						<Z>1.2078782e-006</Z>
+						<R00>-3.60316722e-006</R00>
+						<R01>6.42520536e-006</R01>
+						<R02>-1</R02>
+						<R10>-5.35372578e-007</R10>
+						<R11>1</R11>
+						<R12>6.42520308e-006</R12>
+						<R20>1</R20>
+						<R21>5.35395429e-007</R21>
+						<R22>-3.60316403e-006</R22>
+					</CoordinateFrame>
+					<CoordinateFrame name="C1">
+						<X>-0.189384267</X>
+						<Y>-0.303033322</Y>
+						<Z>0.142037645</Z>
+						<R00>-3.60318586e-006</R00>
+						<R01>6.42520536e-006</R01>
+						<R02>-1</R02>
+						<R10>-5.35372919e-007</R10>
+						<R11>1</R11>
+						<R12>6.42520308e-006</R12>
+						<R20>1</R20>
+						<R21>5.3539577e-007</R21>
+						<R22>-3.60318268e-006</R22>
+					</CoordinateFrame>
+					<string name="Name">Weld</string>
+					<Ref name="Part0">null</Ref>
+					<Ref name="Part1">null</Ref>
+				</Properties>
+			</Item>
+			<Item class="Weld" referent="RBX28">
+				<Properties>
+					<CoordinateFrame name="C0">
+						<X>-7.44105e-006</X>
+						<Y>3.80169674e-008</Y>
+						<Z>1.2078782e-006</Z>
+						<R00>-3.60316722e-006</R00>
+						<R01>6.42520536e-006</R01>
+						<R02>-1</R02>
+						<R10>-5.35372578e-007</R10>
+						<R11>1</R11>
+						<R12>6.42520308e-006</R12>
+						<R20>1</R20>
+						<R21>5.35395429e-007</R21>
+						<R22>-3.60316403e-006</R22>
+					</CoordinateFrame>
+					<CoordinateFrame name="C1">
+						<X>-0.37879163</X>
+						<Y>-5.58006377e-007</Y>
+						<Z>8.83968369e-006</Z>
+						<R00>-3.60318586e-006</R00>
+						<R01>6.42520536e-006</R01>
+						<R02>-1</R02>
+						<R10>-5.35372919e-007</R10>
+						<R11>1</R11>
+						<R12>6.42520308e-006</R12>
+						<R20>1</R20>
+						<R21>5.3539577e-007</R21>
+						<R22>-3.60318268e-006</R22>
+					</CoordinateFrame>
+					<string name="Name">Weld</string>
+					<Ref name="Part0">null</Ref>
+					<Ref name="Part1">null</Ref>
+				</Properties>
+			</Item>
+			<Item class="Weld" referent="RBX29">
+				<Properties>
+					<CoordinateFrame name="C0">
+						<X>-7.44105e-006</X>
+						<Y>3.80169674e-008</Y>
+						<Z>1.2078782e-006</Z>
+						<R00>-3.60316722e-006</R00>
+						<R01>6.42520536e-006</R01>
+						<R02>-1</R02>
+						<R10>-5.35372578e-007</R10>
+						<R11>1</R11>
+						<R12>6.42520308e-006</R12>
+						<R20>1</R20>
+						<R21>5.35395429e-007</R21>
+						<R22>-3.60316403e-006</R22>
+					</CoordinateFrame>
+					<CoordinateFrame name="C1">
+						<X>-0.189399526</X>
+						<Y>0.0757584944</Y>
+						<Z>0.520829439</Z>
+						<R00>-3.6031754e-006</R00>
+						<R01>6.42520536e-006</R01>
+						<R02>-1</R02>
+						<R10>-5.35372692e-007</R10>
+						<R11>1</R11>
+						<R12>6.42520308e-006</R12>
+						<R20>1</R20>
+						<R21>5.35395543e-007</R21>
+						<R22>-3.60317222e-006</R22>
+					</CoordinateFrame>
+					<string name="Name">Weld</string>
+					<Ref name="Part0">null</Ref>
+					<Ref name="Part1">null</Ref>
+				</Properties>
+			</Item>
+			<Item class="Weld" referent="RBX30">
+				<Properties>
+					<CoordinateFrame name="C0">
+						<X>-7.44105e-006</X>
+						<Y>3.80169674e-008</Y>
+						<Z>1.2078782e-006</Z>
+						<R00>-3.60316722e-006</R00>
+						<R01>6.42520536e-006</R01>
+						<R02>-1</R02>
+						<R10>-5.35372578e-007</R10>
+						<R11>1</R11>
+						<R12>6.42520308e-006</R12>
+						<R20>1</R20>
+						<R21>5.35395429e-007</R21>
+						<R22>-3.60316403e-006</R22>
+					</CoordinateFrame>
+					<CoordinateFrame name="C1">
+						<X>-0.18927972</X>
+						<Y>-0.321969062</Y>
+						<Z>-3.64584231</Z>
+						<R00>-1.3225319e-005</R00>
+						<R01>-3.63274944e-006</R01>
+						<R02>-1</R02>
+						<R10>3.33066303e-008</R10>
+						<R11>1</R11>
+						<R12>-3.63275308e-006</R12>
+						<R20>1</R20>
+						<R21>-3.33550574e-008</R21>
+						<R22>-1.3225319e-005</R22>
+					</CoordinateFrame>
+					<string name="Name">Weld</string>
+					<Ref name="Part0">null</Ref>
+					<Ref name="Part1">null</Ref>
+				</Properties>
+			</Item>
+			<Item class="Weld" referent="RBX31">
+				<Properties>
+					<CoordinateFrame name="C0">
+						<X>-7.44105e-006</X>
+						<Y>3.80169674e-008</Y>
+						<Z>1.2078782e-006</Z>
+						<R00>-3.60316722e-006</R00>
+						<R01>6.42520536e-006</R01>
+						<R02>-1</R02>
+						<R10>-5.35372578e-007</R10>
+						<R11>1</R11>
+						<R12>6.42520308e-006</R12>
+						<R20>1</R20>
+						<R21>5.35395429e-007</R21>
+						<R22>-3.60316403e-006</R22>
+					</CoordinateFrame>
+					<CoordinateFrame name="C1">
+						<X>-0.189328671</X>
+						<Y>-0.104169905</Y>
+						<Z>-2.48108697</Z>
+						<R00>-3.25454562e-006</R00>
+						<R01>-3.40195425e-006</R01>
+						<R02>-1</R02>
+						<R10>1.92644379e-007</R10>
+						<R11>1</R11>
+						<R12>-9.82716119e-006</R12>
+						<R20>1</R20>
+						<R21>-7.28074838e-007</R21>
+						<R22>3.4864189e-007</R22>
+					</CoordinateFrame>
+					<string name="Name">Weld</string>
+					<Ref name="Part0">null</Ref>
+					<Ref name="Part1">null</Ref>
+				</Properties>
+			</Item>
+			<Item class="Weld" referent="RBX32">
+				<Properties>
+					<CoordinateFrame name="C0">
+						<X>-7.44105e-006</X>
+						<Y>3.80169674e-008</Y>
+						<Z>1.2078782e-006</Z>
+						<R00>-3.60316722e-006</R00>
+						<R01>6.42520536e-006</R01>
+						<R02>-1</R02>
+						<R10>-5.35372578e-007</R10>
+						<R11>1</R11>
+						<R12>6.42520308e-006</R12>
+						<R20>1</R20>
+						<R21>5.35395429e-007</R21>
+						<R22>-3.60316403e-006</R22>
+					</CoordinateFrame>
+					<CoordinateFrame name="C1">
+						<X>-3.99561577e-006</X>
+						<Y>-0.0568237565</Y>
+						<Z>-0.189385027</Z>
+						<R00>-1</R00>
+						<R01>1.60632692e-006</R01>
+						<R02>-1.08095692e-005</R02>
+						<R10>1.60653508e-006</R10>
+						<R11>1</R11>
+						<R12>-1.92755833e-005</R12>
+						<R20>1.08095383e-005</R20>
+						<R21>-1.92755997e-005</R21>
+						<R22>-1</R22>
+					</CoordinateFrame>
+					<string name="Name">Weld</string>
+					<Ref name="Part0">null</Ref>
+					<Ref name="Part1">null</Ref>
+				</Properties>
+			</Item>
+			<Item class="Weld" referent="RBX33">
+				<Properties>
+					<CoordinateFrame name="C0">
+						<X>-7.44105e-006</X>
+						<Y>3.80169674e-008</Y>
+						<Z>1.2078782e-006</Z>
+						<R00>-3.60316722e-006</R00>
+						<R01>6.42520536e-006</R01>
+						<R02>-1</R02>
+						<R10>-5.35372578e-007</R10>
+						<R11>1</R11>
+						<R12>6.42520308e-006</R12>
+						<R20>1</R20>
+						<R21>5.35395429e-007</R21>
+						<R22>-3.60316403e-006</R22>
+					</CoordinateFrame>
+					<CoordinateFrame name="C1">
+						<X>0.189323232</X>
+						<Y>-1.17424154</Y>
+						<Z>0.189395472</Z>
+						<R00>3.60318586e-006</R00>
+						<R01>-6.42520536e-006</R01>
+						<R02>1</R02>
+						<R10>1</R10>
+						<R11>-1.60623426e-006</R11>
+						<R12>-3.60319655e-006</R12>
+						<R20>1.606257e-006</R20>
+						<R21>1</R21>
+						<R22>6.42519535e-006</R22>
+					</CoordinateFrame>
+					<string name="Name">Weld</string>
+					<Ref name="Part0">null</Ref>
+					<Ref name="Part1">null</Ref>
+				</Properties>
+			</Item>
+			<Item class="Weld" referent="RBX34">
+				<Properties>
+					<CoordinateFrame name="C0">
+						<X>-7.44105e-006</X>
+						<Y>3.80169674e-008</Y>
+						<Z>1.2078782e-006</Z>
+						<R00>-3.60316722e-006</R00>
+						<R01>6.42520536e-006</R01>
+						<R02>-1</R02>
+						<R10>-5.35372578e-007</R10>
+						<R11>1</R11>
+						<R12>6.42520308e-006</R12>
+						<R20>1</R20>
+						<R21>5.35395429e-007</R21>
+						<R22>-3.60316403e-006</R22>
+					</CoordinateFrame>
+					<CoordinateFrame name="C1">
+						<X>-7.44105e-006</X>
+						<Y>3.80169674e-008</Y>
+						<Z>1.2078782e-006</Z>
+						<R00>-3.60316722e-006</R00>
+						<R01>6.42520536e-006</R01>
+						<R02>-1</R02>
+						<R10>-5.35372578e-007</R10>
+						<R11>1</R11>
+						<R12>6.42520308e-006</R12>
+						<R20>1</R20>
+						<R21>5.35395429e-007</R21>
+						<R22>-3.60316403e-006</R22>
+					</CoordinateFrame>
+					<string name="Name">Weld</string>
+					<Ref name="Part0">null</Ref>
+					<Ref name="Part1">null</Ref>
+				</Properties>
+			</Item>
+			<Item class="Weld" referent="RBX35">
+				<Properties>
+					<CoordinateFrame name="C0">
+						<X>-7.44105e-006</X>
+						<Y>3.80169674e-008</Y>
+						<Z>1.2078782e-006</Z>
+						<R00>-3.60316722e-006</R00>
+						<R01>6.42520536e-006</R01>
+						<R02>-1</R02>
+						<R10>-5.35372578e-007</R10>
+						<R11>1</R11>
+						<R12>6.42520308e-006</R12>
+						<R20>1</R20>
+						<R21>5.35395429e-007</R21>
+						<R22>-3.60316403e-006</R22>
+					</CoordinateFrame>
+					<CoordinateFrame name="C1">
+						<X>-0.189384267</X>
+						<Y>-0.0378810987</Y>
+						<Z>0.757569551</Z>
+						<R00>-3.60318586e-006</R00>
+						<R01>6.42520536e-006</R01>
+						<R02>-1</R02>
+						<R10>-5.35372919e-007</R10>
+						<R11>1</R11>
+						<R12>6.42520308e-006</R12>
+						<R20>1</R20>
+						<R21>5.3539577e-007</R21>
+						<R22>-3.60318268e-006</R22>
+					</CoordinateFrame>
+					<string name="Name">Weld</string>
+					<Ref name="Part0">null</Ref>
+					<Ref name="Part1">null</Ref>
+				</Properties>
+			</Item>
+			<Item class="Weld" referent="RBX36">
+				<Properties>
+					<CoordinateFrame name="C0">
+						<X>-7.44106092e-006</X>
+						<Y>3.85654388e-008</Y>
+						<Z>1.20790719e-006</Z>
+						<R00>-3.60316699e-006</R00>
+						<R01>6.42520945e-006</R01>
+						<R02>-1</R02>
+						<R10>-5.35372862e-007</R10>
+						<R11>1</R11>
+						<R12>6.42519899e-006</R12>
+						<R20>1</R20>
+						<R21>5.35395145e-007</R21>
+						<R22>-3.60316426e-006</R22>
+					</CoordinateFrame>
+					<CoordinateFrame name="C1">
+						<X>-0.189361572</X>
+						<Y>-0.142045259</Y>
+						<Z>-1.18371582</Z>
+						<R00>-0</R00>
+						<R01>-0</R01>
+						<R02>-1</R02>
+						<R10>0</R10>
+						<R11>1</R11>
+						<R12>0</R12>
+						<R20>1</R20>
+						<R21>0</R21>
+						<R22>0</R22>
+					</CoordinateFrame>
+					<string name="Name">Weld</string>
+					<Ref name="Part0">null</Ref>
+					<Ref name="Part1">null</Ref>
+				</Properties>
+			</Item>
+			<Item class="Weld" referent="RBX37">
+				<Properties>
+					<CoordinateFrame name="C0">
+						<X>-7.44106092e-006</X>
+						<Y>3.85654388e-008</Y>
+						<Z>1.20790719e-006</Z>
+						<R00>-3.60316699e-006</R00>
+						<R01>6.42520945e-006</R01>
+						<R02>-1</R02>
+						<R10>-5.35372862e-007</R10>
+						<R11>1</R11>
+						<R12>6.42519899e-006</R12>
+						<R20>1</R20>
+						<R21>5.35395145e-007</R21>
+						<R22>-3.60316426e-006</R22>
+					</CoordinateFrame>
+					<CoordinateFrame name="C1">
+						<X>0.189399526</X>
+						<Y>-0.530306518</Y>
+						<Z>1.04165769</Z>
+						<R00>3.60318586e-006</R00>
+						<R01>-6.42520536e-006</R01>
+						<R02>1</R02>
+						<R10>5.35372919e-007</R10>
+						<R11>-1</R11>
+						<R12>-6.42520308e-006</R12>
+						<R20>1</R20>
+						<R21>5.3539577e-007</R21>
+						<R22>-3.60318268e-006</R22>
+					</CoordinateFrame>
+					<string name="Name">Weld</string>
+					<Ref name="Part0">null</Ref>
+					<Ref name="Part1">null</Ref>
+				</Properties>
+			</Item>
+			<Item class="Weld" referent="RBX38">
+				<Properties>
+					<CoordinateFrame name="C0">
+						<X>-7.44107183e-006</X>
+						<Y>3.91139068e-008</Y>
+						<Z>1.20793618e-006</Z>
+						<R00>-3.60316676e-006</R00>
+						<R01>6.42521354e-006</R01>
+						<R02>-1</R02>
+						<R10>-5.35373147e-007</R10>
+						<R11>1</R11>
+						<R12>6.4251949e-006</R12>
+						<R20>1</R20>
+						<R21>5.35394861e-007</R21>
+						<R22>-3.60316449e-006</R22>
+					</CoordinateFrame>
+					<CoordinateFrame name="C1">
+						<X>-0.189384267</X>
+						<Y>0.01893989</Y>
+						<Z>1.13636136</Z>
+						<R00>-3.60318586e-006</R00>
+						<R01>6.42520536e-006</R01>
+						<R02>-1</R02>
+						<R10>-5.35372919e-007</R10>
+						<R11>1</R11>
+						<R12>6.42520308e-006</R12>
+						<R20>1</R20>
+						<R21>5.3539577e-007</R21>
+						<R22>-3.60318268e-006</R22>
+					</CoordinateFrame>
+					<string name="Name">Weld</string>
+					<Ref name="Part0">null</Ref>
+					<Ref name="Part1">null</Ref>
+				</Properties>
+			</Item>
+			<Item class="Weld" referent="RBX39">
+				<Properties>
+					<CoordinateFrame name="C0">
+						<X>-7.44108229e-006</X>
+						<Y>3.96623783e-008</Y>
+						<Z>1.20796517e-006</Z>
+						<R00>-3.60316653e-006</R00>
+						<R01>6.42521763e-006</R01>
+						<R02>-1</R02>
+						<R10>-5.35373431e-007</R10>
+						<R11>1</R11>
+						<R12>6.4251908e-006</R12>
+						<R20>1</R20>
+						<R21>5.35394577e-007</R21>
+						<R22>-3.60316471e-006</R22>
+					</CoordinateFrame>
+					<CoordinateFrame name="C1">
+						<X>-0.189399526</X>
+						<Y>0.170454904</Y>
+						<Z>0.662873507</Z>
+						<R00>-3.60318586e-006</R00>
+						<R01>6.42520536e-006</R01>
+						<R02>-1</R02>
+						<R10>-5.35372919e-007</R10>
+						<R11>1</R11>
+						<R12>6.42520308e-006</R12>
+						<R20>1</R20>
+						<R21>5.3539577e-007</R21>
+						<R22>-3.60318268e-006</R22>
+					</CoordinateFrame>
+					<string name="Name">Weld</string>
+					<Ref name="Part0">null</Ref>
+					<Ref name="Part1">null</Ref>
+				</Properties>
+			</Item>
+			<Item class="Weld" referent="RBX40">
+				<Properties>
+					<CoordinateFrame name="C0">
+						<X>-7.44109275e-006</X>
+						<Y>4.02108498e-008</Y>
+						<Z>1.20799427e-006</Z>
+						<R00>-3.60316631e-006</R00>
+						<R01>6.42522173e-006</R01>
+						<R02>-1</R02>
+						<R10>-5.35373715e-007</R10>
+						<R11>1</R11>
+						<R12>6.42518671e-006</R12>
+						<R20>1</R20>
+						<R21>5.35394292e-007</R21>
+						<R22>-3.60316494e-006</R22>
+					</CoordinateFrame>
+					<CoordinateFrame name="C1">
+						<X>0.189384267</X>
+						<Y>0.0189383402</Y>
+						<Z>-0.994317293</Z>
+						<R00>3.60318586e-006</R00>
+						<R01>-6.42520536e-006</R01>
+						<R02>1</R02>
+						<R10>-5.35372919e-007</R10>
+						<R11>1</R11>
+						<R12>6.42520308e-006</R12>
+						<R20>-1</R20>
+						<R21>-5.3539577e-007</R21>
+						<R22>3.60318268e-006</R22>
+					</CoordinateFrame>
+					<string name="Name">Weld</string>
+					<Ref name="Part0">null</Ref>
+					<Ref name="Part1">null</Ref>
+				</Properties>
+			</Item>
+			<Item class="Weld" referent="RBX41">
+				<Properties>
+					<CoordinateFrame name="C0">
+						<X>-7.44110366e-006</X>
+						<Y>4.07593177e-008</Y>
+						<Z>1.20802326e-006</Z>
+						<R00>-3.60316608e-006</R00>
+						<R01>6.42522582e-006</R01>
+						<R02>-1</R02>
+						<R10>-5.35373999e-007</R10>
+						<R11>1</R11>
+						<R12>6.42518262e-006</R12>
+						<R20>1</R20>
+						<R21>5.35394008e-007</R21>
+						<R22>-3.60316517e-006</R22>
+					</CoordinateFrame>
+					<CoordinateFrame name="C1">
+						<X>0.189320862</X>
+						<Y>1.95077574</Y>
+						<Z>0.104169659</Z>
+						<R00>6.85773057e-006</R00>
+						<R01>-3.02325043e-006</R01>
+						<R02>1</R02>
+						<R10>-1</R10>
+						<R11>1.41364944e-006</R11>
+						<R12>3.25454198e-006</R12>
+						<R20>-8.7825083e-007</R20>
+						<R21>-1</R21>
+						<R22>3.40196175e-006</R22>
+					</CoordinateFrame>
+					<string name="Name">Weld</string>
+					<Ref name="Part0">null</Ref>
+					<Ref name="Part1">null</Ref>
+				</Properties>
+			</Item>
+			<Item class="Weld" referent="RBX42">
+				<Properties>
+					<CoordinateFrame name="C0">
+						<X>3.78130665e-007</X>
+						<Y>-2.06419748e-009</Y>
+						<Z>-2.2034925e-009</Z>
+						<R00>-7.20635535e-006</R00>
+						<R01>1.28504362e-005</R01>
+						<R02>-1</R02>
+						<R10>-1.07077028e-006</R10>
+						<R11>1</R11>
+						<R12>-2.68533095e-011</R12>
+						<R20>1</R20>
+						<R21>-2.2223434e-012</R21>
+						<R22>1.7018666e-011</R22>
+					</CoordinateFrame>
+					<CoordinateFrame name="C1">
+						<X>-0.189241767</X>
+						<Y>-0.198867813</Y>
+						<Z>-3.74053955</Z>
+						<R00>-9.62213835e-006</R00>
+						<R01>-1.00579591e-005</R01>
+						<R02>-1</R02>
+						<R10>5.69523422e-007</R10>
+						<R11>1</R11>
+						<R12>-1.00579664e-005</R12>
+						<R20>1</R20>
+						<R21>-5.69620454e-007</R21>
+						<R22>-9.62213289e-006</R22>
+					</CoordinateFrame>
+					<string name="Name">Weld</string>
+					<Ref name="Part0">null</Ref>
+					<Ref name="Part1">null</Ref>
+				</Properties>
+			</Item>
+			<Item class="Weld" referent="RBX43">
+				<Properties>
+					<CoordinateFrame name="C0">
+						<X>3.78101049e-007</X>
+						<Y>-1.79951321e-009</Y>
+						<Z>-2.20256879e-009</Z>
+						<R00>-7.20635489e-006</R00>
+						<R01>1.28504371e-005</R01>
+						<R02>-1</R02>
+						<R10>-1.07077051e-006</R10>
+						<R11>1</R11>
+						<R12>-2.8781184e-011</R12>
+						<R20>1</R20>
+						<R21>-2.4693613e-012</R21>
+						<R22>1.70091424e-011</R22>
+					</CoordinateFrame>
+					<CoordinateFrame name="C1">
+						<X>-0.142048061</X>
+						<Y>0.331437081</Y>
+						<Z>-0.189369768</Z>
+						<R00>-1</R00>
+						<R01>1.60632692e-006</R01>
+						<R02>-1.08095692e-005</R02>
+						<R10>1.60653508e-006</R10>
+						<R11>1</R11>
+						<R12>-1.92755833e-005</R12>
+						<R20>1.08095383e-005</R20>
+						<R21>-1.92755997e-005</R21>
+						<R22>-1</R22>
+					</CoordinateFrame>
+					<string name="Name">Weld</string>
+					<Ref name="Part0">null</Ref>
+					<Ref name="Part1">null</Ref>
+				</Properties>
+			</Item>
+			<Item class="Weld" referent="RBX44">
+				<Properties>
+					<CoordinateFrame name="C0">
+						<X>3.78071405e-007</X>
+						<Y>-1.76381088e-009</Y>
+						<Z>-2.23224106e-009</Z>
+						<R00>-7.20635444e-006</R00>
+						<R01>1.2850438e-005</R01>
+						<R02>-1</R02>
+						<R10>-1.07077074e-006</R10>
+						<R11>1</R11>
+						<R12>-2.89382702e-011</R12>
+						<R20>1</R20>
+						<R21>-2.70050974e-012</R21>
+						<R22>1.72363668e-011</R22>
+					</CoordinateFrame>
+					<CoordinateFrame name="C1">
+						<X>-0.189369008</X>
+						<Y>-0.378789753</Y>
+						<Z>-0.662873507</Z>
+						<R00>-3.60318586e-006</R00>
+						<R01>6.42520536e-006</R01>
+						<R02>-1</R02>
+						<R10>5.35372919e-007</R10>
+						<R11>-1</R11>
+						<R12>-6.42520308e-006</R12>
+						<R20>-1</R20>
+						<R21>-5.3539577e-007</R21>
+						<R22>3.60318268e-006</R22>
+					</CoordinateFrame>
+					<string name="Name">Weld</string>
+					<Ref name="Part0">null</Ref>
+					<Ref name="Part1">null</Ref>
+				</Properties>
+			</Item>
+			<Item class="Weld" referent="RBX45">
+				<Properties>
+					<CoordinateFrame name="C0">
+						<X>3.78075981e-007</X>
+						<Y>-1.20431776e-009</Y>
+						<Z>-2.20515517e-009</Z>
+						<R00>-7.20635444e-006</R00>
+						<R01>1.28504416e-005</R01>
+						<R02>-1</R02>
+						<R10>-1.07077108e-006</R10>
+						<R11>1</R11>
+						<R12>-3.30864919e-011</R12>
+						<R20>1</R20>
+						<R21>-3.02874978e-012</R21>
+						<R22>1.70237331e-011</R22>
+					</CoordinateFrame>
+					<CoordinateFrame name="C1">
+						<X>0.18927972</X>
+						<Y>-0.321969479</Y>
+						<Z>3.83524203</Z>
+						<R00>1.3225319e-005</R00>
+						<R01>3.63274944e-006</R01>
+						<R02>1</R02>
+						<R10>3.42379529e-008</R10>
+						<R11>1</R11>
+						<R12>-3.63275308e-006</R12>
+						<R20>-1</R20>
+						<R21>3.428638e-008</R21>
+						<R22>1.3225319e-005</R22>
+					</CoordinateFrame>
+					<string name="Name">Weld</string>
+					<Ref name="Part0">null</Ref>
+					<Ref name="Part1">null</Ref>
+				</Properties>
+			</Item>
+			<Item class="Weld" referent="RBX46">
+				<Properties>
+					<CoordinateFrame name="C0">
+						<X>3.78080557e-007</X>
+						<Y>-7.6349882e-010</Y>
+						<Z>-2.22274821e-009</Z>
+						<R00>-7.20635444e-006</R00>
+						<R01>1.28504453e-005</R01>
+						<R02>-1</R02>
+						<R10>-1.07077142e-006</R10>
+						<R11>1</R11>
+						<R12>-3.63169668e-011</R12>
+						<R20>1</R20>
+						<R21>-3.41317209e-012</R21>
+						<R22>1.71560318e-011</R22>
+					</CoordinateFrame>
+					<CoordinateFrame name="C1">
+						<X>-0.189384267</X>
+						<Y>0.265152246</Y>
+						<Z>0.994317293</Z>
+						<R00>-3.60318586e-006</R00>
+						<R01>6.42520536e-006</R01>
+						<R02>-1</R02>
+						<R10>-5.35372919e-007</R10>
+						<R11>1</R11>
+						<R12>6.42520308e-006</R12>
+						<R20>1</R20>
+						<R21>5.3539577e-007</R21>
+						<R22>-3.60318268e-006</R22>
+					</CoordinateFrame>
+					<string name="Name">Weld</string>
+					<Ref name="Part0">null</Ref>
+					<Ref name="Part1">null</Ref>
+				</Properties>
+			</Item>
+			<Item class="Weld" referent="RBX47">
+				<Properties>
+					<CoordinateFrame name="C0">
+						<X>3.78085133e-007</X>
+						<Y>-2.17291074e-010</Y>
+						<Z>-2.17660556e-009</Z>
+						<R00>-7.20635444e-006</R00>
+						<R01>1.28504489e-005</R01>
+						<R02>-1</R02>
+						<R10>-1.07077176e-006</R10>
+						<R11>1</R11>
+						<R12>-4.0362446e-011</R12>
+						<R20>1</R20>
+						<R21>-3.71086929e-012</R21>
+						<R22>1.6796356e-011</R22>
+					</CoordinateFrame>
+					<CoordinateFrame name="C1">
+						<X>-0.189369008</X>
+						<Y>-0.530306458</Y>
+						<Z>-0.852265596</Z>
+						<R00>-3.60318586e-006</R00>
+						<R01>6.42520536e-006</R01>
+						<R02>-1</R02>
+						<R10>5.35372919e-007</R10>
+						<R11>-1</R11>
+						<R12>-6.42520308e-006</R12>
+						<R20>-1</R20>
+						<R21>-5.3539577e-007</R21>
+						<R22>3.60318268e-006</R22>
+					</CoordinateFrame>
+					<string name="Name">Weld</string>
+					<Ref name="Part0">null</Ref>
+					<Ref name="Part1">null</Ref>
+				</Properties>
+			</Item>
+			<Item class="Weld" referent="RBX48">
+				<Properties>
+					<CoordinateFrame name="C0">
+						<X>3.78089709e-007</X>
+						<Y>3.35026229e-010</Y>
+						<Z>-2.14757279e-009</Z>
+						<R00>-7.20635444e-006</R00>
+						<R01>1.28504525e-005</R01>
+						<R02>-1</R02>
+						<R10>-1.0707721e-006</R10>
+						<R11>1</R11>
+						<R12>-4.44551722e-011</R12>
+						<R20>1</R20>
+						<R21>-3.99508508e-012</R21>
+						<R22>1.65689806e-011</R22>
+					</CoordinateFrame>
+					<CoordinateFrame name="C1">
+						<X>-0.378745854</X>
+						<Y>-0.01893612</Y>
+						<Z>-1.183707</Z>
+						<R00>-3.60318586e-006</R00>
+						<R01>6.42520399e-006</R01>
+						<R02>-1</R02>
+						<R10>-5.35372862e-007</R10>
+						<R11>1</R11>
+						<R12>6.42520445e-006</R12>
+						<R20>1</R20>
+						<R21>5.35395827e-007</R21>
+						<R22>-3.60318268e-006</R22>
+					</CoordinateFrame>
+					<string name="Name">Weld</string>
+					<Ref name="Part0">null</Ref>
+					<Ref name="Part1">null</Ref>
+				</Properties>
+			</Item>
+			<Item class="Weld" referent="RBX49">
+				<Properties>
+					<CoordinateFrame name="C0">
+						<X>3.78090846e-007</X>
+						<Y>5.26826804e-010</Y>
+						<Z>-2.11838369e-009</Z>
+						<R00>-7.20635444e-006</R00>
+						<R01>1.28504535e-005</R01>
+						<R02>-1</R02>
+						<R10>-1.07077233e-006</R10>
+						<R11>1</R11>
+						<R12>-4.58194142e-011</R12>
+						<R20>1</R20>
+						<R21>-4.16560883e-012</R21>
+						<R22>1.63416034e-011</R22>
+					</CoordinateFrame>
+					<CoordinateFrame name="C1">
+						<X>0.189323232</X>
+						<Y>3.27653646</Y>
+						<Z>0.094698146</Z>
+						<R00>3.60318586e-006</R00>
+						<R01>-6.42520536e-006</R01>
+						<R02>1</R02>
+						<R10>-1</R10>
+						<R11>1.60623426e-006</R11>
+						<R12>3.60319655e-006</R12>
+						<R20>-1.606257e-006</R20>
+						<R21>-1</R21>
+						<R22>-6.42519535e-006</R22>
+					</CoordinateFrame>
+					<string name="Name">Weld</string>
+					<Ref name="Part0">null</Ref>
+					<Ref name="Part1">null</Ref>
+				</Properties>
+			</Item>
+			<Item class="Weld" referent="RBX50">
+				<Properties>
+					<CoordinateFrame name="C0">
+						<X>3.78090846e-007</X>
+						<Y>5.26826804e-010</Y>
+						<Z>-2.11838369e-009</Z>
+						<R00>-7.20635444e-006</R00>
+						<R01>1.28504535e-005</R01>
+						<R02>-1</R02>
+						<R10>-1.07077233e-006</R10>
+						<R11>1</R11>
+						<R12>-4.58194142e-011</R12>
+						<R20>1</R20>
+						<R21>-4.16560883e-012</R21>
+						<R22>1.63416034e-011</R22>
+					</CoordinateFrame>
+					<CoordinateFrame name="C1">
+						<X>-0.189249203</X>
+						<Y>-0.047345981</Y>
+						<Z>-3.50379825</Z>
+						<R00>-1.3225319e-005</R00>
+						<R01>-3.63274944e-006</R01>
+						<R02>-1</R02>
+						<R10>3.42379529e-008</R10>
+						<R11>1</R11>
+						<R12>-3.63275308e-006</R12>
+						<R20>1</R20>
+						<R21>-3.428638e-008</R21>
+						<R22>-1.3225319e-005</R22>
+					</CoordinateFrame>
+					<string name="Name">Weld</string>
+					<Ref name="Part0">null</Ref>
+					<Ref name="Part1">null</Ref>
+				</Properties>
+			</Item>
+			<Item class="Weld" referent="RBX51">
+				<Properties>
+					<CoordinateFrame name="C0">
+						<X>3.78090846e-007</X>
+						<Y>5.26826804e-010</Y>
+						<Z>-2.11838369e-009</Z>
+						<R00>-7.20635444e-006</R00>
+						<R01>1.28504535e-005</R01>
+						<R02>-1</R02>
+						<R10>-1.07077233e-006</R10>
+						<R11>1</R11>
+						<R12>-4.58194142e-011</R12>
+						<R20>1</R20>
+						<R21>-4.16560883e-012</R21>
+						<R22>1.63416034e-011</R22>
+					</CoordinateFrame>
+					<CoordinateFrame name="C1">
+						<X>5.35953623e-005</X>
+						<Y>-0.0189379081</Y>
+						<Z>-1.183707</Z>
+						<R00>-3.60318586e-006</R00>
+						<R01>6.42520445e-006</R01>
+						<R02>-1</R02>
+						<R10>-5.35372919e-007</R10>
+						<R11>1</R11>
+						<R12>6.42520399e-006</R12>
+						<R20>1</R20>
+						<R21>5.3539577e-007</R21>
+						<R22>-3.60318268e-006</R22>
+					</CoordinateFrame>
+					<string name="Name">Weld</string>
+					<Ref name="Part0">null</Ref>
+					<Ref name="Part1">null</Ref>
+				</Properties>
+			</Item>
+			<Item class="Weld" referent="RBX52">
+				<Properties>
+					<CoordinateFrame name="C0">
+						<X>3.78093148e-007</X>
+						<Y>8.43928927e-010</Y>
+						<Z>-2.0893367e-009</Z>
+						<R00>-7.20635444e-006</R00>
+						<R01>1.28504553e-005</R01>
+						<R02>-1</R02>
+						<R10>-1.07077267e-006</R10>
+						<R11>1</R11>
+						<R12>-4.80931475e-011</R12>
+						<R20>1</R20>
+						<R21>-4.44982636e-012</R21>
+						<R22>1.61142297e-011</R22>
+					</CoordinateFrame>
+					<CoordinateFrame name="C1">
+						<X>0.142044857</X>
+						<Y>0.369273514</Y>
+						<Z>0.340918928</Z>
+						<R00>1</R00>
+						<R01>-1.33859101e-006</R01>
+						<R02>9.00797204e-006</R02>
+						<R10>-5.40478322e-006</R10>
+						<R11>-3.2125929e-006</R11>
+						<R12>1</R12>
+						<R20>-8.03154308e-007</R20>
+						<R21>-1</R21>
+						<R22>3.21260291e-006</R22>
+					</CoordinateFrame>
+					<string name="Name">Weld</string>
+					<Ref name="Part0">null</Ref>
+					<Ref name="Part1">null</Ref>
+				</Properties>
+			</Item>
+			<Item class="Weld" referent="RBX53">
+				<Properties>
+					<CoordinateFrame name="C0">
+						<X>3.78093148e-007</X>
+						<Y>8.43928927e-010</Y>
+						<Z>-2.0893367e-009</Z>
+						<R00>-7.20635444e-006</R00>
+						<R01>1.28504553e-005</R01>
+						<R02>-1</R02>
+						<R10>-1.07077267e-006</R10>
+						<R11>1</R11>
+						<R12>-4.80931475e-011</R12>
+						<R20>1</R20>
+						<R21>-4.44982636e-012</R21>
+						<R22>1.61142297e-011</R22>
+					</CoordinateFrame>
+					<CoordinateFrame name="C1">
+						<X>-0.189384267</X>
+						<Y>-0.407200068</Y>
+						<Z>0.142045274</Z>
+						<R00>-3.60314903e-006</R00>
+						<R01>6.42520718e-006</R01>
+						<R02>-1</R02>
+						<R10>-5.35372351e-007</R10>
+						<R11>1</R11>
+						<R12>6.4252049e-006</R12>
+						<R20>1</R20>
+						<R21>5.35395202e-007</R21>
+						<R22>-3.60314584e-006</R22>
+					</CoordinateFrame>
+					<string name="Name">Weld</string>
+					<Ref name="Part0">null</Ref>
+					<Ref name="Part1">null</Ref>
+				</Properties>
+			</Item>
+			<Item class="Weld" referent="RBX54">
+				<Properties>
+					<CoordinateFrame name="C0">
+						<X>3.78093148e-007</X>
+						<Y>8.43928927e-010</Y>
+						<Z>-2.0893367e-009</Z>
+						<R00>-7.20635444e-006</R00>
+						<R01>1.28504553e-005</R01>
+						<R02>-1</R02>
+						<R10>-1.07077267e-006</R10>
+						<R11>1</R11>
+						<R12>-4.80931475e-011</R12>
+						<R20>1</R20>
+						<R21>-4.44982636e-012</R21>
+						<R22>1.61142297e-011</R22>
+					</CoordinateFrame>
+					<CoordinateFrame name="C1">
+						<X>-0.189384267</X>
+						<Y>0.340907782</Y>
+						<Z>1.94128537</Z>
+						<R00>-3.60318586e-006</R00>
+						<R01>6.42520536e-006</R01>
+						<R02>-1</R02>
+						<R10>-5.35372919e-007</R10>
+						<R11>1</R11>
+						<R12>6.42520308e-006</R12>
+						<R20>1</R20>
+						<R21>5.3539577e-007</R21>
+						<R22>-3.60318268e-006</R22>
+					</CoordinateFrame>
+					<string name="Name">Weld</string>
+					<Ref name="Part0">null</Ref>
+					<Ref name="Part1">null</Ref>
+				</Properties>
+			</Item>
+			<Item class="Weld" referent="RBX55">
+				<Properties>
+					<CoordinateFrame name="C0">
+						<X>3.78093148e-007</X>
+						<Y>8.43928927e-010</Y>
+						<Z>-2.0893367e-009</Z>
+						<R00>-7.20635444e-006</R00>
+						<R01>1.28504553e-005</R01>
+						<R02>-1</R02>
+						<R10>-1.07077267e-006</R10>
+						<R11>1</R11>
+						<R12>-4.80931475e-011</R12>
+						<R20>1</R20>
+						<R21>-4.44982636e-012</R21>
+						<R22>1.61142297e-011</R22>
+					</CoordinateFrame>
+					<CoordinateFrame name="C1">
+						<X>-0.189384267</X>
+						<Y>-0.303033918</Y>
+						<Z>0.236741319</Z>
+						<R00>-3.60318586e-006</R00>
+						<R01>6.42520536e-006</R01>
+						<R02>-1</R02>
+						<R10>-5.35372919e-007</R10>
+						<R11>1</R11>
+						<R12>6.42520308e-006</R12>
+						<R20>1</R20>
+						<R21>5.3539577e-007</R21>
+						<R22>-3.60318268e-006</R22>
+					</CoordinateFrame>
+					<string name="Name">Weld</string>
+					<Ref name="Part0">null</Ref>
+					<Ref name="Part1">null</Ref>
+				</Properties>
+			</Item>
+			<Item class="Weld" referent="RBX56">
+				<Properties>
+					<CoordinateFrame name="C0">
+						<X>3.78093148e-007</X>
+						<Y>8.43928927e-010</Y>
+						<Z>-2.0893367e-009</Z>
+						<R00>-7.20635444e-006</R00>
+						<R01>1.28504553e-005</R01>
+						<R02>-1</R02>
+						<R10>-1.07077267e-006</R10>
+						<R11>1</R11>
+						<R12>-4.80931475e-011</R12>
+						<R20>1</R20>
+						<R21>-4.44982636e-012</R21>
+						<R22>1.61142297e-011</R22>
+					</CoordinateFrame>
+					<CoordinateFrame name="C1">
+						<X>-0.189384267</X>
+						<Y>0.227271363</Y>
+						<Z>1.56250119</Z>
+						<R00>-3.60318586e-006</R00>
+						<R01>6.42520536e-006</R01>
+						<R02>-1</R02>
+						<R10>-5.35372919e-007</R10>
+						<R11>1</R11>
+						<R12>6.42520308e-006</R12>
+						<R20>1</R20>
+						<R21>5.3539577e-007</R21>
+						<R22>-3.60318268e-006</R22>
+					</CoordinateFrame>
+					<string name="Name">Weld</string>
+					<Ref name="Part0">null</Ref>
+					<Ref name="Part1">null</Ref>
+				</Properties>
+			</Item>
+			<Item class="Weld" referent="RBX57">
+				<Properties>
+					<CoordinateFrame name="C0">
+						<X>3.78093148e-007</X>
+						<Y>8.43928927e-010</Y>
+						<Z>-2.0893367e-009</Z>
+						<R00>-7.20635444e-006</R00>
+						<R01>1.28504553e-005</R01>
+						<R02>-1</R02>
+						<R10>-1.07077267e-006</R10>
+						<R11>1</R11>
+						<R12>-4.80931475e-011</R12>
+						<R20>1</R20>
+						<R21>-4.44982636e-012</R21>
+						<R22>1.61142297e-011</R22>
+					</CoordinateFrame>
+					<CoordinateFrame name="C1">
+						<X>0.142048061</X>
+						<Y>0.00945157744</Y>
+						<Z>0.340913743</Z>
+						<R00>1</R00>
+						<R01>-1.60632692e-006</R01>
+						<R02>1.08095692e-005</R02>
+						<R10>-1.08095783e-005</R10>
+						<R11>-6.42518262e-006</R11>
+						<R12>1</R12>
+						<R20>-1.60625734e-006</R20>
+						<R21>-1</R21>
+						<R22>-6.42519717e-006</R22>
+					</CoordinateFrame>
+					<string name="Name">Weld</string>
+					<Ref name="Part0">null</Ref>
+					<Ref name="Part1">null</Ref>
+				</Properties>
+			</Item>
+			<Item class="Weld" referent="RBX58">
+				<Properties>
+					<CoordinateFrame name="C0">
+						<X>3.78093148e-007</X>
+						<Y>8.43928927e-010</Y>
+						<Z>-2.0893367e-009</Z>
+						<R00>-7.20635444e-006</R00>
+						<R01>1.28504553e-005</R01>
+						<R02>-1</R02>
+						<R10>-1.07077267e-006</R10>
+						<R11>1</R11>
+						<R12>-4.80931475e-011</R12>
+						<R20>1</R20>
+						<R21>-4.44982636e-012</R21>
+						<R22>1.61142297e-011</R22>
+					</CoordinateFrame>
+					<CoordinateFrame name="C1">
+						<X>0.189384267</X>
+						<Y>-0.303033561</Y>
+						<Z>-1.21028938e-006</Z>
+						<R00>3.60318586e-006</R00>
+						<R01>-6.42520536e-006</R01>
+						<R02>1</R02>
+						<R10>-5.35372919e-007</R10>
+						<R11>1</R11>
+						<R12>6.42520308e-006</R12>
+						<R20>-1</R20>
+						<R21>-5.3539577e-007</R21>
+						<R22>3.60318268e-006</R22>
+					</CoordinateFrame>
+					<string name="Name">Weld</string>
+					<Ref name="Part0">null</Ref>
+					<Ref name="Part1">null</Ref>
+				</Properties>
+			</Item>
+			<Item class="Weld" referent="RBX59">
+				<Properties>
+					<CoordinateFrame name="C0">
+						<X>3.78093148e-007</X>
+						<Y>8.43928927e-010</Y>
+						<Z>-2.0893367e-009</Z>
+						<R00>-7.20635444e-006</R00>
+						<R01>1.28504553e-005</R01>
+						<R02>-1</R02>
+						<R10>-1.07077267e-006</R10>
+						<R11>1</R11>
+						<R12>-4.80931475e-011</R12>
+						<R20>1</R20>
+						<R21>-4.44982636e-012</R21>
+						<R22>1.61142297e-011</R22>
+					</CoordinateFrame>
+					<CoordinateFrame name="C1">
+						<X>-0.189399526</X>
+						<Y>-0.284090966</Y>
+						<Z>-0.378790587</Z>
+						<R00>-3.60318586e-006</R00>
+						<R01>6.42520536e-006</R01>
+						<R02>-1</R02>
+						<R10>-5.35372919e-007</R10>
+						<R11>1</R11>
+						<R12>6.42520308e-006</R12>
+						<R20>1</R20>
+						<R21>5.3539577e-007</R21>
+						<R22>-3.60318268e-006</R22>
+					</CoordinateFrame>
+					<string name="Name">Weld</string>
+					<Ref name="Part0">null</Ref>
+					<Ref name="Part1">null</Ref>
+				</Properties>
+			</Item>
+			<Item class="Weld" referent="RBX60">
+				<Properties>
+					<CoordinateFrame name="C0">
+						<X>3.78093148e-007</X>
+						<Y>8.43928927e-010</Y>
+						<Z>-2.0893367e-009</Z>
+						<R00>-7.20635444e-006</R00>
+						<R01>1.28504553e-005</R01>
+						<R02>-1</R02>
+						<R10>-1.07077267e-006</R10>
+						<R11>1</R11>
+						<R12>-4.80931475e-011</R12>
+						<R20>1</R20>
+						<R21>-4.44982636e-012</R21>
+						<R22>1.61142297e-011</R22>
+					</CoordinateFrame>
+					<CoordinateFrame name="C1">
+						<X>-0.189369008</X>
+						<Y>-0.587121487</Y>
+						<Z>-1.51515317</Z>
+						<R00>-3.60318586e-006</R00>
+						<R01>6.42520536e-006</R01>
+						<R02>-1</R02>
+						<R10>5.35372919e-007</R10>
+						<R11>-1</R11>
+						<R12>-6.42520308e-006</R12>
+						<R20>-1</R20>
+						<R21>-5.3539577e-007</R21>
+						<R22>3.60318268e-006</R22>
+					</CoordinateFrame>
+					<string name="Name">Weld</string>
+					<Ref name="Part0">null</Ref>
+					<Ref name="Part1">null</Ref>
+				</Properties>
+			</Item>
+		</Item>
+		<Item class="Part" referent="RBX61">
+			<Properties>
+				<bool name="Anchored">true</bool>
+				<float name="BackParamA">-0.5</float>
+				<float name="BackParamB">0.5</float>
+				<token name="BackSurface">0</token>
+				<token name="BackSurfaceInput">0</token>
+				<float name="BottomParamA">-0.5</float>
+				<float name="BottomParamB">0.5</float>
+				<token name="BottomSurface">0</token>
+				<token name="BottomSurfaceInput">0</token>
+				<int name="BrickColor">192</int>
+				<CoordinateFrame name="CFrame">
+					<X>32.4998207</X>
+					<Y>22.2159786</Y>
+					<Z>5.39810419</Z>
+					<R00>-0.999999046</R00>
+					<R01>9.83452537e-006</R01>
+					<R02>9.2782002e-006</R02>
+					<R10>1.02813074e-005</R10>
+					<R11>1</R11>
+					<R12>6.43150997e-007</R12>
+					<R20>-9.96606104e-006</R20>
+					<R21>4.96926077e-007</R21>
+					<R22>-1</R22>
+				</CoordinateFrame>
+				<bool name="CanCollide">false</bool>
+				<float name="Elasticity">0.5</float>
+				<float name="Friction">0.300000012</float>
+				<float name="FrontParamA">-0.5</float>
+				<float name="FrontParamB">0.5</float>
+				<token name="FrontSurface">0</token>
+				<token name="FrontSurfaceInput">0</token>
+				<float name="LeftParamA">-0.5</float>
+				<float name="LeftParamB">0.5</float>
+				<token name="LeftSurface">0</token>
+				<token name="LeftSurfaceInput">0</token>
+				<bool name="Locked">false</bool>
+				<token name="Material">256</token>
+				<string name="Name">Part</string>
+				<float name="Reflectance">0</float>
+				<float name="RightParamA">-0.5</float>
+				<float name="RightParamB">0.5</float>
+				<token name="RightSurface">0</token>
+				<token name="RightSurfaceInput">0</token>
+				<Vector3 name="RotVelocity">
+					<X>5.55136708e-018</X>
+					<Y>4.99943775e-019</Y>
+					<Z>4.97246545e-019</Z>
+				</Vector3>
+				<float name="TopParamA">-0.5</float>
+				<float name="TopParamB">0.5</float>
+				<token name="TopSurface">0</token>
+				<token name="TopSurfaceInput">0</token>
+				<float name="Transparency">0</float>
+				<Vector3 name="Velocity">
+					<X>5.16590108e-017</X>
+					<Y>-222.37233</Y>
+					<Z>5.261859e-017</Z>
+				</Vector3>
+				<token name="formFactorRaw">2</token>
+				<token name="shape">1</token>
+				<Vector3 name="size">
+					<X>1</X>
+					<Y>0.400000006</Y>
+					<Z>1</Z>
+				</Vector3>
+			</Properties>
+			<Item class="SpecialMesh" referent="RBX62">
+				<Properties>
+					<token name="LODX">2</token>
+					<token name="LODY">2</token>
+					<Content name="MeshId"><null></null></Content>
+					<token name="MeshType">2</token>
+					<string name="Name">Mesh</string>
+					<Vector3 name="Offset">
+						<X>0</X>
+						<Y>0</Y>
+						<Z>0</Z>
+					</Vector3>
+					<Vector3 name="Scale">
+						<X>0.473484844</X>
+						<Y>0.473484844</Y>
+						<Z>0.378787875</Z>
+					</Vector3>
+					<Content name="TextureId"><null></null></Content>
+					<Vector3 name="VertexColor">
+						<X>1</X>
+						<Y>1</Y>
+						<Z>1</Z>
+					</Vector3>
+				</Properties>
+			</Item>
+		</Item>
+		<Item class="Part" referent="RBX63">
+			<Properties>
+				<bool name="Anchored">true</bool>
+				<float name="BackParamA">-0.5</float>
+				<float name="BackParamB">0.5</float>
+				<token name="BackSurface">0</token>
+				<token name="BackSurfaceInput">0</token>
+				<float name="BottomParamA">-0.5</float>
+				<float name="BottomParamB">0.5</float>
+				<token name="BottomSurface">0</token>
+				<token name="BottomSurfaceInput">0</token>
+				<int name="BrickColor">192</int>
+				<CoordinateFrame name="CFrame">
+					<X>32.4998474</X>
+					<Y>22.3201351</Y>
+					<Z>3.45682144</Z>
+					<R00>-0.999999046</R00>
+					<R01>3.40941278e-006</R01>
+					<R02>1.28817455e-005</R02>
+					<R10>3.8560047e-006</R10>
+					<R11>1</R11>
+					<R12>1.07879714e-007</R12>
+					<R20>-1.35688779e-005</R20>
+					<R21>-3.83961378e-008</R21>
+					<R22>-1</R22>
+				</CoordinateFrame>
+				<bool name="CanCollide">false</bool>
+				<float name="Elasticity">0.5</float>
+				<float name="Friction">0.300000012</float>
+				<float name="FrontParamA">-0.5</float>
+				<float name="FrontParamB">0.5</float>
+				<token name="FrontSurface">0</token>
+				<token name="FrontSurfaceInput">0</token>
+				<float name="LeftParamA">-0.5</float>
+				<float name="LeftParamB">0.5</float>
+				<token name="LeftSurface">0</token>
+				<token name="LeftSurfaceInput">0</token>
+				<bool name="Locked">false</bool>
+				<token name="Material">256</token>
+				<string name="Name">Part</string>
+				<float name="Reflectance">0</float>
+				<float name="RightParamA">-0.5</float>
+				<float name="RightParamB">0.5</float>
+				<token name="RightSurface">0</token>
+				<token name="RightSurfaceInput">0</token>
+				<Vector3 name="RotVelocity">
+					<X>5.55136708e-018</X>
+					<Y>4.99943775e-019</Y>
+					<Z>4.97246545e-019</Z>
+				</Vector3>
+				<float name="TopParamA">-0.5</float>
+				<float name="TopParamB">0.5</float>
+				<token name="TopSurface">0</token>
+				<token name="TopSurfaceInput">0</token>
+				<float name="Transparency">0</float>
+				<Vector3 name="Velocity">
+					<X>5.16072293e-017</X>
+					<Y>-222.37233</Y>
+					<Z>5.22263078e-017</Z>
+				</Vector3>
+				<token name="formFactorRaw">0</token>
+				<token name="shape">1</token>
+				<Vector3 name="size">
+					<X>1</X>
+					<Y>1</Y>
+					<Z>1</Z>
+				</Vector3>
+			</Properties>
+			<Item class="SpecialMesh" referent="RBX64">
+				<Properties>
+					<token name="LODX">2</token>
+					<token name="LODY">2</token>
+					<Content name="MeshId"><url>http://www.roblox.com/asset/?id=3270017</url></Content>
+					<token name="MeshType">5</token>
+					<string name="Name">Mesh</string>
+					<Vector3 name="Offset">
+						<X>0</X>
+						<Y>0</Y>
+						<Z>0</Z>
+					</Vector3>
+					<Vector3 name="Scale">
+						<X>0.378787875</X>
+						<Y>0.378787875</Y>
+						<Z>9.469697</Z>
+					</Vector3>
+					<Content name="TextureId"><null></null></Content>
+					<Vector3 name="VertexColor">
+						<X>0</X>
+						<Y>0</Y>
+						<Z>0</Z>
+					</Vector3>
+				</Properties>
+			</Item>
+		</Item>
+		<Item class="Part" referent="RBX65">
+			<Properties>
+				<bool name="Anchored">true</bool>
+				<float name="BackParamA">-0.5</float>
+				<float name="BackParamB">0.5</float>
+				<token name="BackSurface">0</token>
+				<token name="BackSurfaceInput">0</token>
+				<float name="BottomParamA">-0.5</float>
+				<float name="BottomParamB">0.5</float>
+				<token name="BottomSurface">0</token>
+				<token name="BottomSurfaceInput">0</token>
+				<int name="BrickColor">192</int>
+				<CoordinateFrame name="CFrame">
+					<X>32.4998169</X>
+					<Y>21.6477985</Y>
+					<Z>5.68224478</Z>
+					<R00>0.999999046</R00>
+					<R01>-9.83452901e-006</R01>
+					<R02>9.2782002e-006</R02>
+					<R10>-1.0281311e-005</R10>
+					<R11>-1</R11>
+					<R12>6.43150997e-007</R12>
+					<R20>9.96606104e-006</R20>
+					<R21>-4.96926077e-007</R21>
+					<R22>-1</R22>
+				</CoordinateFrame>
+				<bool name="CanCollide">false</bool>
+				<float name="Elasticity">0.5</float>
+				<float name="Friction">0.300000012</float>
+				<float name="FrontParamA">-0.5</float>
+				<float name="FrontParamB">0.5</float>
+				<token name="FrontSurface">0</token>
+				<token name="FrontSurfaceInput">0</token>
+				<float name="LeftParamA">-0.5</float>
+				<float name="LeftParamB">0.5</float>
+				<token name="LeftSurface">0</token>
+				<token name="LeftSurfaceInput">0</token>
+				<bool name="Locked">false</bool>
+				<token name="Material">256</token>
+				<string name="Name">Part</string>
+				<float name="Reflectance">0</float>
+				<float name="RightParamA">-0.5</float>
+				<float name="RightParamB">0.5</float>
+				<token name="RightSurface">0</token>
+				<token name="RightSurfaceInput">0</token>
+				<Vector3 name="RotVelocity">
+					<X>5.55136708e-018</X>
+					<Y>4.99943775e-019</Y>
+					<Z>4.97246545e-019</Z>
+				</Vector3>
+				<float name="TopParamA">-0.5</float>
+				<float name="TopParamB">0.5</float>
+				<token name="TopSurface">0</token>
+				<token name="TopSurfaceInput">0</token>
+				<float name="Transparency">0</float>
+				<Vector3 name="Velocity">
+					<X>5.19415294e-017</X>
+					<Y>-222.37233</Y>
+					<Z>4.96064184e-017</Z>
+				</Vector3>
+				<token name="formFactorRaw">2</token>
+				<token name="shape">1</token>
+				<Vector3 name="size">
+					<X>1</X>
+					<Y>0.400000006</Y>
+					<Z>1</Z>
+				</Vector3>
+			</Properties>
+			<Item class="SpecialMesh" referent="RBX66">
+				<Properties>
+					<token name="LODX">2</token>
+					<token name="LODY">2</token>
+					<Content name="MeshId"><null></null></Content>
+					<token name="MeshType">2</token>
+					<string name="Name">Mesh</string>
+					<Vector3 name="Offset">
+						<X>0</X>
+						<Y>0</Y>
+						<Z>0</Z>
+					</Vector3>
+					<Vector3 name="Scale">
+						<X>0.473484844</X>
+						<Y>0.284090906</Y>
+						<Z>0.189393938</Z>
+					</Vector3>
+					<Content name="TextureId"><null></null></Content>
+					<Vector3 name="VertexColor">
+						<X>1</X>
+						<Y>1</Y>
+						<Z>1</Z>
+					</Vector3>
+				</Properties>
+			</Item>
+		</Item>
+		<Item class="Part" referent="RBX67">
+			<Properties>
+				<bool name="Anchored">true</bool>
+				<float name="BackParamA">-0.5</float>
+				<float name="BackParamB">0.5</float>
+				<token name="BackSurface">0</token>
+				<token name="BackSurfaceInput">0</token>
+				<float name="BottomParamA">-0.5</float>
+				<float name="BottomParamB">0.5</float>
+				<token name="BottomSurface">0</token>
+				<token name="BottomSurfaceInput">0</token>
+				<int name="BrickColor">192</int>
+				<CoordinateFrame name="CFrame">
+					<X>32.4998169</X>
+					<Y>22.1591511</Y>
+					<Z>5.77688742</Z>
+					<R00>-0.999999046</R00>
+					<R01>9.83453447e-006</R01>
+					<R02>9.2782002e-006</R02>
+					<R10>1.02813165e-005</R10>
+					<R11>1</R11>
+					<R12>6.43150997e-007</R12>
+					<R20>-9.96606104e-006</R20>
+					<R21>4.96926077e-007</R21>
+					<R22>-1</R22>
+				</CoordinateFrame>
+				<bool name="CanCollide">false</bool>
+				<float name="Elasticity">0.5</float>
+				<float name="Friction">0.300000012</float>
+				<float name="FrontParamA">-0.5</float>
+				<float name="FrontParamB">0.5</float>
+				<token name="FrontSurface">0</token>
+				<token name="FrontSurfaceInput">0</token>
+				<float name="LeftParamA">-0.5</float>
+				<float name="LeftParamB">0.5</float>
+				<token name="LeftSurface">0</token>
+				<token name="LeftSurfaceInput">0</token>
+				<bool name="Locked">false</bool>
+				<token name="Material">256</token>
+				<string name="Name">Part</string>
+				<float name="Reflectance">0</float>
+				<float name="RightParamA">-0.5</float>
+				<float name="RightParamB">0.5</float>
+				<token name="RightSurface">0</token>
+				<token name="RightSurfaceInput">0</token>
+				<Vector3 name="RotVelocity">
+					<X>5.55136708e-018</X>
+					<Y>4.99943775e-019</Y>
+					<Z>4.97246545e-019</Z>
+				</Vector3>
+				<float name="TopParamA">-0.5</float>
+				<float name="TopParamB">0.5</float>
+				<token name="TopSurface">0</token>
+				<token name="TopSurfaceInput">0</token>
+				<float name="Transparency">0</float>
+				<Vector3 name="Velocity">
+					<X>5.16872607e-017</X>
+					<Y>-222.37233</Y>
+					<Z>5.24925574e-017</Z>
+				</Vector3>
+				<token name="formFactorRaw">2</token>
+				<token name="shape">1</token>
+				<Vector3 name="size">
+					<X>1</X>
+					<Y>0.400000006</Y>
+					<Z>1</Z>
+				</Vector3>
+			</Properties>
+			<Item class="SpecialMesh" referent="RBX68">
+				<Properties>
+					<token name="LODX">2</token>
+					<token name="LODY">2</token>
+					<Content name="MeshId"><null></null></Content>
+					<token name="MeshType">6</token>
+					<string name="Name">Mesh</string>
+					<Vector3 name="Offset">
+						<X>0</X>
+						<Y>0</Y>
+						<Z>0</Z>
+					</Vector3>
+					<Vector3 name="Scale">
+						<X>0.473484844</X>
+						<Y>0.189393938</Y>
+						<Z>0.189393938</Z>
+					</Vector3>
+					<Content name="TextureId"><null></null></Content>
+					<Vector3 name="VertexColor">
+						<X>1</X>
+						<Y>1</Y>
+						<Z>1</Z>
+					</Vector3>
+				</Properties>
+			</Item>
+		</Item>
+		<Item class="Part" referent="RBX69">
+			<Properties>
+				<bool name="Anchored">true</bool>
+				<float name="BackParamA">-0.5</float>
+				<float name="BackParamB">0.5</float>
+				<token name="BackSurface">0</token>
+				<token name="BackSurfaceInput">0</token>
+				<float name="BottomParamA">-0.5</float>
+				<float name="BottomParamB">0.5</float>
+				<token name="BottomSurface">0</token>
+				<token name="BottomSurfaceInput">0</token>
+				<int name="BrickColor">192</int>
+				<CoordinateFrame name="CFrame">
+					<X>32.4998207</X>
+					<Y>22.007637</Y>
+					<Z>5.30343533</Z>
+					<R00>-0.999999046</R00>
+					<R01>9.8345381e-006</R01>
+					<R02>9.2782002e-006</R02>
+					<R10>1.02813201e-005</R10>
+					<R11>1</R11>
+					<R12>6.43151907e-007</R12>
+					<R20>-9.96606104e-006</R20>
+					<R21>4.96926987e-007</R21>
+					<R22>-1</R22>
+				</CoordinateFrame>
+				<bool name="CanCollide">false</bool>
+				<float name="Elasticity">0.5</float>
+				<float name="Friction">0.300000012</float>
+				<float name="FrontParamA">-0.5</float>
+				<float name="FrontParamB">0.5</float>
+				<token name="FrontSurface">0</token>
+				<token name="FrontSurfaceInput">0</token>
+				<float name="LeftParamA">-0.5</float>
+				<float name="LeftParamB">0.5</float>
+				<token name="LeftSurface">0</token>
+				<token name="LeftSurfaceInput">0</token>
+				<bool name="Locked">false</bool>
+				<token name="Material">256</token>
+				<string name="Name">Part</string>
+				<float name="Reflectance">0</float>
+				<float name="RightParamA">-0.5</float>
+				<float name="RightParamB">0.5</float>
+				<token name="RightSurface">0</token>
+				<token name="RightSurfaceInput">0</token>
+				<Vector3 name="RotVelocity">
+					<X>5.55136708e-018</X>
+					<Y>4.99943775e-019</Y>
+					<Z>4.97246545e-019</Z>
+				</Vector3>
+				<float name="TopParamA">-0.5</float>
+				<float name="TopParamB">0.5</float>
+				<token name="TopSurface">0</token>
+				<token name="TopSurfaceInput">0</token>
+				<float name="Transparency">0</float>
+				<Vector3 name="Velocity">
+					<X>5.1762597e-017</X>
+					<Y>-222.37233</Y>
+					<Z>5.14146981e-017</Z>
+				</Vector3>
+				<token name="formFactorRaw">2</token>
+				<token name="shape">1</token>
+				<Vector3 name="size">
+					<X>1</X>
+					<Y>0.400000006</Y>
+					<Z>1</Z>
+				</Vector3>
+			</Properties>
+			<Item class="SpecialMesh" referent="RBX70">
+				<Properties>
+					<token name="LODX">2</token>
+					<token name="LODY">2</token>
+					<Content name="MeshId"><null></null></Content>
+					<token name="MeshType">6</token>
+					<string name="Name">Mesh</string>
+					<Vector3 name="Offset">
+						<X>0</X>
+						<Y>0</Y>
+						<Z>0</Z>
+					</Vector3>
+					<Vector3 name="Scale">
+						<X>0.473484844</X>
+						<Y>0.568181813</Y>
+						<Z>0.189393938</Z>
+					</Vector3>
+					<Content name="TextureId"><null></null></Content>
+					<Vector3 name="VertexColor">
+						<X>1</X>
+						<Y>1</Y>
+						<Z>1</Z>
+					</Vector3>
+				</Properties>
+			</Item>
+		</Item>
+		<Item class="Part" referent="RBX71">
+			<Properties>
+				<bool name="Anchored">true</bool>
+				<float name="BackParamA">-0.5</float>
+				<float name="BackParamB">0.5</float>
+				<token name="BackSurface">0</token>
+				<token name="BackSurfaceInput">0</token>
+				<float name="BottomParamA">-0.5</float>
+				<float name="BottomParamB">0.5</float>
+				<token name="BottomSurface">0</token>
+				<token name="BottomSurfaceInput">0</token>
+				<int name="BrickColor">192</int>
+				<CoordinateFrame name="CFrame">
+					<X>32.4998169</X>
+					<Y>22.159153</Y>
+					<Z>5.63485861</Z>
+					<R00>0.999999046</R00>
+					<R01>9.83454174e-006</R01>
+					<R02>-9.27820111e-006</R02>
+					<R10>-1.02813237e-005</R10>
+					<R11>1</R11>
+					<R12>-6.43151907e-007</R12>
+					<R20>9.96606195e-006</R20>
+					<R21>4.96926987e-007</R21>
+					<R22>1</R22>
+				</CoordinateFrame>
+				<bool name="CanCollide">false</bool>
+				<float name="Elasticity">0.5</float>
+				<float name="Friction">0.300000012</float>
+				<float name="FrontParamA">-0.5</float>
+				<float name="FrontParamB">0.5</float>
+				<token name="FrontSurface">0</token>
+				<token name="FrontSurfaceInput">0</token>
+				<float name="LeftParamA">-0.5</float>
+				<float name="LeftParamB">0.5</float>
+				<token name="LeftSurface">0</token>
+				<token name="LeftSurfaceInput">0</token>
+				<bool name="Locked">false</bool>
+				<token name="Material">256</token>
+				<string name="Name">Part</string>
+				<float name="Reflectance">0</float>
+				<float name="RightParamA">-0.5</float>
+				<float name="RightParamB">0.5</float>
+				<token name="RightSurface">0</token>
+				<token name="RightSurfaceInput">0</token>
+				<Vector3 name="RotVelocity">
+					<X>5.55136708e-018</X>
+					<Y>4.99943775e-019</Y>
+					<Z>4.97246545e-019</Z>
+				</Vector3>
+				<float name="TopParamA">-0.5</float>
+				<float name="TopParamB">0.5</float>
+				<token name="TopSurface">0</token>
+				<token name="TopSurfaceInput">0</token>
+				<float name="Transparency">0</float>
+				<Vector3 name="Velocity">
+					<X>5.16872607e-017</X>
+					<Y>-222.37233</Y>
+					<Z>5.24215423e-017</Z>
+				</Vector3>
+				<token name="formFactorRaw">2</token>
+				<token name="shape">1</token>
+				<Vector3 name="size">
+					<X>1</X>
+					<Y>0.400000006</Y>
+					<Z>1</Z>
+				</Vector3>
+			</Properties>
+			<Item class="SpecialMesh" referent="RBX72">
+				<Properties>
+					<token name="LODX">2</token>
+					<token name="LODY">2</token>
+					<Content name="MeshId"><null></null></Content>
+					<token name="MeshType">2</token>
+					<string name="Name">Mesh</string>
+					<Vector3 name="Offset">
+						<X>0</X>
+						<Y>0</Y>
+						<Z>0</Z>
+					</Vector3>
+					<Vector3 name="Scale">
+						<X>0.473484844</X>
+						<Y>0.189393938</Y>
+						<Z>0.0946969688</Z>
+					</Vector3>
+					<Content name="TextureId"><null></null></Content>
+					<Vector3 name="VertexColor">
+						<X>1</X>
+						<Y>1</Y>
+						<Z>1</Z>
+					</Vector3>
+				</Properties>
+			</Item>
+		</Item>
+		<Item class="Part" referent="RBX73">
+			<Properties>
+				<bool name="Anchored">true</bool>
+				<float name="BackParamA">-0.5</float>
+				<float name="BackParamB">0.5</float>
+				<token name="BackSurface">0</token>
+				<token name="BackSurfaceInput">0</token>
+				<float name="BottomParamA">-0.5</float>
+				<float name="BottomParamB">0.5</float>
+				<token name="BottomSurface">0</token>
+				<token name="BottomSurfaceInput">0</token>
+				<int name="BrickColor">199</int>
+				<CoordinateFrame name="CFrame">
+					<X>32.4999771</X>
+					<Y>22.2822437</Y>
+					<Z>2.68979216</Z>
+					<R00>0.999999046</R00>
+					<R01>-6.02362525e-006</R01>
+					<R02>-6.43263911e-006</R02>
+					<R10>-6.87938245e-006</R10>
+					<R11>4.51772303e-006</R11>
+					<R12>-1</R12>
+					<R20>6.7115152e-006</R20>
+					<R21>1</R21>
+					<R22>4.66400434e-006</R22>
+				</CoordinateFrame>
+				<bool name="CanCollide">false</bool>
+				<float name="Elasticity">0.5</float>
+				<float name="Friction">0.300000012</float>
+				<float name="FrontParamA">-0.5</float>
+				<float name="FrontParamB">0.5</float>
+				<token name="FrontSurface">0</token>
+				<token name="FrontSurfaceInput">0</token>
+				<float name="LeftParamA">-0.5</float>
+				<float name="LeftParamB">0.5</float>
+				<token name="LeftSurface">0</token>
+				<token name="LeftSurfaceInput">0</token>
+				<bool name="Locked">false</bool>
+				<token name="Material">256</token>
+				<string name="Name">Part</string>
+				<float name="Reflectance">0</float>
+				<float name="RightParamA">-0.5</float>
+				<float name="RightParamB">0.5</float>
+				<token name="RightSurface">0</token>
+				<token name="RightSurfaceInput">0</token>
+				<Vector3 name="RotVelocity">
+					<X>5.55136708e-018</X>
+					<Y>4.99943775e-019</Y>
+					<Z>4.97246545e-019</Z>
+				</Vector3>
+				<float name="TopParamA">-0.5</float>
+				<float name="TopParamB">0.5</float>
+				<token name="TopSurface">0</token>
+				<token name="TopSurfaceInput">0</token>
+				<float name="Transparency">0</float>
+				<Vector3 name="Velocity">
+					<X>5.16260791e-017</X>
+					<Y>-222.37233</Y>
+					<Z>5.16325377e-017</Z>
+				</Vector3>
+				<token name="formFactorRaw">2</token>
+				<token name="shape">1</token>
+				<Vector3 name="size">
+					<X>1</X>
+					<Y>0.400000006</Y>
+					<Z>1</Z>
+				</Vector3>
+			</Properties>
+			<Item class="SpecialMesh" referent="RBX74">
+				<Properties>
+					<token name="LODX">2</token>
+					<token name="LODY">2</token>
+					<Content name="MeshId"><null></null></Content>
+					<token name="MeshType">0</token>
+					<string name="Name">Mesh</string>
+					<Vector3 name="Offset">
+						<X>0</X>
+						<Y>0</Y>
+						<Z>0</Z>
+					</Vector3>
+					<Vector3 name="Scale">
+						<X>0.473484844</X>
+						<Y>0.284090906</Y>
+						<Z>0.473484844</Z>
+					</Vector3>
+					<Content name="TextureId"><null></null></Content>
+					<Vector3 name="VertexColor">
+						<X>1</X>
+						<Y>1</Y>
+						<Z>1</Z>
+					</Vector3>
+				</Properties>
+			</Item>
+		</Item>
+		<Item class="Part" referent="RBX75">
+			<Properties>
+				<bool name="Anchored">true</bool>
+				<float name="BackParamA">-0.5</float>
+				<float name="BackParamB">0.5</float>
+				<token name="BackSurface">0</token>
+				<token name="BackSurfaceInput">0</token>
+				<float name="BottomParamA">-0.5</float>
+				<float name="BottomParamB">0.5</float>
+				<token name="BottomSurface">0</token>
+				<token name="BottomSurfaceInput">0</token>
+				<int name="BrickColor">199</int>
+				<CoordinateFrame name="CFrame">
+					<X>32.5001221</X>
+					<Y>22.3769054</Y>
+					<Z>0.899998426</Z>
+					<R00>-0.999999046</R00>
+					<R01>-2.23336045e-007</R01>
+					<R02>-3.43832653e-007</R02>
+					<R10>2.23383338e-007</R10>
+					<R11>1</R11>
+					<R12>7.31361069e-008</R12>
+					<R20>-3.43832653e-007</R20>
+					<R21>-7.31906766e-008</R21>
+					<R22>-1</R22>
+				</CoordinateFrame>
+				<bool name="CanCollide">false</bool>
+				<float name="Elasticity">0.5</float>
+				<float name="Friction">0.300000012</float>
+				<float name="FrontParamA">-0.5</float>
+				<float name="FrontParamB">0.5</float>
+				<token name="FrontSurface">0</token>
+				<token name="FrontSurfaceInput">0</token>
+				<float name="LeftParamA">-0.5</float>
+				<float name="LeftParamB">0.5</float>
+				<token name="LeftSurface">0</token>
+				<token name="LeftSurfaceInput">0</token>
+				<bool name="Locked">false</bool>
+				<token name="Material">256</token>
+				<string name="Name">Part</string>
+				<float name="Reflectance">0</float>
+				<float name="RightParamA">-0.5</float>
+				<float name="RightParamB">0.5</float>
+				<token name="RightSurface">0</token>
+				<token name="RightSurfaceInput">0</token>
+				<Vector3 name="RotVelocity">
+					<X>5.55136708e-018</X>
+					<Y>4.99943775e-019</Y>
+					<Z>4.97246545e-019</Z>
+				</Vector3>
+				<float name="TopParamA">-0.5</float>
+				<float name="TopParamB">0.5</float>
+				<token name="TopSurface">0</token>
+				<token name="TopSurfaceInput">0</token>
+				<float name="Transparency">0</float>
+				<Vector3 name="Velocity">
+					<X>5.15790225e-017</X>
+					<Y>-222.37233</Y>
+					<Z>5.12634497e-017</Z>
+				</Vector3>
+				<token name="formFactorRaw">0</token>
+				<token name="shape">1</token>
+				<Vector3 name="size">
+					<X>1</X>
+					<Y>1</Y>
+					<Z>1</Z>
+				</Vector3>
+			</Properties>
+			<Item class="SpecialMesh" referent="RBX76">
+				<Properties>
+					<token name="LODX">2</token>
+					<token name="LODY">2</token>
+					<Content name="MeshId"><url>http://www.roblox.com/asset/?id=3270017</url></Content>
+					<token name="MeshType">5</token>
+					<string name="Name">Mesh</string>
+					<Vector3 name="Offset">
+						<X>0</X>
+						<Y>0</Y>
+						<Z>0</Z>
+					</Vector3>
+					<Vector3 name="Scale">
+						<X>0.142045453</X>
+						<Y>0.142045453</Y>
+						<Z>5.68181801</Z>
+					</Vector3>
+					<Content name="TextureId"><null></null></Content>
+					<Vector3 name="VertexColor">
+						<X>0</X>
+						<Y>0</Y>
+						<Z>0</Z>
+					</Vector3>
+				</Properties>
+			</Item>
+		</Item>
+		<Item class="Part" referent="RBX77">
+			<Properties>
+				<bool name="Anchored">true</bool>
+				<float name="BackParamA">-0.5</float>
+				<float name="BackParamB">0.5</float>
+				<token name="BackSurface">0</token>
+				<token name="BackSurfaceInput">0</token>
+				<float name="BottomParamA">-0.5</float>
+				<float name="BottomParamB">0.5</float>
+				<token name="BottomSurface">0</token>
+				<token name="BottomSurfaceInput">0</token>
+				<int name="BrickColor">199</int>
+				<CoordinateFrame name="CFrame">
+					<X>32.4998283</X>
+					<Y>21.8466358</Y>
+					<Z>4.78255892</Z>
+					<R00>-4.89133236e-005</R00>
+					<R01>-6.0842729e-005</R01>
+					<R02>-0.999999046</R02>
+					<R10>5.24613188e-006</R10>
+					<R11>1</R11>
+					<R12>-6.03962726e-005</R12>
+					<R20>1</R20>
+					<R21>-5.39545454e-006</R21>
+					<R22>-4.96008979e-005</R22>
+				</CoordinateFrame>
+				<bool name="CanCollide">false</bool>
+				<float name="Elasticity">0.5</float>
+				<float name="Friction">0.300000012</float>
+				<float name="FrontParamA">-0.5</float>
+				<float name="FrontParamB">0.5</float>
+				<token name="FrontSurface">0</token>
+				<token name="FrontSurfaceInput">0</token>
+				<float name="LeftParamA">-0.5</float>
+				<float name="LeftParamB">0.5</float>
+				<token name="LeftSurface">0</token>
+				<token name="LeftSurfaceInput">0</token>
+				<bool name="Locked">false</bool>
+				<token name="Material">256</token>
+				<string name="Name">Handle1</string>
+				<float name="Reflectance">0</float>
+				<float name="RightParamA">-0.5</float>
+				<float name="RightParamB">0.5</float>
+				<token name="RightSurface">0</token>
+				<token name="RightSurfaceInput">0</token>
+				<Vector3 name="RotVelocity">
+					<X>5.55136708e-018</X>
+					<Y>4.99943775e-019</Y>
+					<Z>4.97246545e-019</Z>
+				</Vector3>
+				<float name="TopParamA">-0.5</float>
+				<float name="TopParamB">0.5</float>
+				<token name="TopSurface">0</token>
+				<token name="TopSurfaceInput">0</token>
+				<float name="Transparency">0</float>
+				<Vector3 name="Velocity">
+					<X>5.18426582e-017</X>
+					<Y>-222.37233</Y>
+					<Z>5.02606521e-017</Z>
+				</Vector3>
+				<token name="formFactorRaw">0</token>
+				<token name="shape">1</token>
+				<Vector3 name="size">
+					<X>1</X>
+					<Y>1</Y>
+					<Z>1</Z>
+				</Vector3>
+			</Properties>
+			<Item class="SpecialMesh" referent="RBX78">
+				<Properties>
+					<token name="LODX">2</token>
+					<token name="LODY">2</token>
+					<Content name="MeshId"><url>http://www.roblox.com/asset/?id=3270017</url></Content>
+					<token name="MeshType">5</token>
+					<string name="Name">Mesh</string>
+					<Vector3 name="Offset">
+						<X>0</X>
+						<Y>0</Y>
+						<Z>0</Z>
+					</Vector3>
+					<Vector3 name="Scale">
+						<X>0.378787875</X>
+						<Y>0.378787875</Y>
+						<Z>0.473484844</Z>
+					</Vector3>
+					<Content name="TextureId"><null></null></Content>
+					<Vector3 name="VertexColor">
+						<X>0</X>
+						<Y>0</Y>
+						<Z>0</Z>
+					</Vector3>
+				</Properties>
+			</Item>
+		</Item>
+		<Item class="Part" referent="RBX79">
+			<Properties>
+				<bool name="Anchored">true</bool>
+				<float name="BackParamA">-0.5</float>
+				<float name="BackParamB">0.5</float>
+				<token name="BackSurface">0</token>
+				<token name="BackSurfaceInput">0</token>
+				<float name="BottomParamA">-0.5</float>
+				<float name="BottomParamB">0.5</float>
+				<token name="BottomSurface">0</token>
+				<token name="BottomSurfaceInput">0</token>
+				<int name="BrickColor">192</int>
+				<CoordinateFrame name="CFrame">
+					<X>32.4998207</X>
+					<Y>21.7992935</Y>
+					<Z>5.30346251</Z>
+					<R00>-0.999999046</R00>
+					<R01>-1.62597626e-005</R01>
+					<R02>-5.67502866e-006</R02>
+					<R10>1.67065518e-005</R10>
+					<R11>-1</R11>
+					<R12>-1.17839954e-006</R12>
+					<R20>-6.36287041e-006</R20>
+					<R21>-1.03217917e-006</R21>
+					<R22>1</R22>
+				</CoordinateFrame>
+				<bool name="CanCollide">false</bool>
+				<float name="Elasticity">0.5</float>
+				<float name="Friction">0.300000012</float>
+				<float name="FrontParamA">-0.5</float>
+				<float name="FrontParamB">0.5</float>
+				<token name="FrontSurface">0</token>
+				<token name="FrontSurfaceInput">0</token>
+				<float name="LeftParamA">-0.5</float>
+				<float name="LeftParamB">0.5</float>
+				<token name="LeftSurface">0</token>
+				<token name="LeftSurfaceInput">0</token>
+				<bool name="Locked">false</bool>
+				<token name="Material">256</token>
+				<string name="Name">Part</string>
+				<float name="Reflectance">0</float>
+				<float name="RightParamA">-0.5</float>
+				<float name="RightParamB">0.5</float>
+				<token name="RightSurface">0</token>
+				<token name="RightSurfaceInput">0</token>
+				<Vector3 name="RotVelocity">
+					<X>5.55136708e-018</X>
+					<Y>4.99943775e-019</Y>
+					<Z>4.97246545e-019</Z>
+				</Vector3>
+				<float name="TopParamA">-0.5</float>
+				<float name="TopParamB">0.5</float>
+				<token name="TopSurface">0</token>
+				<token name="TopSurfaceInput">0</token>
+				<float name="Transparency">0</float>
+				<Vector3 name="Velocity">
+					<X>5.18661931e-017</X>
+					<Y>-222.37233</Y>
+					<Z>5.02581904e-017</Z>
+				</Vector3>
+				<token name="formFactorRaw">2</token>
+				<token name="shape">1</token>
+				<Vector3 name="size">
+					<X>1</X>
+					<Y>0.400000006</Y>
+					<Z>1</Z>
+				</Vector3>
+			</Properties>
+			<Item class="SpecialMesh" referent="RBX80">
+				<Properties>
+					<token name="LODX">2</token>
+					<token name="LODY">2</token>
+					<Content name="MeshId"><null></null></Content>
+					<token name="MeshType">2</token>
+					<string name="Name">Mesh</string>
+					<Vector3 name="Offset">
+						<X>0</X>
+						<Y>0</Y>
+						<Z>0</Z>
+					</Vector3>
+					<Vector3 name="Scale">
+						<X>0.473484844</X>
+						<Y>0.473484844</Y>
+						<Z>0.189393938</Z>
+					</Vector3>
+					<Content name="TextureId"><null></null></Content>
+					<Vector3 name="VertexColor">
+						<X>1</X>
+						<Y>1</Y>
+						<Z>1</Z>
+					</Vector3>
+				</Properties>
+			</Item>
+		</Item>
+		<Item class="Part" referent="RBX81">
+			<Properties>
+				<bool name="Anchored">true</bool>
+				<float name="BackParamA">-0.5</float>
+				<float name="BackParamB">0.5</float>
+				<token name="BackSurface">0</token>
+				<token name="BackSurfaceInput">0</token>
+				<float name="BottomParamA">-0.5</float>
+				<float name="BottomParamB">0.5</float>
+				<token name="BottomSurface">0</token>
+				<token name="BottomSurfaceInput">0</token>
+				<int name="BrickColor">199</int>
+				<CoordinateFrame name="CFrame">
+					<X>32.5</X>
+					<Y>22.5</Y>
+					<Z>0.805273771</Z>
+					<R00>0.999999046</R00>
+					<R01>6.20186665e-006</R01>
+					<R02>3.94710423e-006</R02>
+					<R10>-6.64863637e-006</R10>
+					<R11>1</R11>
+					<R12>-6.08321898e-007</R12>
+					<R20>-3.25925612e-006</R20>
+					<R21>4.61974196e-007</R21>
+					<R22>1</R22>
+				</CoordinateFrame>
+				<bool name="CanCollide">false</bool>
+				<float name="Elasticity">0.5</float>
+				<float name="Friction">0.300000012</float>
+				<float name="FrontParamA">-0.5</float>
+				<float name="FrontParamB">0.5</float>
+				<token name="FrontSurface">0</token>
+				<token name="FrontSurfaceInput">0</token>
+				<float name="LeftParamA">-0.5</float>
+				<float name="LeftParamB">0.5</float>
+				<token name="LeftSurface">0</token>
+				<token name="LeftSurfaceInput">0</token>
+				<bool name="Locked">false</bool>
+				<token name="Material">256</token>
+				<string name="Name">Part</string>
+				<float name="Reflectance">0</float>
+				<float name="RightParamA">-0.5</float>
+				<float name="RightParamB">0.5</float>
+				<token name="RightSurface">0</token>
+				<token name="RightSurfaceInput">0</token>
+				<Vector3 name="RotVelocity">
+					<X>5.55136708e-018</X>
+					<Y>4.99943775e-019</Y>
+					<Z>4.97246545e-019</Z>
+				</Vector3>
+				<float name="TopParamA">-0.5</float>
+				<float name="TopParamB">0.5</float>
+				<token name="TopSurface">0</token>
+				<token name="TopSurfaceInput">0</token>
+				<float name="Transparency">0</float>
+				<Vector3 name="Velocity">
+					<X>5.1517778e-017</X>
+					<Y>-222.37233</Y>
+					<Z>5.18995185e-017</Z>
+				</Vector3>
+				<token name="formFactorRaw">2</token>
+				<token name="shape">1</token>
+				<Vector3 name="size">
+					<X>1</X>
+					<Y>0.400000006</Y>
+					<Z>1</Z>
+				</Vector3>
+			</Properties>
+			<Item class="SpecialMesh" referent="RBX82">
+				<Properties>
+					<token name="LODX">2</token>
+					<token name="LODY">2</token>
+					<Content name="MeshId"><null></null></Content>
+					<token name="MeshType">2</token>
+					<string name="Name">Mesh</string>
+					<Vector3 name="Offset">
+						<X>0</X>
+						<Y>0</Y>
+						<Z>0</Z>
+					</Vector3>
+					<Vector3 name="Scale">
+						<X>0.0946969688</X>
+						<Y>0.378787875</Y>
+						<Z>0.0946969688</Z>
+					</Vector3>
+					<Content name="TextureId"><null></null></Content>
+					<Vector3 name="VertexColor">
+						<X>1</X>
+						<Y>1</Y>
+						<Z>1</Z>
+					</Vector3>
+				</Properties>
+			</Item>
+		</Item>
+		<Item class="Part" referent="RBX83">
+			<Properties>
+				<bool name="Anchored">true</bool>
+				<float name="BackParamA">-0.5</float>
+				<float name="BackParamB">0.5</float>
+				<token name="BackSurface">0</token>
+				<token name="BackSurfaceInput">0</token>
+				<float name="BottomParamA">-0.5</float>
+				<float name="BottomParamB">0.5</float>
+				<token name="BottomSurface">0</token>
+				<token name="BottomSurfaceInput">0</token>
+				<int name="BrickColor">192</int>
+				<CoordinateFrame name="CFrame">
+					<X>32.4998169</X>
+					<Y>21.9129372</Y>
+					<Z>5.63485479</Z>
+					<R00>-0.999999046</R00>
+					<R01>1.62597698e-005</R01>
+					<R02>5.67502866e-006</R02>
+					<R10>1.67065591e-005</R10>
+					<R11>1</R11>
+					<R12>1.17839954e-006</R12>
+					<R20>-6.36287041e-006</R20>
+					<R21>1.03218008e-006</R21>
+					<R22>-1</R22>
+				</CoordinateFrame>
+				<bool name="CanCollide">false</bool>
+				<float name="Elasticity">0.5</float>
+				<float name="Friction">0.300000012</float>
+				<float name="FrontParamA">-0.5</float>
+				<float name="FrontParamB">0.5</float>
+				<token name="FrontSurface">0</token>
+				<token name="FrontSurfaceInput">0</token>
+				<float name="LeftParamA">-0.5</float>
+				<float name="LeftParamB">0.5</float>
+				<token name="LeftSurface">0</token>
+				<token name="LeftSurfaceInput">0</token>
+				<bool name="Locked">false</bool>
+				<token name="Material">256</token>
+				<string name="Name">Part</string>
+				<float name="Reflectance">0</float>
+				<float name="RightParamA">-0.5</float>
+				<float name="RightParamB">0.5</float>
+				<token name="RightSurface">0</token>
+				<token name="RightSurfaceInput">0</token>
+				<Vector3 name="RotVelocity">
+					<X>5.55136708e-018</X>
+					<Y>4.99943775e-019</Y>
+					<Z>4.97246545e-019</Z>
+				</Vector3>
+				<float name="TopParamA">-0.5</float>
+				<float name="TopParamB">0.5</float>
+				<token name="TopSurface">0</token>
+				<token name="TopSurfaceInput">0</token>
+				<float name="Transparency">0</float>
+				<Vector3 name="Velocity">
+					<X>5.18096801e-017</X>
+					<Y>-222.37233</Y>
+					<Z>5.10547488e-017</Z>
+				</Vector3>
+				<token name="formFactorRaw">2</token>
+				<token name="shape">1</token>
+				<Vector3 name="size">
+					<X>1</X>
+					<Y>0.400000006</Y>
+					<Z>1</Z>
+				</Vector3>
+			</Properties>
+			<Item class="SpecialMesh" referent="RBX84">
+				<Properties>
+					<token name="LODX">2</token>
+					<token name="LODY">2</token>
+					<Content name="MeshId"><null></null></Content>
+					<token name="MeshType">6</token>
+					<string name="Name">Mesh</string>
+					<Vector3 name="Offset">
+						<X>0</X>
+						<Y>0</Y>
+						<Z>0</Z>
+					</Vector3>
+					<Vector3 name="Scale">
+						<X>0.473484844</X>
+						<Y>1.04166675</Y>
+						<Z>0.473484844</Z>
+					</Vector3>
+					<Content name="TextureId"><null></null></Content>
+					<Vector3 name="VertexColor">
+						<X>1</X>
+						<Y>1</Y>
+						<Z>1</Z>
+					</Vector3>
+				</Properties>
+			</Item>
+		</Item>
+		<Item class="Part" referent="RBX85">
+			<Properties>
+				<bool name="Anchored">true</bool>
+				<float name="BackParamA">-0.5</float>
+				<float name="BackParamB">0.5</float>
+				<token name="BackSurface">0</token>
+				<token name="BackSurfaceInput">0</token>
+				<float name="BottomParamA">-0.5</float>
+				<float name="BottomParamB">0.5</float>
+				<token name="BottomSurface">0</token>
+				<token name="BottomSurfaceInput">0</token>
+				<int name="BrickColor">192</int>
+				<CoordinateFrame name="CFrame">
+					<X>32.4998169</X>
+					<Y>21.6477718</Y>
+					<Z>5.49279165</Z>
+					<R00>-0.999999046</R00>
+					<R01>-1.62597735e-005</R01>
+					<R02>-5.67502957e-006</R02>
+					<R10>1.67065627e-005</R10>
+					<R11>-1</R11>
+					<R12>-1.17840045e-006</R12>
+					<R20>-6.36287132e-006</R20>
+					<R21>-1.03218008e-006</R21>
+					<R22>1</R22>
+				</CoordinateFrame>
+				<bool name="CanCollide">false</bool>
+				<float name="Elasticity">0.5</float>
+				<float name="Friction">0.300000012</float>
+				<float name="FrontParamA">-0.5</float>
+				<float name="FrontParamB">0.5</float>
+				<token name="FrontSurface">0</token>
+				<token name="FrontSurfaceInput">0</token>
+				<float name="LeftParamA">-0.5</float>
+				<float name="LeftParamB">0.5</float>
+				<token name="LeftSurface">0</token>
+				<token name="LeftSurfaceInput">0</token>
+				<bool name="Locked">false</bool>
+				<token name="Material">256</token>
+				<string name="Name">Part</string>
+				<float name="Reflectance">0</float>
+				<float name="RightParamA">-0.5</float>
+				<float name="RightParamB">0.5</float>
+				<token name="RightSurface">0</token>
+				<token name="RightSurfaceInput">0</token>
+				<Vector3 name="RotVelocity">
+					<X>5.55136708e-018</X>
+					<Y>4.99943775e-019</Y>
+					<Z>4.97246545e-019</Z>
+				</Vector3>
+				<float name="TopParamA">-0.5</float>
+				<float name="TopParamB">0.5</float>
+				<token name="TopSurface">0</token>
+				<token name="TopSurfaceInput">0</token>
+				<float name="Transparency">0</float>
+				<Vector3 name="Velocity">
+					<X>5.19415459e-017</X>
+					<Y>-222.37233</Y>
+					<Z>4.95117327e-017</Z>
+				</Vector3>
+				<token name="formFactorRaw">2</token>
+				<token name="shape">1</token>
+				<Vector3 name="size">
+					<X>1</X>
+					<Y>0.400000006</Y>
+					<Z>1</Z>
+				</Vector3>
+			</Properties>
+			<Item class="SpecialMesh" referent="RBX86">
+				<Properties>
+					<token name="LODX">2</token>
+					<token name="LODY">2</token>
+					<Content name="MeshId"><null></null></Content>
+					<token name="MeshType">2</token>
+					<string name="Name">Mesh</string>
+					<Vector3 name="Offset">
+						<X>0</X>
+						<Y>0</Y>
+						<Z>0</Z>
+					</Vector3>
+					<Vector3 name="Scale">
+						<X>0.473484844</X>
+						<Y>0.284090906</Y>
+						<Z>0.189393938</Z>
+					</Vector3>
+					<Content name="TextureId"><null></null></Content>
+					<Vector3 name="VertexColor">
+						<X>1</X>
+						<Y>1</Y>
+						<Z>1</Z>
+					</Vector3>
+				</Properties>
+			</Item>
+		</Item>
+		<Item class="Part" referent="RBX87">
+			<Properties>
+				<bool name="Anchored">true</bool>
+				<float name="BackParamA">-0.5</float>
+				<float name="BackParamB">0.5</float>
+				<token name="BackSurface">0</token>
+				<token name="BackSurfaceInput">0</token>
+				<float name="BottomParamA">-0.5</float>
+				<float name="BottomParamB">0.5</float>
+				<token name="BottomSurface">0</token>
+				<token name="BottomSurfaceInput">0</token>
+				<int name="BrickColor">192</int>
+				<CoordinateFrame name="CFrame">
+					<X>32.3105125</X>
+					<Y>22.1970272</Y>
+					<Z>3.45681715</Z>
+					<R00>-0.999999046</R00>
+					<R01>1.62597771e-005</R01>
+					<R02>5.67502957e-006</R02>
+					<R10>1.67065664e-005</R10>
+					<R11>1</R11>
+					<R12>1.17840045e-006</R12>
+					<R20>-6.36287132e-006</R20>
+					<R21>1.03218099e-006</R21>
+					<R22>-1</R22>
+				</CoordinateFrame>
+				<bool name="CanCollide">false</bool>
+				<float name="Elasticity">0.5</float>
+				<float name="Friction">0.300000012</float>
+				<float name="FrontParamA">-0.5</float>
+				<float name="FrontParamB">0.5</float>
+				<token name="FrontSurface">0</token>
+				<token name="FrontSurfaceInput">0</token>
+				<float name="LeftParamA">-0.5</float>
+				<float name="LeftParamB">0.5</float>
+				<token name="LeftSurface">0</token>
+				<token name="LeftSurfaceInput">0</token>
+				<bool name="Locked">false</bool>
+				<token name="Material">256</token>
+				<string name="Name">Part</string>
+				<float name="Reflectance">0</float>
+				<float name="RightParamA">-0.5</float>
+				<float name="RightParamB">0.5</float>
+				<token name="RightSurface">0</token>
+				<token name="RightSurfaceInput">0</token>
+				<Vector3 name="RotVelocity">
+					<X>5.55136708e-018</X>
+					<Y>4.99943775e-019</Y>
+					<Z>4.97246545e-019</Z>
+				</Vector3>
+				<float name="TopParamA">-0.5</float>
+				<float name="TopParamB">0.5</float>
+				<token name="TopSurface">0</token>
+				<token name="TopSurfaceInput">0</token>
+				<float name="Transparency">0</float>
+				<Vector3 name="Velocity">
+					<X>5.1573755e-017</X>
+					<Y>-222.37233</Y>
+					<Z>5.15429408e-017</Z>
+				</Vector3>
+				<token name="formFactorRaw">2</token>
+				<token name="shape">1</token>
+				<Vector3 name="size">
+					<X>1</X>
+					<Y>0.400000006</Y>
+					<Z>2</Z>
+				</Vector3>
+			</Properties>
+			<Item class="SpecialMesh" referent="RBX88">
+				<Properties>
+					<token name="LODX">2</token>
+					<token name="LODY">2</token>
+					<Content name="MeshId"><null></null></Content>
+					<token name="MeshType">6</token>
+					<string name="Name">Mesh</string>
+					<Vector3 name="Offset">
+						<X>0</X>
+						<Y>0</Y>
+						<Z>0</Z>
+					</Vector3>
+					<Vector3 name="Scale">
+						<X>0.0946969688</X>
+						<Y>0.568181813</Y>
+						<Z>0.710227251</Z>
+					</Vector3>
+					<Content name="TextureId"><null></null></Content>
+					<Vector3 name="VertexColor">
+						<X>1</X>
+						<Y>1</Y>
+						<Z>1</Z>
+					</Vector3>
+				</Properties>
+			</Item>
+		</Item>
+		<Item class="Part" referent="RBX89">
+			<Properties>
+				<bool name="Anchored">true</bool>
+				<float name="BackParamA">-0.5</float>
+				<float name="BackParamB">0.5</float>
+				<token name="BackSurface">0</token>
+				<token name="BackSurfaceInput">0</token>
+				<float name="BottomParamA">-0.5</float>
+				<float name="BottomParamB">0.5</float>
+				<token name="BottomSurface">0</token>
+				<token name="BottomSurfaceInput">0</token>
+				<int name="BrickColor">199</int>
+				<CoordinateFrame name="CFrame">
+					<X>32.4999924</X>
+					<Y>22.2727718</Y>
+					<Z>1.36398625</Z>
+					<R00>0.999999046</R00>
+					<R01>-5.67492498e-006</R01>
+					<R02>-1.62598153e-005</R02>
+					<R10>-1.67065682e-005</R10>
+					<R11>5.24540974e-006</R11>
+					<R12>-1</R12>
+					<R20>6.36287132e-006</R20>
+					<R21>1</R21>
+					<R22>5.39163193e-006</R22>
+				</CoordinateFrame>
+				<bool name="CanCollide">false</bool>
+				<float name="Elasticity">0.5</float>
+				<float name="Friction">0.300000012</float>
+				<float name="FrontParamA">-0.5</float>
+				<float name="FrontParamB">0.5</float>
+				<token name="FrontSurface">0</token>
+				<token name="FrontSurfaceInput">0</token>
+				<float name="LeftParamA">-0.5</float>
+				<float name="LeftParamB">0.5</float>
+				<token name="LeftSurface">0</token>
+				<token name="LeftSurfaceInput">0</token>
+				<bool name="Locked">false</bool>
+				<token name="Material">256</token>
+				<string name="Name">Part</string>
+				<float name="Reflectance">0</float>
+				<float name="RightParamA">-0.5</float>
+				<float name="RightParamB">0.5</float>
+				<token name="RightSurface">0</token>
+				<token name="RightSurfaceInput">0</token>
+				<Vector3 name="RotVelocity">
+					<X>5.55136708e-018</X>
+					<Y>4.99943775e-019</Y>
+					<Z>4.97246545e-019</Z>
+				</Vector3>
+				<float name="TopParamA">-0.5</float>
+				<float name="TopParamB">0.5</float>
+				<token name="TopSurface">0</token>
+				<token name="TopSurfaceInput">0</token>
+				<float name="Transparency">0</float>
+				<Vector3 name="Velocity">
+					<X>5.16307874e-017</X>
+					<Y>-222.37233</Y>
+					<Z>5.09171721e-017</Z>
+				</Vector3>
+				<token name="formFactorRaw">2</token>
+				<token name="shape">1</token>
+				<Vector3 name="size">
+					<X>1</X>
+					<Y>0.400000006</Y>
+					<Z>1</Z>
+				</Vector3>
+			</Properties>
+			<Item class="SpecialMesh" referent="RBX90">
+				<Properties>
+					<token name="LODX">2</token>
+					<token name="LODY">2</token>
+					<Content name="MeshId"><null></null></Content>
+					<token name="MeshType">0</token>
+					<string name="Name">Mesh</string>
+					<Vector3 name="Offset">
+						<X>0</X>
+						<Y>0</Y>
+						<Z>0</Z>
+					</Vector3>
+					<Vector3 name="Scale">
+						<X>0.473484844</X>
+						<Y>0.189393938</Y>
+						<Z>0.378787875</Z>
+					</Vector3>
+					<Content name="TextureId"><null></null></Content>
+					<Vector3 name="VertexColor">
+						<X>1</X>
+						<Y>1</Y>
+						<Z>1</Z>
+					</Vector3>
+				</Properties>
+			</Item>
+		</Item>
+		<Item class="Part" referent="RBX91">
+			<Properties>
+				<bool name="Anchored">true</bool>
+				<float name="BackParamA">-0.5</float>
+				<float name="BackParamB">0.5</float>
+				<token name="BackSurface">0</token>
+				<token name="BackSurfaceInput">0</token>
+				<float name="BottomParamA">-0.5</float>
+				<float name="BottomParamB">0.5</float>
+				<token name="BottomSurface">0</token>
+				<token name="BottomSurfaceInput">0</token>
+				<int name="BrickColor">199</int>
+				<CoordinateFrame name="CFrame">
+					<X>32.5001183</X>
+					<Y>22.2253819</Y>
+					<Z>1.13675165</Z>
+					<R00>-0.999999046</R00>
+					<R01>6.20187939e-006</R01>
+					<R02>-3.94710423e-006</R02>
+					<R10>6.64864911e-006</R10>
+					<R11>1</R11>
+					<R12>6.08323717e-007</R12>
+					<R20>3.25925612e-006</R20>
+					<R21>4.61975105e-007</R21>
+					<R22>-1</R22>
+				</CoordinateFrame>
+				<bool name="CanCollide">false</bool>
+				<float name="Elasticity">0.5</float>
+				<float name="Friction">0.300000012</float>
+				<float name="FrontParamA">-0.5</float>
+				<float name="FrontParamB">0.5</float>
+				<token name="FrontSurface">0</token>
+				<token name="FrontSurfaceInput">0</token>
+				<float name="LeftParamA">-0.5</float>
+				<float name="LeftParamB">0.5</float>
+				<token name="LeftSurface">0</token>
+				<token name="LeftSurfaceInput">0</token>
+				<bool name="Locked">false</bool>
+				<token name="Material">256</token>
+				<string name="Name">Part</string>
+				<float name="Reflectance">0</float>
+				<float name="RightParamA">-0.5</float>
+				<float name="RightParamB">0.5</float>
+				<token name="RightSurface">0</token>
+				<token name="RightSurfaceInput">0</token>
+				<Vector3 name="RotVelocity">
+					<X>5.55136708e-018</X>
+					<Y>4.99943775e-019</Y>
+					<Z>4.97246545e-019</Z>
+				</Vector3>
+				<float name="TopParamA">-0.5</float>
+				<float name="TopParamB">0.5</float>
+				<token name="TopSurface">0</token>
+				<token name="TopSurfaceInput">0</token>
+				<float name="Transparency">0</float>
+				<Vector3 name="Velocity">
+					<X>5.16543588e-017</X>
+					<Y>-222.37233</Y>
+					<Z>5.05406659e-017</Z>
+				</Vector3>
+				<token name="formFactorRaw">0</token>
+				<token name="shape">1</token>
+				<Vector3 name="size">
+					<X>1</X>
+					<Y>1</Y>
+					<Z>1</Z>
+				</Vector3>
+			</Properties>
+			<Item class="SpecialMesh" referent="RBX92">
+				<Properties>
+					<token name="LODX">2</token>
+					<token name="LODY">2</token>
+					<Content name="MeshId"><url>http://www.roblox.com/asset/?id=3270017</url></Content>
+					<token name="MeshType">5</token>
+					<string name="Name">Mesh</string>
+					<Vector3 name="Offset">
+						<X>0</X>
+						<Y>0</Y>
+						<Z>0</Z>
+					</Vector3>
+					<Vector3 name="Scale">
+						<X>0.142045453</X>
+						<Y>0.142045453</Y>
+						<Z>5.68181801</Z>
+					</Vector3>
+					<Content name="TextureId"><null></null></Content>
+					<Vector3 name="VertexColor">
+						<X>0</X>
+						<Y>0</Y>
+						<Z>0</Z>
+					</Vector3>
+				</Properties>
+			</Item>
+		</Item>
+		<Item class="Part" referent="RBX93">
+			<Properties>
+				<bool name="Anchored">true</bool>
+				<float name="BackParamA">-0.5</float>
+				<float name="BackParamB">0.5</float>
+				<token name="BackSurface">0</token>
+				<token name="BackSurfaceInput">0</token>
+				<float name="BottomParamA">-0.5</float>
+				<float name="BottomParamB">0.5</float>
+				<token name="BottomSurface">0</token>
+				<token name="BottomSurfaceInput">0</token>
+				<int name="BrickColor">192</int>
+				<CoordinateFrame name="CFrame">
+					<X>32.6892967</X>
+					<Y>22.1970272</Y>
+					<Z>3.45682192</Z>
+					<R00>-0.999999046</R00>
+					<R01>3.40927772e-006</R01>
+					<R02>1.2881399e-005</R02>
+					<R10>3.85603607e-006</R10>
+					<R11>1</R11>
+					<R12>1.07874257e-007</R12>
+					<R20>-1.35692189e-005</R20>
+					<R21>-3.83997758e-008</R21>
+					<R22>-1</R22>
+				</CoordinateFrame>
+				<bool name="CanCollide">false</bool>
+				<float name="Elasticity">0.5</float>
+				<float name="Friction">0.300000012</float>
+				<float name="FrontParamA">-0.5</float>
+				<float name="FrontParamB">0.5</float>
+				<token name="FrontSurface">0</token>
+				<token name="FrontSurfaceInput">0</token>
+				<float name="LeftParamA">-0.5</float>
+				<float name="LeftParamB">0.5</float>
+				<token name="LeftSurface">0</token>
+				<token name="LeftSurfaceInput">0</token>
+				<bool name="Locked">false</bool>
+				<token name="Material">256</token>
+				<string name="Name">Part</string>
+				<float name="Reflectance">0</float>
+				<float name="RightParamA">-0.5</float>
+				<float name="RightParamB">0.5</float>
+				<token name="RightSurface">0</token>
+				<token name="RightSurfaceInput">0</token>
+				<Vector3 name="RotVelocity">
+					<X>5.55136708e-018</X>
+					<Y>4.99943775e-019</Y>
+					<Z>4.97246545e-019</Z>
+				</Vector3>
+				<float name="TopParamA">-0.5</float>
+				<float name="TopParamB">0.5</float>
+				<token name="TopSurface">0</token>
+				<token name="TopSurfaceInput">0</token>
+				<float name="Transparency">0</float>
+				<Vector3 name="Velocity">
+					<X>5.17631297e-017</X>
+					<Y>-222.37233</Y>
+					<Z>5.15428945e-017</Z>
+				</Vector3>
+				<token name="formFactorRaw">2</token>
+				<token name="shape">1</token>
+				<Vector3 name="size">
+					<X>1</X>
+					<Y>0.400000006</Y>
+					<Z>2</Z>
+				</Vector3>
+			</Properties>
+			<Item class="SpecialMesh" referent="RBX94">
+				<Properties>
+					<token name="LODX">2</token>
+					<token name="LODY">2</token>
+					<Content name="MeshId"><null></null></Content>
+					<token name="MeshType">6</token>
+					<string name="Name">Mesh</string>
+					<Vector3 name="Offset">
+						<X>0</X>
+						<Y>0</Y>
+						<Z>0</Z>
+					</Vector3>
+					<Vector3 name="Scale">
+						<X>0.0946969688</X>
+						<Y>0.568181813</Y>
+						<Z>0.710227251</Z>
+					</Vector3>
+					<Content name="TextureId"><null></null></Content>
+					<Vector3 name="VertexColor">
+						<X>1</X>
+						<Y>1</Y>
+						<Z>1</Z>
+					</Vector3>
+				</Properties>
+			</Item>
+		</Item>
+		<Item class="Part" referent="RBX95">
+			<Properties>
+				<bool name="Anchored">true</bool>
+				<float name="BackParamA">-0.5</float>
+				<float name="BackParamB">0.5</float>
+				<token name="BackSurface">0</token>
+				<token name="BackSurfaceInput">0</token>
+				<float name="BottomParamA">-0.5</float>
+				<float name="BottomParamB">0.5</float>
+				<token name="BottomSurface">0</token>
+				<token name="BottomSurfaceInput">0</token>
+				<int name="BrickColor">199</int>
+				<CoordinateFrame name="CFrame">
+					<X>32.3198967</X>
+					<Y>22.5189838</Y>
+					<Z>4.78256655</Z>
+					<R00>4.71117201e-005</R00>
+					<R01>0.999999046</R01>
+					<R02>-1.30472199e-005</R02>
+					<R10>-4.97838028e-006</R10>
+					<R11>-1.34937627e-005</R11>
+					<R12>-1</R12>
+					<R20>-1</R20>
+					<R21>4.77996873e-005</R21>
+					<R22>5.12406223e-006</R22>
+				</CoordinateFrame>
+				<bool name="CanCollide">false</bool>
+				<float name="Elasticity">0.5</float>
+				<float name="Friction">0.300000012</float>
+				<float name="FrontParamA">-0.5</float>
+				<float name="FrontParamB">0.5</float>
+				<token name="FrontSurface">0</token>
+				<token name="FrontSurfaceInput">0</token>
+				<float name="LeftParamA">-0.5</float>
+				<float name="LeftParamB">0.5</float>
+				<token name="LeftSurface">0</token>
+				<token name="LeftSurfaceInput">0</token>
+				<bool name="Locked">false</bool>
+				<token name="Material">256</token>
+				<string name="Name">Part</string>
+				<float name="Reflectance">0</float>
+				<float name="RightParamA">-0.5</float>
+				<float name="RightParamB">0.5</float>
+				<token name="RightSurface">0</token>
+				<token name="RightSurfaceInput">0</token>
+				<Vector3 name="RotVelocity">
+					<X>5.55136708e-018</X>
+					<Y>4.99943775e-019</Y>
+					<Z>4.97246545e-019</Z>
+				</Vector3>
+				<float name="TopParamA">-0.5</float>
+				<float name="TopParamB">0.5</float>
+				<token name="TopSurface">0</token>
+				<token name="TopSurfaceInput">0</token>
+				<float name="Transparency">0</float>
+				<Vector3 name="Velocity">
+					<X>5.14183807e-017</X>
+					<Y>-222.37233</Y>
+					<Z>5.39931855e-017</Z>
+				</Vector3>
+				<token name="formFactorRaw">2</token>
+				<token name="shape">1</token>
+				<Vector3 name="size">
+					<X>1</X>
+					<Y>0.400000006</Y>
+					<Z>1</Z>
+				</Vector3>
+			</Properties>
+			<Item class="SpecialMesh" referent="RBX96">
+				<Properties>
+					<token name="LODX">2</token>
+					<token name="LODY">2</token>
+					<Content name="MeshId"><null></null></Content>
+					<token name="MeshType">0</token>
+					<string name="Name">Mesh</string>
+					<Vector3 name="Offset">
+						<X>0</X>
+						<Y>0</Y>
+						<Z>0</Z>
+					</Vector3>
+					<Vector3 name="Scale">
+						<X>0.0946969688</X>
+						<Y>0.189393938</Y>
+						<Z>0.189393938</Z>
+					</Vector3>
+					<Content name="TextureId"><null></null></Content>
+					<Vector3 name="VertexColor">
+						<X>1</X>
+						<Y>1</Y>
+						<Z>1</Z>
+					</Vector3>
+				</Properties>
+			</Item>
+		</Item>
+		<Item class="Part" referent="RBX97">
+			<Properties>
+				<bool name="Anchored">true</bool>
+				<float name="BackParamA">-0.5</float>
+				<float name="BackParamB">0.5</float>
+				<token name="BackSurface">0</token>
+				<token name="BackSurfaceInput">0</token>
+				<float name="BottomParamA">-0.5</float>
+				<float name="BottomParamB">0.5</float>
+				<token name="BottomSurface">0</token>
+				<token name="BottomSurfaceInput">0</token>
+				<int name="BrickColor">199</int>
+				<CoordinateFrame name="CFrame">
+					<X>32.4998283</X>
+					<Y>22.5852661</Y>
+					<Z>4.78256989</Z>
+					<R00>-0.999999046</R00>
+					<R01>1.62597844e-005</R01>
+					<R02>5.67506686e-006</R02>
+					<R10>1.67065737e-005</R10>
+					<R11>1</R11>
+					<R12>1.17840045e-006</R12>
+					<R20>-6.36290861e-006</R20>
+					<R21>1.03218008e-006</R21>
+					<R22>-1</R22>
+				</CoordinateFrame>
+				<bool name="CanCollide">false</bool>
+				<float name="Elasticity">0.5</float>
+				<float name="Friction">0.300000012</float>
+				<float name="FrontParamA">-0.5</float>
+				<float name="FrontParamB">0.5</float>
+				<token name="FrontSurface">0</token>
+				<token name="FrontSurfaceInput">0</token>
+				<float name="LeftParamA">-0.5</float>
+				<float name="LeftParamB">0.5</float>
+				<token name="LeftSurface">0</token>
+				<token name="LeftSurfaceInput">0</token>
+				<bool name="Locked">false</bool>
+				<token name="Material">256</token>
+				<string name="Name">Part</string>
+				<float name="Reflectance">0</float>
+				<float name="RightParamA">-0.5</float>
+				<float name="RightParamB">0.5</float>
+				<token name="RightSurface">0</token>
+				<token name="RightSurfaceInput">0</token>
+				<Vector3 name="RotVelocity">
+					<X>5.55136708e-018</X>
+					<Y>4.99943775e-019</Y>
+					<Z>4.97246545e-019</Z>
+				</Vector3>
+				<float name="TopParamA">-0.5</float>
+				<float name="TopParamB">0.5</float>
+				<token name="TopSurface">0</token>
+				<token name="TopSurfaceInput">0</token>
+				<float name="Transparency">0</float>
+				<Vector3 name="Velocity">
+					<X>5.14753569e-017</X>
+					<Y>-222.37233</Y>
+					<Z>5.43611154e-017</Z>
+				</Vector3>
+				<token name="formFactorRaw">0</token>
+				<token name="shape">1</token>
+				<Vector3 name="size">
+					<X>1</X>
+					<Y>1</Y>
+					<Z>1</Z>
+				</Vector3>
+			</Properties>
+			<Item class="SpecialMesh" referent="RBX98">
+				<Properties>
+					<token name="LODX">2</token>
+					<token name="LODY">2</token>
+					<Content name="MeshId"><url>http://www.roblox.com/asset/?id=3270017</url></Content>
+					<token name="MeshType">5</token>
+					<string name="Name">Mesh</string>
+					<Vector3 name="Offset">
+						<X>0</X>
+						<Y>0</Y>
+						<Z>0</Z>
+					</Vector3>
+					<Vector3 name="Scale">
+						<X>0.0473484844</X>
+						<Y>0.0473484844</Y>
+						<Z>0.0946969688</Z>
+					</Vector3>
+					<Content name="TextureId"><null></null></Content>
+					<Vector3 name="VertexColor">
+						<X>0</X>
+						<Y>0</Y>
+						<Z>0</Z>
+					</Vector3>
+				</Properties>
+			</Item>
+		</Item>
+		<Item class="Part" referent="RBX99">
+			<Properties>
+				<bool name="Anchored">true</bool>
+				<float name="BackParamA">-0.5</float>
+				<float name="BackParamB">0.5</float>
+				<token name="BackSurface">0</token>
+				<token name="BackSurfaceInput">0</token>
+				<float name="BottomParamA">-0.5</float>
+				<float name="BottomParamB">0.5</float>
+				<token name="BottomSurface">0</token>
+				<token name="BottomSurfaceInput">0</token>
+				<int name="BrickColor">199</int>
+				<CoordinateFrame name="CFrame">
+					<X>32.4998055</X>
+					<Y>21.8371773</Y>
+					<Z>6.58184481</Z>
+					<R00>-0.999999046</R00>
+					<R01>1.62597826e-005</R01>
+					<R02>5.67503002e-006</R02>
+					<R10>1.67065718e-005</R10>
+					<R11>1</R11>
+					<R12>1.17840136e-006</R12>
+					<R20>-6.36287086e-006</R20>
+					<R21>1.03218099e-006</R21>
+					<R22>-1</R22>
+				</CoordinateFrame>
+				<bool name="CanCollide">false</bool>
+				<float name="Elasticity">0.5</float>
+				<float name="Friction">0.300000012</float>
+				<float name="FrontParamA">-0.5</float>
+				<float name="FrontParamB">0.5</float>
+				<token name="FrontSurface">0</token>
+				<token name="FrontSurfaceInput">0</token>
+				<float name="LeftParamA">-0.5</float>
+				<float name="LeftParamB">0.5</float>
+				<token name="LeftSurface">0</token>
+				<token name="LeftSurfaceInput">0</token>
+				<bool name="Locked">false</bool>
+				<token name="Material">256</token>
+				<string name="Name">Part</string>
+				<float name="Reflectance">0</float>
+				<float name="RightParamA">-0.5</float>
+				<float name="RightParamB">0.5</float>
+				<token name="RightSurface">0</token>
+				<token name="RightSurfaceInput">0</token>
+				<Vector3 name="RotVelocity">
+					<X>5.55136708e-018</X>
+					<Y>4.99943775e-019</Y>
+					<Z>4.97246545e-019</Z>
+				</Vector3>
+				<float name="TopParamA">-0.5</float>
+				<float name="TopParamB">0.5</float>
+				<token name="TopSurface">0</token>
+				<token name="TopSurfaceInput">0</token>
+				<float name="Transparency">0</float>
+				<Vector3 name="Velocity">
+					<X>5.18473499e-017</X>
+					<Y>-222.37233</Y>
+					<Z>5.11076089e-017</Z>
+				</Vector3>
+				<token name="formFactorRaw">2</token>
+				<token name="shape">1</token>
+				<Vector3 name="size">
+					<X>1</X>
+					<Y>0.800000012</Y>
+					<Z>1</Z>
+				</Vector3>
+			</Properties>
+			<Item class="SpecialMesh" referent="RBX100">
+				<Properties>
+					<token name="LODX">2</token>
+					<token name="LODY">2</token>
+					<Content name="MeshId"><null></null></Content>
+					<token name="MeshType">6</token>
+					<string name="Name">Mesh</string>
+					<Vector3 name="Offset">
+						<X>0</X>
+						<Y>0</Y>
+						<Z>0</Z>
+					</Vector3>
+					<Vector3 name="Scale">
+						<X>0.473484844</X>
+						<Y>0.899621189</Y>
+						<Z>0.0946969688</Z>
+					</Vector3>
+					<Content name="TextureId"><null></null></Content>
+					<Vector3 name="VertexColor">
+						<X>1</X>
+						<Y>1</Y>
+						<Z>1</Z>
+					</Vector3>
+				</Properties>
+			</Item>
+		</Item>
+		<Item class="Part" referent="RBX101">
+			<Properties>
+				<bool name="Anchored">true</bool>
+				<float name="BackParamA">-0.5</float>
+				<float name="BackParamB">0.5</float>
+				<token name="BackSurface">0</token>
+				<token name="BackSurfaceInput">0</token>
+				<float name="BottomParamA">-0.5</float>
+				<float name="BottomParamB">0.5</float>
+				<token name="BottomSurface">0</token>
+				<token name="BottomSurfaceInput">0</token>
+				<int name="BrickColor">199</int>
+				<CoordinateFrame name="CFrame">
+					<X>32.4998283</X>
+					<Y>22.4810791</Y>
+					<Z>4.87729502</Z>
+					<R00>-0.999999046</R00>
+					<R01>1.62597826e-005</R01>
+					<R02>5.67502957e-006</R02>
+					<R10>1.67065718e-005</R10>
+					<R11>1</R11>
+					<R12>1.17840136e-006</R12>
+					<R20>-6.36287132e-006</R20>
+					<R21>1.03218099e-006</R21>
+					<R22>-1</R22>
+				</CoordinateFrame>
+				<bool name="CanCollide">false</bool>
+				<float name="Elasticity">0.5</float>
+				<float name="Friction">0.300000012</float>
+				<float name="FrontParamA">-0.5</float>
+				<float name="FrontParamB">0.5</float>
+				<token name="FrontSurface">0</token>
+				<token name="FrontSurfaceInput">0</token>
+				<float name="LeftParamA">-0.5</float>
+				<float name="LeftParamB">0.5</float>
+				<token name="LeftSurface">0</token>
+				<token name="LeftSurfaceInput">0</token>
+				<bool name="Locked">false</bool>
+				<token name="Material">256</token>
+				<string name="Name">Part</string>
+				<float name="Reflectance">0</float>
+				<float name="RightParamA">-0.5</float>
+				<float name="RightParamB">0.5</float>
+				<token name="RightSurface">0</token>
+				<token name="RightSurfaceInput">0</token>
+				<Vector3 name="RotVelocity">
+					<X>5.55136708e-018</X>
+					<Y>4.99943775e-019</Y>
+					<Z>4.97246545e-019</Z>
+				</Vector3>
+				<float name="TopParamA">-0.5</float>
+				<float name="TopParamB">0.5</float>
+				<token name="TopSurface">0</token>
+				<token name="TopSurfaceInput">0</token>
+				<float name="Transparency">0</float>
+				<Vector3 name="Velocity">
+					<X>5.15271516e-017</X>
+					<Y>-222.37233</Y>
+					<Z>5.38302011e-017</Z>
+				</Vector3>
+				<token name="formFactorRaw">2</token>
+				<token name="shape">1</token>
+				<Vector3 name="size">
+					<X>1</X>
+					<Y>0.400000006</Y>
+					<Z>1</Z>
+				</Vector3>
+			</Properties>
+			<Item class="SpecialMesh" referent="RBX102">
+				<Properties>
+					<token name="LODX">2</token>
+					<token name="LODY">2</token>
+					<Content name="MeshId"><null></null></Content>
+					<token name="MeshType">2</token>
+					<string name="Name">Mesh</string>
+					<Vector3 name="Offset">
+						<X>0</X>
+						<Y>0</Y>
+						<Z>0</Z>
+					</Vector3>
+					<Vector3 name="Scale">
+						<X>0.284090906</X>
+						<Y>0.284090906</Y>
+						<Z>0.0946969688</Z>
+					</Vector3>
+					<Content name="TextureId"><null></null></Content>
+					<Vector3 name="VertexColor">
+						<X>1</X>
+						<Y>1</Y>
+						<Z>1</Z>
+					</Vector3>
+				</Properties>
+			</Item>
+		</Item>
+		<Item class="Part" referent="RBX103">
+			<Properties>
+				<bool name="Anchored">true</bool>
+				<float name="BackParamA">-0.5</float>
+				<float name="BackParamB">0.5</float>
+				<token name="BackSurface">0</token>
+				<token name="BackSurfaceInput">0</token>
+				<float name="BottomParamA">-0.5</float>
+				<float name="BottomParamB">0.5</float>
+				<token name="BottomSurface">0</token>
+				<token name="BottomSurfaceInput">0</token>
+				<int name="BrickColor">192</int>
+				<CoordinateFrame name="CFrame">
+					<X>32.4998093</X>
+					<Y>21.9508305</Y>
+					<Z>6.20303154</Z>
+					<R00>-0.999999046</R00>
+					<R01>1.62597826e-005</R01>
+					<R02>5.67502957e-006</R02>
+					<R10>1.67065718e-005</R10>
+					<R11>1</R11>
+					<R12>1.17840136e-006</R12>
+					<R20>-6.36287132e-006</R20>
+					<R21>1.03218099e-006</R21>
+					<R22>-1</R22>
+				</CoordinateFrame>
+				<bool name="CanCollide">false</bool>
+				<float name="Elasticity">0.5</float>
+				<float name="Friction">0.300000012</float>
+				<float name="FrontParamA">-0.5</float>
+				<float name="FrontParamB">0.5</float>
+				<token name="FrontSurface">0</token>
+				<token name="FrontSurfaceInput">0</token>
+				<float name="LeftParamA">-0.5</float>
+				<float name="LeftParamB">0.5</float>
+				<token name="LeftSurface">0</token>
+				<token name="LeftSurfaceInput">0</token>
+				<bool name="Locked">false</bool>
+				<token name="Material">256</token>
+				<string name="Name">Part</string>
+				<float name="Reflectance">0</float>
+				<float name="RightParamA">-0.5</float>
+				<float name="RightParamB">0.5</float>
+				<token name="RightSurface">0</token>
+				<token name="RightSurfaceInput">0</token>
+				<Vector3 name="RotVelocity">
+					<X>5.55136708e-018</X>
+					<Y>4.99943775e-019</Y>
+					<Z>4.97246545e-019</Z>
+				</Vector3>
+				<float name="TopParamA">-0.5</float>
+				<float name="TopParamB">0.5</float>
+				<token name="TopSurface">0</token>
+				<token name="TopSurfaceInput">0</token>
+				<float name="Transparency">0</float>
+				<Vector3 name="Velocity">
+					<X>5.17908436e-017</X>
+					<Y>-222.37233</Y>
+					<Z>5.15490951e-017</Z>
+				</Vector3>
+				<token name="formFactorRaw">2</token>
+				<token name="shape">1</token>
+				<Vector3 name="size">
+					<X>1</X>
+					<Y>0.800000012</Y>
+					<Z>1</Z>
+				</Vector3>
+			</Properties>
+			<Item class="SpecialMesh" referent="RBX104">
+				<Properties>
+					<token name="LODX">2</token>
+					<token name="LODY">2</token>
+					<Content name="MeshId"><null></null></Content>
+					<token name="MeshType">6</token>
+					<string name="Name">Mesh</string>
+					<Vector3 name="Offset">
+						<X>0</X>
+						<Y>0</Y>
+						<Z>0</Z>
+					</Vector3>
+					<Vector3 name="Scale">
+						<X>0.473484844</X>
+						<Y>0.615530312</Y>
+						<Z>0.662878811</Z>
+					</Vector3>
+					<Content name="TextureId"><null></null></Content>
+					<Vector3 name="VertexColor">
+						<X>1</X>
+						<Y>1</Y>
+						<Z>1</Z>
+					</Vector3>
+				</Properties>
+			</Item>
+		</Item>
+		<Item class="Part" referent="RBX105">
+			<Properties>
+				<bool name="Anchored">true</bool>
+				<float name="BackParamA">-0.5</float>
+				<float name="BackParamB">0.5</float>
+				<token name="BackSurface">0</token>
+				<token name="BackSurfaceInput">0</token>
+				<float name="BottomParamA">-0.5</float>
+				<float name="BottomParamB">0.5</float>
+				<token name="BottomSurface">0</token>
+				<token name="BottomSurfaceInput">0</token>
+				<int name="BrickColor">199</int>
+				<CoordinateFrame name="CFrame">
+					<X>32.67976</X>
+					<Y>22.5189819</Y>
+					<Z>4.78257132</Z>
+					<R00>4.89133236e-005</R00>
+					<R01>0.999999046</R01>
+					<R02>-1.62598171e-005</R02>
+					<R10>-5.24613552e-006</R10>
+					<R11>-1.67063426e-005</R11>
+					<R12>-1</R12>
+					<R20>-1</R20>
+					<R21>4.9601309e-005</R21>
+					<R22>5.39163193e-006</R22>
+				</CoordinateFrame>
+				<bool name="CanCollide">false</bool>
+				<float name="Elasticity">0.5</float>
+				<float name="Friction">0.300000012</float>
+				<float name="FrontParamA">-0.5</float>
+				<float name="FrontParamB">0.5</float>
+				<token name="FrontSurface">0</token>
+				<token name="FrontSurfaceInput">0</token>
+				<float name="LeftParamA">-0.5</float>
+				<float name="LeftParamB">0.5</float>
+				<token name="LeftSurface">0</token>
+				<token name="LeftSurfaceInput">0</token>
+				<bool name="Locked">false</bool>
+				<token name="Material">256</token>
+				<string name="Name">Part</string>
+				<float name="Reflectance">0</float>
+				<float name="RightParamA">-0.5</float>
+				<float name="RightParamB">0.5</float>
+				<token name="RightSurface">0</token>
+				<token name="RightSurfaceInput">0</token>
+				<Vector3 name="RotVelocity">
+					<X>5.55136708e-018</X>
+					<Y>4.99943775e-019</Y>
+					<Z>4.97246545e-019</Z>
+				</Vector3>
+				<float name="TopParamA">-0.5</float>
+				<float name="TopParamB">0.5</float>
+				<token name="TopSurface">0</token>
+				<token name="TopSurfaceInput">0</token>
+				<float name="Transparency">0</float>
+				<Vector3 name="Velocity">
+					<X>5.15982759e-017</X>
+					<Y>-222.37233</Y>
+					<Z>5.39931028e-017</Z>
+				</Vector3>
+				<token name="formFactorRaw">2</token>
+				<token name="shape">1</token>
+				<Vector3 name="size">
+					<X>1</X>
+					<Y>0.400000006</Y>
+					<Z>1</Z>
+				</Vector3>
+			</Properties>
+			<Item class="SpecialMesh" referent="RBX106">
+				<Properties>
+					<token name="LODX">2</token>
+					<token name="LODY">2</token>
+					<Content name="MeshId"><null></null></Content>
+					<token name="MeshType">0</token>
+					<string name="Name">Mesh</string>
+					<Vector3 name="Offset">
+						<X>0</X>
+						<Y>0</Y>
+						<Z>0</Z>
+					</Vector3>
+					<Vector3 name="Scale">
+						<X>0.0946969688</X>
+						<Y>0.189393938</Y>
+						<Z>0.189393938</Z>
+					</Vector3>
+					<Content name="TextureId"><null></null></Content>
+					<Vector3 name="VertexColor">
+						<X>1</X>
+						<Y>1</Y>
+						<Z>1</Z>
+					</Vector3>
+				</Properties>
+			</Item>
+		</Item>
+		<Item class="Part" referent="RBX107">
+			<Properties>
+				<bool name="Anchored">true</bool>
+				<float name="BackParamA">-0.5</float>
+				<float name="BackParamB">0.5</float>
+				<token name="BackSurface">0</token>
+				<token name="BackSurfaceInput">0</token>
+				<float name="BottomParamA">-0.5</float>
+				<float name="BottomParamB">0.5</float>
+				<token name="BottomSurface">0</token>
+				<token name="BottomSurfaceInput">0</token>
+				<int name="BrickColor">199</int>
+				<CoordinateFrame name="CFrame">
+					<X>32.4998322</X>
+					<Y>22.481081</Y>
+					<Z>4.64053965</Z>
+					<R00>0.999999046</R00>
+					<R01>1.62597826e-005</R01>
+					<R02>-5.67502957e-006</R02>
+					<R10>-1.67065718e-005</R10>
+					<R11>1</R11>
+					<R12>-1.17840136e-006</R12>
+					<R20>6.36287132e-006</R20>
+					<R21>1.03218099e-006</R21>
+					<R22>1</R22>
+				</CoordinateFrame>
+				<bool name="CanCollide">false</bool>
+				<float name="Elasticity">0.5</float>
+				<float name="Friction">0.300000012</float>
+				<float name="FrontParamA">-0.5</float>
+				<float name="FrontParamB">0.5</float>
+				<token name="FrontSurface">0</token>
+				<token name="FrontSurfaceInput">0</token>
+				<float name="LeftParamA">-0.5</float>
+				<float name="LeftParamB">0.5</float>
+				<token name="LeftSurface">0</token>
+				<token name="LeftSurfaceInput">0</token>
+				<bool name="Locked">false</bool>
+				<token name="Material">256</token>
+				<string name="Name">Part</string>
+				<float name="Reflectance">0</float>
+				<float name="RightParamA">-0.5</float>
+				<float name="RightParamB">0.5</float>
+				<token name="RightSurface">0</token>
+				<token name="RightSurfaceInput">0</token>
+				<Vector3 name="RotVelocity">
+					<X>5.55136708e-018</X>
+					<Y>4.99943775e-019</Y>
+					<Z>4.97246545e-019</Z>
+				</Vector3>
+				<float name="TopParamA">-0.5</float>
+				<float name="TopParamB">0.5</float>
+				<token name="TopSurface">0</token>
+				<token name="TopSurfaceInput">0</token>
+				<float name="Transparency">0</float>
+				<Vector3 name="Velocity">
+					<X>5.15271516e-017</X>
+					<Y>-222.37233</Y>
+					<Z>5.37118448e-017</Z>
+				</Vector3>
+				<token name="formFactorRaw">2</token>
+				<token name="shape">1</token>
+				<Vector3 name="size">
+					<X>1</X>
+					<Y>0.400000006</Y>
+					<Z>1</Z>
+				</Vector3>
+			</Properties>
+			<Item class="SpecialMesh" referent="RBX108">
+				<Properties>
+					<token name="LODX">2</token>
+					<token name="LODY">2</token>
+					<Content name="MeshId"><null></null></Content>
+					<token name="MeshType">2</token>
+					<string name="Name">Mesh</string>
+					<Vector3 name="Offset">
+						<X>0</X>
+						<Y>0</Y>
+						<Z>0</Z>
+					</Vector3>
+					<Vector3 name="Scale">
+						<X>0.284090906</X>
+						<Y>0.284090906</Y>
+						<Z>0.189393938</Z>
+					</Vector3>
+					<Content name="TextureId"><null></null></Content>
+					<Vector3 name="VertexColor">
+						<X>1</X>
+						<Y>1</Y>
+						<Z>1</Z>
+					</Vector3>
+				</Properties>
+			</Item>
+		</Item>
+		<Item class="Part" referent="RBX109">
+			<Properties>
+				<bool name="Anchored">true</bool>
+				<float name="BackParamA">-0.5</float>
+				<float name="BackParamB">0.5</float>
+				<token name="BackSurface">0</token>
+				<token name="BackSurfaceInput">0</token>
+				<float name="BottomParamA">-0.5</float>
+				<float name="BottomParamB">0.5</float>
+				<token name="BottomSurface">0</token>
+				<token name="BottomSurfaceInput">0</token>
+				<int name="BrickColor">199</int>
+				<CoordinateFrame name="CFrame">
+					<X>32.499836</X>
+					<Y>22.4621677</Y>
+					<Z>4.26175499</Z>
+					<R00>-0.999999046</R00>
+					<R01>1.62597826e-005</R01>
+					<R02>5.67503048e-006</R02>
+					<R10>1.67065718e-005</R10>
+					<R11>1</R11>
+					<R12>1.17840136e-006</R12>
+					<R20>-6.36287041e-006</R20>
+					<R21>1.03218099e-006</R21>
+					<R22>-1</R22>
+				</CoordinateFrame>
+				<bool name="CanCollide">false</bool>
+				<float name="Elasticity">0.5</float>
+				<float name="Friction">0.300000012</float>
+				<float name="FrontParamA">-0.5</float>
+				<float name="FrontParamB">0.5</float>
+				<token name="FrontSurface">0</token>
+				<token name="FrontSurfaceInput">0</token>
+				<float name="LeftParamA">-0.5</float>
+				<float name="LeftParamB">0.5</float>
+				<token name="LeftSurface">0</token>
+				<token name="LeftSurfaceInput">0</token>
+				<bool name="Locked">false</bool>
+				<token name="Material">256</token>
+				<string name="Name">Part</string>
+				<float name="Reflectance">0</float>
+				<float name="RightParamA">-0.5</float>
+				<float name="RightParamB">0.5</float>
+				<token name="RightSurface">0</token>
+				<token name="RightSurfaceInput">0</token>
+				<Vector3 name="RotVelocity">
+					<X>5.55136708e-018</X>
+					<Y>4.99943775e-019</Y>
+					<Z>4.97246545e-019</Z>
+				</Vector3>
+				<float name="TopParamA">-0.5</float>
+				<float name="TopParamB">0.5</float>
+				<token name="TopSurface">0</token>
+				<token name="TopSurfaceInput">0</token>
+				<float name="Transparency">0</float>
+				<Vector3 name="Velocity">
+					<X>5.15365649e-017</X>
+					<Y>-222.37233</Y>
+					<Z>5.34173056e-017</Z>
+				</Vector3>
+				<token name="formFactorRaw">2</token>
+				<token name="shape">1</token>
+				<Vector3 name="size">
+					<X>1</X>
+					<Y>0.400000006</Y>
+					<Z>1</Z>
+				</Vector3>
+			</Properties>
+			<Item class="SpecialMesh" referent="RBX110">
+				<Properties>
+					<token name="LODX">2</token>
+					<token name="LODY">2</token>
+					<Content name="MeshId"><null></null></Content>
+					<token name="MeshType">2</token>
+					<string name="Name">Mesh</string>
+					<Vector3 name="Offset">
+						<X>0</X>
+						<Y>0</Y>
+						<Z>0</Z>
+					</Vector3>
+					<Vector3 name="Scale">
+						<X>0.284090906</X>
+						<Y>0.189393938</Y>
+						<Z>0.189393938</Z>
+					</Vector3>
+					<Content name="TextureId"><null></null></Content>
+					<Vector3 name="VertexColor">
+						<X>1</X>
+						<Y>1</Y>
+						<Z>1</Z>
+					</Vector3>
+				</Properties>
+			</Item>
+		</Item>
+		<Item class="Part" referent="RBX111">
+			<Properties>
+				<bool name="Anchored">true</bool>
+				<float name="BackParamA">-0.5</float>
+				<float name="BackParamB">0.5</float>
+				<token name="BackSurface">0</token>
+				<token name="BackSurfaceInput">0</token>
+				<float name="BottomParamA">-0.5</float>
+				<float name="BottomParamB">0.5</float>
+				<token name="BottomSurface">0</token>
+				<token name="BottomSurfaceInput">0</token>
+				<int name="BrickColor">192</int>
+				<CoordinateFrame name="CFrame">
+					<X>32.4998093</X>
+					<Y>21.5909672</Y>
+					<Z>6.15569353</Z>
+					<R00>-0.999999046</R00>
+					<R01>-1.62597826e-005</R01>
+					<R02>-5.67502957e-006</R02>
+					<R10>1.67065718e-005</R10>
+					<R11>-1</R11>
+					<R12>-1.17840136e-006</R12>
+					<R20>-6.36287132e-006</R20>
+					<R21>-1.03218099e-006</R21>
+					<R22>1</R22>
+				</CoordinateFrame>
+				<bool name="CanCollide">false</bool>
+				<float name="Elasticity">0.5</float>
+				<float name="Friction">0.300000012</float>
+				<float name="FrontParamA">-0.5</float>
+				<float name="FrontParamB">0.5</float>
+				<token name="FrontSurface">0</token>
+				<token name="FrontSurfaceInput">0</token>
+				<float name="LeftParamA">-0.5</float>
+				<float name="LeftParamB">0.5</float>
+				<token name="LeftSurface">0</token>
+				<token name="LeftSurfaceInput">0</token>
+				<bool name="Locked">false</bool>
+				<token name="Material">256</token>
+				<string name="Name">Part</string>
+				<float name="Reflectance">0</float>
+				<float name="RightParamA">-0.5</float>
+				<float name="RightParamB">0.5</float>
+				<token name="RightSurface">0</token>
+				<token name="RightSurfaceInput">0</token>
+				<Vector3 name="RotVelocity">
+					<X>5.55136708e-018</X>
+					<Y>4.99943775e-019</Y>
+					<Z>4.97246545e-019</Z>
+				</Vector3>
+				<float name="TopParamA">-0.5</float>
+				<float name="TopParamB">0.5</float>
+				<token name="TopSurface">0</token>
+				<token name="TopSurfaceInput">0</token>
+				<float name="Transparency">0</float>
+				<Vector3 name="Velocity">
+					<X>5.19697892e-017</X>
+					<Y>-222.37233</Y>
+					<Z>4.95277337e-017</Z>
+				</Vector3>
+				<token name="formFactorRaw">2</token>
+				<token name="shape">1</token>
+				<Vector3 name="size">
+					<X>1</X>
+					<Y>0.400000006</Y>
+					<Z>1</Z>
+				</Vector3>
+			</Properties>
+			<Item class="SpecialMesh" referent="RBX112">
+				<Properties>
+					<token name="LODX">2</token>
+					<token name="LODY">2</token>
+					<Content name="MeshId"><null></null></Content>
+					<token name="MeshType">2</token>
+					<string name="Name">Mesh</string>
+					<Vector3 name="Offset">
+						<X>0</X>
+						<Y>0</Y>
+						<Z>0</Z>
+					</Vector3>
+					<Vector3 name="Scale">
+						<X>0.473484844</X>
+						<Y>0.568181813</Y>
+						<Z>0.75757575</Z>
+					</Vector3>
+					<Content name="TextureId"><null></null></Content>
+					<Vector3 name="VertexColor">
+						<X>1</X>
+						<Y>1</Y>
+						<Z>1</Z>
+					</Vector3>
+				</Properties>
+			</Item>
+		</Item>
+		<Item class="Script" referent="RBX113">
+			<Properties>
+				<bool name="Disabled">true</bool>
+				<Content name="LinkedSource"><null></null></Content>
+				<string name="Name">BrickCleanup</string>
+				<ProtectedString name="Source">-- this script removes its parent from the workspace after 24 seconds
+
+wait(2.5)
+script.Parent.Parent = nil</ProtectedString>
+			</Properties>
+		</Item>
+		<Item class="SpecialMesh" referent="RBX114">
+			<Properties>
+				<token name="LODX">2</token>
+				<token name="LODY">2</token>
+				<Content name="MeshId"><null></null></Content>
+				<token name="MeshType">0</token>
+				<string name="Name">Mesh</string>
+				<Vector3 name="Offset">
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</Vector3>
+				<Vector3 name="Scale">
+					<X>0.300000012</X>
+					<Y>0.5</Y>
+					<Z>0.300000012</Z>
+				</Vector3>
+				<Content name="TextureId"><null></null></Content>
+				<Vector3 name="VertexColor">
+					<X>1</X>
+					<Y>1</Y>
+					<Z>1</Z>
+				</Vector3>
+			</Properties>
+		</Item>
+		<Item class="SpecialMesh" referent="RBX115">
+			<Properties>
+				<token name="LODX">2</token>
+				<token name="LODY">2</token>
+				<Content name="MeshId"><url>http://www.roblox.com/asset/?id=2697549</url></Content>
+				<token name="MeshType">5</token>
+				<string name="Name">Mesh1</string>
+				<Vector3 name="Offset">
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</Vector3>
+				<Vector3 name="Scale">
+					<X>0.150000006</X>
+					<Y>0.150000006</Y>
+					<Z>0.200000003</Z>
+				</Vector3>
+				<Content name="TextureId"><null></null></Content>
+				<Vector3 name="VertexColor">
+					<X>1</X>
+					<Y>1</Y>
+					<Z>1</Z>
+				</Vector3>
+			</Properties>
+		</Item>
+		<Item class="Script" referent="RBX116">
+			<Properties>
+				<bool name="Disabled">true</bool>
+				<Content name="LinkedSource"><null></null></Content>
+				<string name="Name">Paintball</string>
+				<ProtectedString name="Source">ball = script.Parent
+damage = 25
+
+
+
+function onTouched(hit)
+&#9;local humanoid = hit.Parent:findFirstChild(&quot;Humanoid&quot;)
+&#9;
+
+&#9;if humanoid ~= nil then
+&#9;&#9;tagHumanoid(humanoid)
+&#9;&#9;humanoid.Health = humanoid.Health - damage
+&#9;&#9;wait(.5)
+&#9;&#9;untagHumanoid(humanoid)
+&#9;end
+
+&#9;connection:disconnect()
+&#9;ball.Parent = nil
+end
+
+function tagHumanoid(humanoid)
+&#9;-- todo: make tag expire
+&#9;local tag = ball:findFirstChild(&quot;creator&quot;)
+&#9;if tag ~= nil then
+&#9;&#9;local new_tag = tag:clone()
+&#9;&#9;new_tag.Parent = humanoid
+&#9;end
+end
+
+
+function untagHumanoid(humanoid)
+&#9;if humanoid ~= nil then
+&#9;&#9;local tag = humanoid:findFirstChild(&quot;creator&quot;)
+&#9;&#9;if tag ~= nil then
+&#9;&#9;&#9;tag.Parent = nil
+&#9;&#9;end
+&#9;end
+end
+
+connection = ball.Touched:connect(onTouched)
+
+wait(1)
+ball.Parent = nil</ProtectedString>
+			</Properties>
+		</Item>
+		<Item class="Script" referent="RBX117">
+			<Properties>
+				<bool name="Disabled">false</bool>
+				<Content name="LinkedSource"><null></null></Content>
+				<string name="Name">PaintballShooter</string>
+				<ProtectedString name="Source">Tool = script.Parent
+
+RT = 0.3
+shotc = 0
+
+colors = {26}
+
+function fire(v)
+&#9;
+
+&#9;Tool.Handle.Fire:play()
+&#9;Tool.Parent.Torso:findFirstChild(&quot;Right Shoulder&quot;).CurrentAngle = 2
+&#9;
+
+&#9;local vCharacter = Tool.Parent
+&#9;local vPlayer = game.Players:GetPlayerFromCharacter(Tool.Parent)
+
+&#9;local missile = Instance.new(&quot;Part&quot;)
+&#9;local shellcasing = Instance.new(&quot;Part&quot;)
+&#9;&#9;
+
+&#9;local spawnPos = vCharacter.M1Garand.Handle.Position
+&#9;local otherspawnPos = vCharacter.M1Garand.Handle1.Position
+
+
+&#9;spawnPos  = spawnPos + (v * 8)
+
+&#9;missile.Position = spawnPos
+&#9;missile.Locked = false
+&#9;missile.Size = Vector3.new(1,1,1)
+&#9;missile.Velocity = v * 750
+&#9;missile.BrickColor = BrickColor.new(colors[math.random(1, #colors)])
+&#9;missile.Shape = 0
+&#9;missile.BottomSurface = 0
+&#9;missile.TopSurface = 0
+&#9;missile.Name = &quot;Paintball&quot;
+&#9;missile.Elasticity = 0
+&#9;missile.Reflectance = 0
+&#9;missile.Friction = 0
+&#9;missile.CanCollide = true
+
+&#9;shellcasing.Position = otherspawnPos
+&#9;shellcasing.Locked = false
+&#9;shellcasing.Size = Vector3.new(1,1,1)
+&#9;shellcasing.Velocity = v * 15
+&#9;shellcasing.BrickColor = BrickColor.new(24)
+&#9;shellcasing.Shape = 1
+&#9;shellcasing.BottomSurface = 0
+&#9;shellcasing.TopSurface = 0
+&#9;shellcasing.Name = &quot;Shell Casing&quot;
+&#9;shellcasing.Elasticity = 0
+&#9;shellcasing.Reflectance = 0
+&#9;shellcasing.Friction = 1
+&#9;shellcasing.CanCollide = true
+
+&#9;local force = Instance.new(&quot;BodyForce&quot;)
+&#9;force.force = Vector3.new(0,100,0)
+&#9;force.Parent = missile
+&#9;&#9;
+&#9;Tool.BrickCleanup:clone().Parent = missile
+
+&#9;local new_mesh = script.Parent.Mesh:clone()
+&#9;new_mesh.Parent = shellcasing
+
+&#9;--local new_mesh2 = script.Parent.Mesh1:clone()
+&#9;--new_mesh2.Parent = missile
+
+&#9;local new_script = script.Parent.Paintball:clone()
+&#9;new_script.Disabled = false
+&#9;new_script.Parent = missile
+
+&#9;local thingy = script.Parent.BrickCleanup:clone()
+&#9;thingy.Disabled = false
+&#9;thingy.Parent = shellcasing
+
+&#9;local creator_tag = Instance.new(&quot;ObjectValue&quot;)
+&#9;creator_tag.Value = vPlayer
+&#9;creator_tag.Name = &quot;creator&quot;
+&#9;creator_tag.Parent = missile
+&#9;
+
+
+
+&#9;missile.Parent = game.Workspace
+&#9;shellcasing.Parent = game.Workspace
+
+end
+
+
+
+Tool.Enabled = true
+function onActivated()
+
+&#9;if not Tool.Enabled then
+&#9;&#9;return
+&#9;end
+
+&#9;Tool.Enabled = false
+
+&#9;local character = Tool.Parent;
+&#9;local humanoid = character.Humanoid
+&#9;if humanoid == nil then
+&#9;&#9;print(&quot;Humanoid not found&quot;)
+&#9;&#9;return 
+&#9;end
+
+&#9;local targetPos = humanoid.TargetPoint
+&#9;local lookAt = (targetPos - character.Head.Position).unit
+
+&#9;fire(lookAt)
+&#9;shotc = shotc + 1
+&#9;
+&#9;if (shotc &gt;= 8) then
+&#9;RT = 3
+&#9;shotc = 0
+&#9;end
+
+&#9;wait(RT)
+&#9;RT = 0.3
+
+&#9;Tool.Enabled = true
+end
+
+
+script.Parent.Activated:connect(onActivated)
+</ProtectedString>
+			</Properties>
+		</Item>
+		<Item class="LocalScript" referent="RBX118">
+			<Properties>
+				<bool name="Disabled">false</bool>
+				<Content name="LinkedSource"><null></null></Content>
+				<string name="Name">Local Gui</string>
+				<ProtectedString name="Source">local Tool = script.Parent;
+
+enabled = true
+function onButton1Down(mouse)
+&#9;if not enabled then
+&#9;&#9;return
+&#9;end
+
+&#9;enabled = false
+&#9;mouse.Icon = &quot;http://www.roblox.com/asset/?version=1&amp;id=1430902&quot;
+
+&#9;wait(.2)
+&#9;mouse.Icon = &quot;http://www.roblox.com/asset/?version=1&amp;id=1430902&quot;
+&#9;enabled = true
+
+end
+
+function onEquippedLocal(mouse)
+
+&#9;if mouse == nil then
+&#9;&#9;print(&quot;Mouse not found&quot;)
+&#9;&#9;return 
+&#9;end
+
+&#9;mouse.Icon = &quot;http://www.roblox.com/asset/?version=1&amp;id=1430902&quot;
+&#9;mouse.Button1Down:connect(function() onButton1Down(mouse) end)
+end
+
+
+Tool.Equipped:connect(onEquippedLocal)
+</ProtectedString>
+			</Properties>
+		</Item>
+		<Item class="Camera" referent="RBX60296EB03C5949C1993FAF355C369B41">
+			<Properties>
+				<Ref name="CameraSubject">null</Ref>
+				<token name="CameraType">0</token>
+				<CoordinateFrame name="CoordinateFrame">
+					<X>38.899395</X>
+					<Y>23.8480492</Y>
+					<Z>3.53840113</Z>
+					<R00>0.0713463351</R00>
+					<R01>-0.283540994</R01>
+					<R02>0.956302345</R02>
+					<R10>-0</R10>
+					<R11>0.958745599</R11>
+					<R12>0.284265429</R12>
+					<R20>-0.997451603</R20>
+					<R21>-0.0202812962</R21>
+					<R22>0.0684029832</R22>
+				</CoordinateFrame>
+				<float name="FieldOfView">70</float>
+				<CoordinateFrame name="Focus">
+					<X>36.9867897</X>
+					<Y>23.2795181</Y>
+					<Z>3.40159512</Z>
+					<R00>1</R00>
+					<R01>0</R01>
+					<R02>0</R02>
+					<R10>0</R10>
+					<R11>1</R11>
+					<R12>0</R12>
+					<R20>0</R20>
+					<R21>0</R21>
+					<R22>1</R22>
+				</CoordinateFrame>
+				<string name="Name">ThumbnailCamera</string>
+			</Properties>
+		</Item>
+	</Item>
+</roblox>

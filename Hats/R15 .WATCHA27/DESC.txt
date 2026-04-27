@@ -1,0 +1,3 @@
+Why not convert yourself to a god damn monstrosity that is almost 9-10 years old? Does not work with 2013 instances. Made by TheGuyWhoIsIdiot.
+
+For developers, if you want to disable R15, create an instance called "DisabledR15" (can be anything) and place it the Workspace.

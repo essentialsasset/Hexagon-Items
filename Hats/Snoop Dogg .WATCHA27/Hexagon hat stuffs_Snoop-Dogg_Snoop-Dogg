@@ -1,0 +1,418 @@
+<roblox xmlns:xmime="http://www.w3.org/2005/05/xmlmime" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.roblox.com/roblox.xsd" version="4">
+	<External>null</External>
+	<External>nil</External>
+	<Item class="Hat" referent="RBX82ED0EA8A81C40DE8BED151FC1833DD2">
+		<Properties>
+			<CoordinateFrame name="AttachmentPoint">
+				<X>3</X>
+				<Y>0.800000012</Y>
+				<Z>-3</Z>
+				<R00>1</R00>
+				<R01>0</R01>
+				<R02>0</R02>
+				<R10>0</R10>
+				<R11>1</R11>
+				<R12>0</R12>
+				<R20>0</R20>
+				<R21>0</R21>
+				<R22>1</R22>
+			</CoordinateFrame>
+			<string name="Name">SnoopDogg</string>
+		</Properties>
+		<Item class="Part" referent="RBX0">
+			<Properties>
+				<bool name="Anchored">false</bool>
+				<float name="BackParamA">-0.5</float>
+				<float name="BackParamB">0.5</float>
+				<token name="BackSurface">0</token>
+				<token name="BackSurfaceInput">0</token>
+				<float name="BottomParamA">-0.5</float>
+				<float name="BottomParamB">0.5</float>
+				<token name="BottomSurface">4</token>
+				<token name="BottomSurfaceInput">0</token>
+				<int name="BrickColor">37</int>
+				<CoordinateFrame name="CFrame">
+					<X>-6.9000001</X>
+					<Y>6.20000029</Y>
+					<Z>-9.90000057</Z>
+					<R00>-1</R00>
+					<R01>0</R01>
+					<R02>-0</R02>
+					<R10>-0</R10>
+					<R11>1</R11>
+					<R12>-0</R12>
+					<R20>-0</R20>
+					<R21>0</R21>
+					<R22>-1</R22>
+				</CoordinateFrame>
+				<bool name="CanCollide">false</bool>
+				<float name="Elasticity">0.5</float>
+				<float name="Friction">0.300000012</float>
+				<float name="FrontParamA">-0.5</float>
+				<float name="FrontParamB">0.5</float>
+				<token name="FrontSurface">0</token>
+				<token name="FrontSurfaceInput">0</token>
+				<float name="LeftParamA">-0.5</float>
+				<float name="LeftParamB">0.5</float>
+				<token name="LeftSurface">0</token>
+				<token name="LeftSurfaceInput">0</token>
+				<bool name="Locked">true</bool>
+				<token name="Material">256</token>
+				<string name="Name">Handle</string>
+				<float name="Reflectance">0</float>
+				<float name="RightParamA">-0.5</float>
+				<float name="RightParamB">0.5</float>
+				<token name="RightSurface">0</token>
+				<token name="RightSurfaceInput">0</token>
+				<Vector3 name="RotVelocity">
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</Vector3>
+				<float name="TopParamA">-0.5</float>
+				<float name="TopParamB">0.5</float>
+				<token name="TopSurface">10</token>
+				<token name="TopSurfaceInput">0</token>
+				<float name="Transparency">1</float>
+				<Vector3 name="Velocity">
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</Vector3>
+				<token name="formFactorRaw">3</token>
+				<token name="shape">1</token>
+				<Vector3 name="size">
+					<X>4.19999981</X>
+					<Y>8.39999962</Y>
+					<Z>0.200000003</Z>
+				</Vector3>
+			</Properties>
+			<Item class="Decal" referent="RBX1">
+				<Properties>
+					<token name="Face">5</token>
+					<string name="Name">Decal</string>
+					<float name="Shiny">20</float>
+					<float name="Specular">0</float>
+					<Content name="Texture"><url>http://www.roblox.com/asset/?id=131396192</url></Content>
+					<float name="Transparency">0</float>
+				</Properties>
+				<Item class="Script" referent="RBX2">
+					<Properties>
+						<bool name="Disabled">false</bool>
+						<Content name="LinkedSource"><null></null></Content>
+						<string name="Name">Decal Changer</string>
+						<ProtectedString name="Source"><![CDATA[--put this script inside the decal you want to change
+--to find the decal texture, insert the decal you want on a brick. Look into the brick and click the decal. Scroll Down and it says texture.
+--copy the url into the "insert texture here" spot
+
+while true do --Loop
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131395838" --second texture
+wait(0.05) --wait 1 second, you can change this and make it different for every one
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131395847" 
+wait(0.05)
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131395855" 
+wait(0.05)
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131395860" 
+wait(0.05)
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131395868" --Insert decal's first texture 
+wait(0.05)
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131395884" --second texture
+wait(0.05) --wait 1 second, you can change this and make it different for every one
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131395884" 
+wait(0.05)
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131395891" 
+wait(0.05)
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131395897" 
+wait(0.05)
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131395901" --Insert decal's first texture 
+wait(0.05)
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131395946" --second texture
+wait(0.05) --wait 1 second, you can change this and make it different for every one
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131395957" 
+wait(0.05)
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131395966" 
+wait(0.05)
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131395972" 
+wait(0.05)
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131395979" --Insert decal's first texture 
+wait(0.05)
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131395986" --second texture
+wait(0.05) --wait 1 second, you can change this and make it different for every one
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131395989" 
+wait(0.05)
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131395993" 
+wait(0.05)
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131395997" 
+wait(0.05)
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131396003" --Insert decal's first texture 
+wait(0.05)
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131396007" --second texture
+wait(0.05) --wait 1 second, you can change this and make it different for every one
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131396012" 
+wait(0.05)
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131396016" 
+wait(0.05)
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131396019" 
+wait(0.05)
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131396024" --Insert decal's first texture 
+wait(0.05)
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131396029" --second texture
+wait(0.05) --wait 1 second, you can change this and make it different for every one
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131396037" 
+wait(0.05)
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131396042" 
+wait(0.05)
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131396044" 
+wait(0.05)
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131396046" --Insert decal's first texture 
+wait(0.05)
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131396054" --second texture
+wait(0.05) --wait 1 second, you can change this and make it different for every one
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131396063" 
+wait(0.05)
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131396068" 
+wait(0.05)
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131396072" 
+wait(0.05)
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131396078" --Insert decal's first texture 
+wait(0.05)
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131396091" --second texture
+wait(0.05) --wait 1 second, you can change this and make it different for every one
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131396098" 
+wait(0.05)
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131396102" 
+wait(0.05)
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131396108" 
+wait(0.05)
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131396110" --Insert decal's first texture 
+wait(0.05)
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131396113" --second texture
+wait(0.05) --wait 1 second, you can change this and make it different for every one
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131396116" 
+wait(0.05)
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131396121" 
+wait(0.05)
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131396125" 
+wait(0.05)
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131396133" --Insert decal's first texture 
+wait(0.05)
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131396137" --second texture
+wait(0.05) --wait 1 second, you can change this and make it different for every one
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131396142" 
+wait(0.05)
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131396146" 
+wait(0.05)
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131396156" 
+wait(0.05)
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131396162" --Insert decal's first texture 
+wait(0.05)
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131396164" --second texture
+wait(0.05) --wait 1 second, you can change this and make it different for every one
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131396169" 
+wait(0.05)
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131396173" 
+wait(0.05)
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131396176" 
+wait(0.05)
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131396181" --Insert decal's first texture 
+wait(0.05)
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131396185" --second texture
+wait(0.05) --wait 1 second, you can change this and make it different for every one
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131396188" 
+wait(0.05)
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131396192" 
+wait(0.05)
+end
+
+--want to add more decals? just copy the following 2 lines before the END line and delete the "--" lines
+
+--script.Parent.Texture = "insert texture here"
+--wait(1)
+]]></ProtectedString>
+					</Properties>
+				</Item>
+			</Item>
+			<Item class="Decal" referent="RBXB5A268634EB94EE68C075D7F81ECA335">
+				<Properties>
+					<token name="Face">2</token>
+					<string name="Name">Decal</string>
+					<float name="Shiny">20</float>
+					<float name="Specular">0</float>
+					<Content name="Texture"><url>http://www.roblox.com/asset/?id=131396192</url></Content>
+					<float name="Transparency">0</float>
+				</Properties>
+				<Item class="Script" referent="RBX5049F00101974F4993B7D66FEB904BE7">
+					<Properties>
+						<bool name="Disabled">false</bool>
+						<Content name="LinkedSource"><null></null></Content>
+						<string name="Name">Decal Changer</string>
+						<ProtectedString name="Source"><![CDATA[--put this script inside the decal you want to change
+--to find the decal texture, insert the decal you want on a brick. Look into the brick and click the decal. Scroll Down and it says texture.
+--copy the url into the "insert texture here" spot
+
+while true do --Loop
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131395838" --second texture
+wait(0.05) --wait 1 second, you can change this and make it different for every one
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131395847" 
+wait(0.05)
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131395855" 
+wait(0.05)
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131395860" 
+wait(0.05)
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131395868" --Insert decal's first texture 
+wait(0.05)
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131395884" --second texture
+wait(0.05) --wait 1 second, you can change this and make it different for every one
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131395884" 
+wait(0.05)
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131395891" 
+wait(0.05)
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131395897" 
+wait(0.05)
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131395901" --Insert decal's first texture 
+wait(0.05)
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131395946" --second texture
+wait(0.05) --wait 1 second, you can change this and make it different for every one
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131395957" 
+wait(0.05)
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131395966" 
+wait(0.05)
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131395972" 
+wait(0.05)
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131395979" --Insert decal's first texture 
+wait(0.05)
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131395986" --second texture
+wait(0.05) --wait 1 second, you can change this and make it different for every one
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131395989" 
+wait(0.05)
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131395993" 
+wait(0.05)
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131395997" 
+wait(0.05)
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131396003" --Insert decal's first texture 
+wait(0.05)
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131396007" --second texture
+wait(0.05) --wait 1 second, you can change this and make it different for every one
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131396012" 
+wait(0.05)
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131396016" 
+wait(0.05)
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131396019" 
+wait(0.05)
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131396024" --Insert decal's first texture 
+wait(0.05)
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131396029" --second texture
+wait(0.05) --wait 1 second, you can change this and make it different for every one
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131396037" 
+wait(0.05)
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131396042" 
+wait(0.05)
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131396044" 
+wait(0.05)
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131396046" --Insert decal's first texture 
+wait(0.05)
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131396054" --second texture
+wait(0.05) --wait 1 second, you can change this and make it different for every one
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131396063" 
+wait(0.05)
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131396068" 
+wait(0.05)
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131396072" 
+wait(0.05)
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131396078" --Insert decal's first texture 
+wait(0.05)
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131396091" --second texture
+wait(0.05) --wait 1 second, you can change this and make it different for every one
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131396098" 
+wait(0.05)
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131396102" 
+wait(0.05)
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131396108" 
+wait(0.05)
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131396110" --Insert decal's first texture 
+wait(0.05)
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131396113" --second texture
+wait(0.05) --wait 1 second, you can change this and make it different for every one
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131396116" 
+wait(0.05)
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131396121" 
+wait(0.05)
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131396125" 
+wait(0.05)
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131396133" --Insert decal's first texture 
+wait(0.05)
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131396137" --second texture
+wait(0.05) --wait 1 second, you can change this and make it different for every one
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131396142" 
+wait(0.05)
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131396146" 
+wait(0.05)
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131396156" 
+wait(0.05)
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131396162" --Insert decal's first texture 
+wait(0.05)
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131396164" --second texture
+wait(0.05) --wait 1 second, you can change this and make it different for every one
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131396169" 
+wait(0.05)
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131396173" 
+wait(0.05)
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131396176" 
+wait(0.05)
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131396181" --Insert decal's first texture 
+wait(0.05)
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131396185" --second texture
+wait(0.05) --wait 1 second, you can change this and make it different for every one
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131396188" 
+wait(0.05)
+script.Parent.Texture = "http://www.roblox.com/asset/?id=131396192" 
+wait(0.05)
+end
+
+--want to add more decals? just copy the following 2 lines before the END line and delete the "--" lines
+
+--script.Parent.Texture = "insert texture here"
+--wait(1)
+]]></ProtectedString>
+					</Properties>
+				</Item>
+			</Item>
+		</Item>
+		<Item class="Camera" referent="RBX0C2E52EDAA1E4917AAADDDBB24F31907">
+			<Properties>
+				<Ref name="CameraSubject">null</Ref>
+				<token name="CameraType">0</token>
+				<CoordinateFrame name="CoordinateFrame">
+					<X>-3.76998091</X>
+					<Y>4.86916399</Y>
+					<Z>16.8207893</Z>
+					<R00>0.999910176</R00>
+					<R01>-0.000356567762</R01>
+					<R02>0.0134008173</R02>
+					<R10>-5.8207654e-011</R10>
+					<R11>0.999646306</R11>
+					<R12>0.026598502</R12>
+					<R20>-0.0134055605</R20>
+					<R21>-0.0265961122</R21>
+					<R22>0.999556422</R22>
+				</CoordinateFrame>
+				<float name="FieldOfView">70</float>
+				<CoordinateFrame name="Focus">
+					<X>-3.79678249</X>
+					<Y>4.81596708</Y>
+					<Z>14.8216801</Z>
+					<R00>1</R00>
+					<R01>0</R01>
+					<R02>0</R02>
+					<R10>0</R10>
+					<R11>1</R11>
+					<R12>0</R12>
+					<R20>0</R20>
+					<R21>0</R21>
+					<R22>1</R22>
+				</CoordinateFrame>
+				<string name="Name">ThumbnailCamera</string>
+			</Properties>
+		</Item>
+	</Item>
+</roblox>
